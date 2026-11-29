@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-11-28T19:46:24.474048Z",
+  "last_updated": "2026-11-29T06:05:10.549227Z",
   "scraper_log": {
-    "duration_sec": 210.34,
-    "total_articles": 119,
+    "duration_sec": 290.27,
+    "total_articles": 120,
     "errors": []
   },
   "companies": [
@@ -71,7 +71,6 @@
         }
       ],
       "sparkline": [
-        0.1,
         0.14,
         0.14,
         0.14,
@@ -92,6 +91,7 @@
         -0.11,
         -0.11,
         -0.12,
+        -0.1,
         -0.1,
         -0.1,
         -0.1,
@@ -108,7 +108,7 @@
       "sentiment": {
         "overall_score": -0.03,
         "trend": "stable",
-        "previous_score": -0.01,
+        "previous_score": -0.03,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -172,7 +172,6 @@
         0.1,
         0.1,
         0.1,
-        0.1,
         0.06,
         0.06,
         0.06,
@@ -197,6 +196,7 @@
         -0.01,
         -0.01,
         -0.01,
+        -0.03,
         -0.03
       ]
     },
@@ -265,7 +265,6 @@
         }
       ],
       "sparkline": [
-        0.07,
         0.06,
         0.06,
         0.06,
@@ -294,25 +293,26 @@
         0.07,
         0.07,
         0.07,
+        0.07,
         0.07
       ]
     },
     {
       "name": "Meta",
       "sentiment": {
-        "overall_score": 0.05,
+        "overall_score": 0.1,
         "trend": "improving",
-        "previous_score": -0.04,
+        "previous_score": 0.05,
         "confidence": "high",
-        "sample_size": 14,
+        "sample_size": 15,
         "source_scores": {
           "google_news": {
             "score": 0,
             "count": 0
           },
           "hackernews": {
-            "score": 0.05,
-            "count": 14
+            "score": 0.1,
+            "count": 15
           },
           "reddit": {
             "score": 0,
@@ -333,6 +333,13 @@
           "sentiment_score": 0.4019
         },
         {
+          "title": "Ask HN: If you're not on Meta services, How do you share photos and updates?",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50683437",
+          "date": "2026-11-28",
+          "sentiment_score": 0.296
+        },
+        {
           "title": "Show HN: Open-source ESP32 desk body for a local AI assistant",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50668024",
@@ -340,29 +347,21 @@
           "sentiment_score": 0.0
         },
         {
+          "title": "Show HN: I made a free note-taking app that connects to your AI",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50667549",
+          "date": "2026-11-27",
+          "sentiment_score": 0.5106
+        },
+        {
           "title": "India's opposition storms Meta's offices to get its Instagram accounts back",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50624487",
           "date": "2026-11-24",
           "sentiment_score": 0.0
-        },
-        {
-          "title": "Ask HN: Harness vs. Feature Factories",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50618223",
-          "date": "2026-11-23",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "Show HN: A free website check that starts from what your buyers search",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50598848",
-          "date": "2026-11-22",
-          "sentiment_score": 0.5106
         }
       ],
       "sparkline": [
-        -0.02,
         -0.04,
         -0.04,
         -0.04,
@@ -391,7 +390,8 @@
         -0.04,
         -0.04,
         -0.04,
-        0.05
+        0.05,
+        0.1
       ]
     },
     {
@@ -461,7 +461,6 @@
       "sparkline": [
         0.02,
         0.02,
-        0.02,
         0.01,
         0.02,
         0.02,
@@ -477,6 +476,7 @@
         -0.06,
         -0.06,
         -0.06,
+        -0.04,
         -0.04,
         -0.04,
         -0.04,
@@ -522,7 +522,6 @@
       "sparkline": [
         0.1,
         0.1,
-        0.1,
         0,
         0,
         0,
@@ -536,6 +535,7 @@
         0,
         0.0,
         0.0,
+        0,
         0,
         0,
         0,
@@ -617,8 +617,8 @@
       "name": "Bank of America",
       "sentiment": {
         "overall_score": 0,
-        "trend": "improving",
-        "previous_score": -0.29,
+        "trend": "stable",
+        "previous_score": 0,
         "confidence": "low",
         "sample_size": 0,
         "source_scores": {
@@ -650,7 +650,6 @@
         0,
         0,
         0,
-        0,
         0.44,
         0.15,
         0.0,
@@ -671,6 +670,7 @@
         -0.29,
         -0.29,
         -0.29,
+        0,
         0
       ]
     },
@@ -720,7 +720,6 @@
         0.17,
         0.17,
         0.17,
-        0.17,
         -0.02,
         -0.02,
         0.17,
@@ -737,6 +736,7 @@
         -0.16,
         -0.16,
         -0.16,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -808,7 +808,6 @@
         }
       ],
       "sparkline": [
-        -0.05,
         -0.06,
         -0.05,
         -0.05,
@@ -834,6 +833,7 @@
         -0.11,
         -0.07,
         -0.07,
+        -0.03,
         -0.03,
         -0.03,
         -0.03,
@@ -873,7 +873,6 @@
         0.0,
         0.0,
         0.0,
-        0.0,
         -0.19,
         0.0,
         -0.19,
@@ -887,6 +886,7 @@
         0.0,
         0.0,
         0.0,
+        0,
         0,
         0,
         0,
@@ -906,7 +906,7 @@
       "sentiment": {
         "overall_score": -0.25,
         "trend": "stable",
-        "previous_score": -0.21,
+        "previous_score": -0.25,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -966,7 +966,6 @@
         }
       ],
       "sparkline": [
-        -0.15,
         -0.13,
         -0.13,
         -0.13,
@@ -995,6 +994,7 @@
         -0.24,
         -0.21,
         -0.21,
+        -0.25,
         -0.25
       ]
     },
@@ -1003,7 +1003,7 @@
       "sentiment": {
         "overall_score": -0.0,
         "trend": "stable",
-        "previous_score": -0.03,
+        "previous_score": -0.0,
         "confidence": "high",
         "sample_size": 10,
         "source_scores": {
@@ -1070,7 +1070,6 @@
         0.04,
         0.04,
         0.04,
-        0.04,
         0.07,
         0.05,
         0.01,
@@ -1092,6 +1091,7 @@
         -0.03,
         -0.03,
         -0.03,
+        -0.0,
         -0.0
       ]
     },
@@ -1160,8 +1160,8 @@
       "name": "Cisco",
       "sentiment": {
         "overall_score": 0.09,
-        "trend": "improving",
-        "previous_score": -0.05,
+        "trend": "stable",
+        "previous_score": 0.09,
         "confidence": "low",
         "sample_size": 4,
         "source_scores": {
@@ -1192,6 +1192,13 @@
           "sentiment_score": 0.34
         },
         {
+          "title": "Shirudo doesn't work, this does",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50650310",
+          "date": "2026-11-26",
+          "sentiment_score": 0.0
+        },
+        {
           "title": "Humanity's oldest art is being erased by climate change",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50588262",
@@ -1204,17 +1211,9 @@
           "url": "https://news.ycombinator.com/item?id=50352464",
           "date": "2026-11-03",
           "sentiment_score": 0.0
-        },
-        {
-          "title": "Sterling Anderson doesn't think humanoid robots should be building cars",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50298649",
-          "date": "2026-10-30",
-          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
-        0.0,
         0.0,
         0.0,
         0.0,
@@ -1243,6 +1242,7 @@
         0.0,
         0.0,
         -0.05,
+        0.09,
         0.09
       ]
     }
