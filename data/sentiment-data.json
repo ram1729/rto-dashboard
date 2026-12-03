@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-01T01:23:42.757085Z",
+  "last_updated": "2026-12-03T14:44:44.456677Z",
   "scraper_log": {
-    "duration_sec": 256.53,
-    "total_articles": 122,
+    "duration_sec": 218.76,
+    "total_articles": 120,
     "errors": []
   },
   "companies": [
@@ -75,7 +75,6 @@
         0.17,
         0.17,
         0.17,
-        0.17,
         -0.12,
         -0.12,
         -0.12,
@@ -88,6 +87,7 @@
         -0.11,
         -0.11,
         -0.12,
+        -0.1,
         -0.1,
         -0.1,
         -0.1,
@@ -106,7 +106,7 @@
     {
       "name": "Apple",
       "sentiment": {
-        "overall_score": -0.03,
+        "overall_score": -0.02,
         "trend": "stable",
         "previous_score": -0.03,
         "confidence": "high",
@@ -117,7 +117,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": -0.03,
+            "score": -0.02,
             "count": 15
           },
           "reddit": {
@@ -132,6 +132,27 @@
       },
       "top_headlines": [
         {
+          "title": "Show HN: Playing Ranked Rocket League on Apple Silicon (Obelisk)",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50728227",
+          "date": "2026-12-02",
+          "sentiment_score": 0.2023
+        },
+        {
+          "title": "Apple's Rotten Source",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50709607",
+          "date": "2026-12-01",
+          "sentiment_score": -0.5106
+        },
+        {
+          "title": "Playing Ranked Rocket League on Apple Silicon (Obelisk)",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50713047",
+          "date": "2026-12-01",
+          "sentiment_score": 0.2023
+        },
+        {
           "title": "Show HN: Tapy \u2013 1.2 MB zero-dep Rust sidecar agent (23 drivers, macOS HUD)",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50704470",
@@ -144,31 +165,9 @@
           "url": "https://news.ycombinator.com/item?id=50639432",
           "date": "2026-11-25",
           "sentiment_score": 0.0
-        },
-        {
-          "title": "Inky. Inkling 2 Mini inference on Apple Silicon",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50638283",
-          "date": "2026-11-25",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "Show HN: BetterNews \u2013 Live voice rooms for every hackernews story",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50634513",
-          "date": "2026-11-24",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "Show HN: Klink \u2013 I built a sudoku game where every puzzle helps rebuild a robot",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50619225",
-          "date": "2026-11-23",
-          "sentiment_score": 0.3818
         }
       ],
       "sparkline": [
-        0.1,
         0.06,
         0.06,
         0.06,
@@ -197,7 +196,8 @@
         -0.03,
         -0.03,
         -0.03,
-        -0.03
+        -0.03,
+        -0.02
       ]
     },
     {
@@ -229,6 +229,13 @@
       },
       "top_headlines": [
         {
+          "title": "Tell HN: Laravel Sheets",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50742575",
+          "date": "2026-12-03",
+          "sentiment_score": 0.0
+        },
+        {
           "title": "The Railway security incident: what we rotated, why we moved to Google Cloud",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50628465",
@@ -255,17 +262,9 @@
           "url": "https://news.ycombinator.com/item?id=50572625",
           "date": "2026-11-20",
           "sentiment_score": 0.0
-        },
-        {
-          "title": "Google Embraces Geothermal Technology to Vaporize Rock for Clean Power",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50555965",
-          "date": "2026-11-19",
-          "sentiment_score": 0.4019
         }
       ],
       "sparkline": [
-        0.06,
         0.07,
         0.03,
         0.03,
@@ -294,15 +293,16 @@
         0.07,
         0.07,
         0.07,
+        0.07,
         0.07
       ]
     },
     {
       "name": "Meta",
       "sentiment": {
-        "overall_score": 0.05,
-        "trend": "declining",
-        "previous_score": 0.11,
+        "overall_score": 0.03,
+        "trend": "stable",
+        "previous_score": 0.05,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -311,7 +311,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": 0.05,
+            "score": 0.03,
             "count": 15
           },
           "reddit": {
@@ -326,43 +326,42 @@
       },
       "top_headlines": [
         {
+          "title": "She Brought Meta and Trump Together\u2013Just in Time for the Democratic Onslaught",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50741425",
+          "date": "2026-12-03",
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "Meta Nears Deal to Lease AI Chips from Google-Blackstone Venture",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50735309",
+          "date": "2026-12-02",
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "Show HN: Tierwyn \u2013 A meta-harness for your coding agents",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50737612",
+          "date": "2026-12-02",
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "France orders Meta, Telegram, X to block sanctioned Russian media",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50718529",
+          "date": "2026-12-01",
+          "sentiment_score": -0.4404
+        },
+        {
           "title": "Show HN: Tapy \u2013 1.2 MB zero-dep Rust sidecar agent (23 drivers, macOS HUD)",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50704470",
           "date": "2026-11-30",
           "sentiment_score": 0.0
-        },
-        {
-          "title": "Show HN: Fronset \u2013 The cheapest LLM that's good enough for a pipeline step",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50701847",
-          "date": "2026-11-30",
-          "sentiment_score": 0.4404
-        },
-        {
-          "title": "Show HN: Nylon Robotics SDK (Baremetal on Pi, Linux-Free)",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50699146",
-          "date": "2026-11-30",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "Meta makes it easier to report illegal content, avoids EU tech fine",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50702972",
-          "date": "2026-11-30",
-          "sentiment_score": -0.1779
-        },
-        {
-          "title": "Meta, TikTok, EU sponsoring AI tools to detect anti-Israel speech",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50706243",
-          "date": "2026-11-30",
-          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
-        -0.12,
         -0.06,
         -0.0,
         -0.02,
@@ -391,14 +390,15 @@
         0.1,
         0.11,
         0.11,
-        0.05
+        0.05,
+        0.03
       ]
     },
     {
       "name": "Microsoft",
       "sentiment": {
-        "overall_score": -0.04,
-        "trend": "stable",
+        "overall_score": -0.13,
+        "trend": "declining",
         "previous_score": -0.04,
         "confidence": "high",
         "sample_size": 15,
@@ -408,7 +408,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": -0.04,
+            "score": -0.13,
             "count": 15
           },
           "reddit": {
@@ -422,6 +422,20 @@
         }
       },
       "top_headlines": [
+        {
+          "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50725441",
+          "date": "2026-12-02",
+          "sentiment_score": -0.7717
+        },
+        {
+          "title": "Why does Windows Explorer show a message about a software conflict with Roblox?",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50737275",
+          "date": "2026-12-02",
+          "sentiment_score": -0.3182
+        },
         {
           "title": "Microsoft Teams: Voice phishing detection with AI for external calls",
           "source": "Hacker News",
@@ -442,24 +456,9 @@
           "url": "https://news.ycombinator.com/item?id=50543887",
           "date": "2026-11-18",
           "sentiment_score": -0.5106
-        },
-        {
-          "title": "Microsoft's agent-framework PyPI package Compromised with Credential Stealer",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50542084",
-          "date": "2026-11-18",
-          "sentiment_score": -0.4019
-        },
-        {
-          "title": "Microsoft disabled API permissions seemingly overnight",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50541430",
-          "date": "2026-11-18",
-          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
-        0.02,
         0.02,
         0.02,
         0.02,
@@ -488,7 +487,8 @@
         -0.04,
         -0.04,
         -0.04,
-        -0.04
+        -0.04,
+        -0.13
       ]
     },
     {
@@ -525,13 +525,13 @@
         0,
         0,
         0,
-        0,
         0.0,
         0.0,
         0,
         0,
         0.0,
         0.0,
+        0,
         0,
         0,
         0,
@@ -646,7 +646,6 @@
         0,
         0,
         0,
-        0,
         0.44,
         0.15,
         0.0,
@@ -671,25 +670,26 @@
         0,
         0,
         0,
+        0,
         0
       ]
     },
     {
       "name": "Salesforce",
       "sentiment": {
-        "overall_score": 0.24,
-        "trend": "improving",
-        "previous_score": 0.0,
+        "overall_score": -0.03,
+        "trend": "declining",
+        "previous_score": 0.24,
         "confidence": "low",
-        "sample_size": 2,
+        "sample_size": 3,
         "source_scores": {
           "google_news": {
             "score": 0,
             "count": 0
           },
           "hackernews": {
-            "score": 0.24,
-            "count": 2
+            "score": -0.03,
+            "count": 3
           },
           "reddit": {
             "score": 0,
@@ -703,11 +703,18 @@
       },
       "top_headlines": [
         {
-          "title": "Salesforce and AWS Bring Trusted Business Context to AI",
+          "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows",
           "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50703590",
-          "date": "2026-11-30",
-          "sentiment_score": 0.4767
+          "url": "https://news.ycombinator.com/item?id=50736904",
+          "date": "2026-12-02",
+          "sentiment_score": 0.3182
+        },
+        {
+          "title": "Salesforce Falls on Outlook Below Estimates, Feeding AI Fears",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50737466",
+          "date": "2026-12-02",
+          "sentiment_score": -0.4215
         },
         {
           "title": "Ask HN: Harness vs. Feature Factories",
@@ -723,7 +730,6 @@
         0.17,
         0.17,
         0.17,
-        0.17,
         -0.02,
         -0.02,
         0.17,
@@ -747,15 +753,16 @@
         0.0,
         0.0,
         0.0,
-        0.24
+        0.24,
+        -0.03
       ]
     },
     {
       "name": "AT&T",
       "sentiment": {
-        "overall_score": -0.01,
+        "overall_score": -0.04,
         "trend": "stable",
-        "previous_score": -0.0,
+        "previous_score": -0.01,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -764,7 +771,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": -0.01,
+            "score": -0.04,
             "count": 15
           },
           "reddit": {
@@ -778,6 +785,20 @@
         }
       },
       "top_headlines": [
+        {
+          "title": "The bitter lesson ate your AI factory",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50727922",
+          "date": "2026-12-02",
+          "sentiment_score": -0.4215
+        },
+        {
+          "title": "ATProto's private data protocol is now in beta",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50719485",
+          "date": "2026-12-01",
+          "sentiment_score": 0.0
+        },
         {
           "title": "Attention Kmart shoppers \u2013 music played over the store PA",
           "source": "Hacker News",
@@ -798,24 +819,9 @@
           "url": "https://news.ycombinator.com/item?id=50638503",
           "date": "2026-11-25",
           "sentiment_score": 0.0
-        },
-        {
-          "title": "If you stop writing code, you also get worse at reviewing it",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50573886",
-          "date": "2026-11-20",
-          "sentiment_score": -0.6486
-        },
-        {
-          "title": "Seven new models at scalable price-performance",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50548021",
-          "date": "2026-11-18",
-          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
-        -0.05,
         0.0,
         0.0,
         0.0,
@@ -844,25 +850,26 @@
         -0.03,
         -0.0,
         -0.0,
-        -0.01
+        -0.01,
+        -0.04
       ]
     },
     {
       "name": "Disney",
       "sentiment": {
-        "overall_score": -0.05,
+        "overall_score": -0.1,
         "trend": "declining",
-        "previous_score": 0.16,
+        "previous_score": -0.05,
         "confidence": "low",
-        "sample_size": 2,
+        "sample_size": 1,
         "source_scores": {
           "google_news": {
             "score": 0,
             "count": 0
           },
           "hackernews": {
-            "score": -0.05,
-            "count": 2
+            "score": -0.1,
+            "count": 1
           },
           "reddit": {
             "score": 0,
@@ -876,13 +883,6 @@
       },
       "top_headlines": [
         {
-          "title": "British government plans to require TV licence to watch Netflix, Disney+",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50697936",
-          "date": "2026-11-30",
-          "sentiment_score": 0.0
-        },
-        {
           "title": "Netflix viewers to pay BBC license fee even if they don't watch BBC",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50688088",
@@ -891,7 +891,6 @@
         }
       ],
       "sparkline": [
-        0.0,
         -0.19,
         0.0,
         -0.19,
@@ -920,14 +919,15 @@
         0,
         0.16,
         0.16,
-        -0.05
+        -0.05,
+        -0.1
       ]
     },
     {
       "name": "Dell",
       "sentiment": {
-        "overall_score": -0.22,
-        "trend": "stable",
+        "overall_score": -0.29,
+        "trend": "declining",
         "previous_score": -0.22,
         "confidence": "high",
         "sample_size": 15,
@@ -937,7 +937,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": -0.22,
+            "score": -0.29,
             "count": 15
           },
           "reddit": {
@@ -951,6 +951,20 @@
         }
       },
       "top_headlines": [
+        {
+          "title": "More Blatant FAA Fraud",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50718066",
+          "date": "2026-12-01",
+          "sentiment_score": -0.6204
+        },
+        {
+          "title": "Apple's Rotten Source",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50709607",
+          "date": "2026-12-01",
+          "sentiment_score": -0.5106
+        },
         {
           "title": "Show HN: Web app to practice piano from a MIDI file",
           "source": "Hacker News",
@@ -971,24 +985,9 @@
           "url": "https://news.ycombinator.com/item?id=50665173",
           "date": "2026-11-27",
           "sentiment_score": 0.0
-        },
-        {
-          "title": "Autonomous killer robot ban delayed by at least two more years",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50657826",
-          "date": "2026-11-26",
-          "sentiment_score": -0.8689
-        },
-        {
-          "title": "Show HN: Rchive \u2013 Every drive I've owned since the 90s, searchable in one window",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50624684",
-          "date": "2026-11-24",
-          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
-        -0.13,
         -0.13,
         -0.13,
         -0.13,
@@ -1017,7 +1016,8 @@
         -0.25,
         -0.25,
         -0.22,
-        -0.22
+        -0.22,
+        -0.29
       ]
     },
     {
@@ -1025,9 +1025,9 @@
       "sentiment": {
         "overall_score": -0.05,
         "trend": "stable",
-        "previous_score": -0.03,
-        "confidence": "high",
-        "sample_size": 10,
+        "previous_score": -0.05,
+        "confidence": "medium",
+        "sample_size": 9,
         "source_scores": {
           "google_news": {
             "score": 0,
@@ -1035,7 +1035,7 @@
           },
           "hackernews": {
             "score": -0.05,
-            "count": 10
+            "count": 9
           },
           "reddit": {
             "score": 0,
@@ -1048,20 +1048,6 @@
         }
       },
       "top_headlines": [
-        {
-          "title": "Letting a Tesla V100 and an RTX 3090 copy into each other's memory",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50699734",
-          "date": "2026-11-30",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "Bojack Horseman Predicting SpaceXAI-Tesla Mega-Merger",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50706173",
-          "date": "2026-11-30",
-          "sentiment_score": 0.0
-        },
         {
           "title": "Tesla sued its ex-Optimus lead. He kept building robot hands [video]",
           "source": "Hacker News",
@@ -1082,10 +1068,23 @@
           "url": "https://news.ycombinator.com/item?id=50514580",
           "date": "2026-11-16",
           "sentiment_score": 0.0
+        },
+        {
+          "title": "Tesla Cybercab orders open at $29,990 and $299/mo, only in Robotaxi zones",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50496652",
+          "date": "2026-11-14",
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "The Tesla Roadster Won't Refill Its Air Tanks (Bet) [video]",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50487128",
+          "date": "2026-11-13",
+          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
-        0.04,
         0.04,
         0.04,
         0.04,
@@ -1114,6 +1113,7 @@
         -0.0,
         -0.03,
         -0.03,
+        -0.05,
         -0.05
       ]
     },
@@ -1181,19 +1181,19 @@
     {
       "name": "Cisco",
       "sentiment": {
-        "overall_score": 0.07,
+        "overall_score": 0.1,
         "trend": "stable",
-        "previous_score": 0.03,
+        "previous_score": 0.07,
         "confidence": "low",
-        "sample_size": 3,
+        "sample_size": 2,
         "source_scores": {
           "google_news": {
             "score": 0,
             "count": 0
           },
           "hackernews": {
-            "score": 0.07,
-            "count": 3
+            "score": 0.1,
+            "count": 2
           },
           "reddit": {
             "score": 0,
@@ -1219,17 +1219,9 @@
           "url": "https://news.ycombinator.com/item?id=50588262",
           "date": "2026-11-21",
           "sentiment_score": 0.0
-        },
-        {
-          "title": "Ask HN: What router do you use at home?",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50352464",
-          "date": "2026-11-03",
-          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
-        0.0,
         0.0,
         0.0,
         0.0,
@@ -1258,7 +1250,8 @@
         0.09,
         0.03,
         0.03,
-        0.07
+        0.07,
+        0.1
       ]
     }
   ]
