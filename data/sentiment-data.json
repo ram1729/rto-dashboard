@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-05T06:29:36.142175Z",
+  "last_updated": "2026-12-05T20:06:55.702445Z",
   "scraper_log": {
-    "duration_sec": 214.89,
-    "total_articles": 121,
+    "duration_sec": 241.24,
+    "total_articles": 122,
     "errors": []
   },
   "companies": [
@@ -72,7 +72,6 @@
       ],
       "sparkline": [
         0.17,
-        0.17,
         -0.12,
         -0.12,
         -0.12,
@@ -85,6 +84,7 @@
         -0.11,
         -0.11,
         -0.12,
+        -0.1,
         -0.1,
         -0.1,
         -0.1,
@@ -108,7 +108,7 @@
       "sentiment": {
         "overall_score": -0.02,
         "trend": "stable",
-        "previous_score": -0.04,
+        "previous_score": -0.02,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -169,7 +169,6 @@
       ],
       "sparkline": [
         0.06,
-        0.06,
         0.01,
         0.01,
         0.01,
@@ -197,6 +196,7 @@
         -0.03,
         -0.02,
         -0.04,
+        -0.02,
         -0.02
       ]
     },
@@ -267,7 +267,6 @@
       "sparkline": [
         0.03,
         0.03,
-        0.03,
         0.07,
         0.07,
         0.09,
@@ -294,15 +293,16 @@
         0.07,
         0.07,
         0.05,
+        0.05,
         0.05
       ]
     },
     {
       "name": "Meta",
       "sentiment": {
-        "overall_score": 0.07,
-        "trend": "improving",
-        "previous_score": -0.02,
+        "overall_score": 0.09,
+        "trend": "stable",
+        "previous_score": 0.07,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -311,7 +311,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": 0.07,
+            "score": 0.09,
             "count": 15
           },
           "reddit": {
@@ -325,6 +325,13 @@
         }
       },
       "top_headlines": [
+        {
+          "title": "Meta's Plan to Replace the iPhone \u2013 With Andrew Bosworth and Alan Dye",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50771198",
+          "date": "2026-12-05",
+          "sentiment_score": 0.0
+        },
         {
           "title": "EU Privacy Overhaul Could Let Meta Use Smart Glasses Footage to Train AI",
           "source": "Hacker News",
@@ -347,13 +354,6 @@
           "sentiment_score": 0.0
         },
         {
-          "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50714812",
-          "date": "2026-12-01",
-          "sentiment_score": -0.3182
-        },
-        {
           "title": "Show HN: Tapy \u2013 1.2 MB zero-dep Rust sidecar agent (23 drivers, macOS HUD)",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50704470",
@@ -362,7 +362,6 @@
         }
       ],
       "sparkline": [
-        -0.02,
         -0.02,
         -0.0,
         0.02,
@@ -391,13 +390,14 @@
         0.05,
         0.03,
         -0.02,
-        0.07
+        0.07,
+        0.09
       ]
     },
     {
       "name": "Microsoft",
       "sentiment": {
-        "overall_score": -0.13,
+        "overall_score": -0.12,
         "trend": "stable",
         "previous_score": -0.13,
         "confidence": "high",
@@ -408,7 +408,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": -0.13,
+            "score": -0.12,
             "count": 15
           },
           "reddit": {
@@ -423,11 +423,18 @@
       },
       "top_headlines": [
         {
-          "title": "Ask HN: Any Update from Google and Microsoft on PQC?",
+          "title": "Ask HN: How do I reach a human being at Microsoft to fix a problem?",
           "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50754945",
-          "date": "2026-12-04",
-          "sentiment_score": 0.0
+          "url": "https://news.ycombinator.com/item?id=50773852",
+          "date": "2026-12-05",
+          "sentiment_score": -0.3818
+        },
+        {
+          "title": "Microsoft to Remove Trust in Ecdsa P-256 Root Certificates",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50772492",
+          "date": "2026-12-05",
+          "sentiment_score": 0.5106
         },
         {
           "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
@@ -449,17 +456,9 @@
           "url": "https://news.ycombinator.com/item?id=50642548",
           "date": "2026-11-25",
           "sentiment_score": 0.0
-        },
-        {
-          "title": "Microsoft rejected Rockstar's pitch to put GTA3 on the original Xbox (2021)",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50548417",
-          "date": "2026-11-18",
-          "sentiment_score": -0.25
         }
       ],
       "sparkline": [
-        0.02,
         0.04,
         -0.01,
         -0.01,
@@ -488,7 +487,8 @@
         -0.04,
         -0.13,
         -0.13,
-        -0.13
+        -0.13,
+        -0.12
       ]
     },
     {
@@ -522,13 +522,13 @@
       "sparkline": [
         0,
         0,
-        0,
         0.0,
         0.0,
         0,
         0,
         0.0,
         0.0,
+        0,
         0,
         0,
         0,
@@ -643,7 +643,6 @@
       "top_headlines": [],
       "sparkline": [
         0,
-        0,
         0.44,
         0.15,
         0.0,
@@ -671,6 +670,7 @@
         0,
         0,
         0,
+        0,
         0
       ]
     },
@@ -678,8 +678,8 @@
       "name": "Salesforce",
       "sentiment": {
         "overall_score": -0.11,
-        "trend": "declining",
-        "previous_score": 0.0,
+        "trend": "stable",
+        "previous_score": -0.11,
         "confidence": "low",
         "sample_size": 2,
         "source_scores": {
@@ -720,7 +720,6 @@
       "sparkline": [
         0.17,
         0.17,
-        0.17,
         -0.02,
         -0.02,
         0.17,
@@ -747,6 +746,7 @@
         0.24,
         -0.03,
         0.0,
+        -0.11,
         -0.11
       ]
     },
@@ -755,7 +755,7 @@
       "sentiment": {
         "overall_score": -0.12,
         "trend": "stable",
-        "previous_score": -0.09,
+        "previous_score": -0.12,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -778,6 +778,13 @@
         }
       },
       "top_headlines": [
+        {
+          "title": "Your Attention Costs $100k",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50772169",
+          "date": "2026-12-05",
+          "sentiment_score": 0.0
+        },
         {
           "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
           "source": "Hacker News",
@@ -805,17 +812,9 @@
           "url": "https://news.ycombinator.com/item?id=50727922",
           "date": "2026-12-02",
           "sentiment_score": -0.4215
-        },
-        {
-          "title": "ATProto's private data protocol is now in beta",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50719485",
-          "date": "2026-12-01",
-          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
-        0.0,
         0.0,
         0.02,
         0.0,
@@ -844,6 +843,7 @@
         -0.01,
         -0.04,
         -0.09,
+        -0.12,
         -0.12
       ]
     },
@@ -876,7 +876,6 @@
       },
       "top_headlines": [],
       "sparkline": [
-        -0.19,
         0.0,
         0.0,
         0.0,
@@ -905,14 +904,15 @@
         -0.05,
         -0.1,
         0,
+        0,
         0
       ]
     },
     {
       "name": "Dell",
       "sentiment": {
-        "overall_score": -0.29,
-        "trend": "stable",
+        "overall_score": -0.22,
+        "trend": "improving",
         "previous_score": -0.29,
         "confidence": "high",
         "sample_size": 15,
@@ -922,7 +922,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": -0.29,
+            "score": -0.22,
             "count": 15
           },
           "reddit": {
@@ -936,6 +936,13 @@
         }
       },
       "top_headlines": [
+        {
+          "title": "Mercedes reaches labour deal to secure German sites in cost row",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50775348",
+          "date": "2026-12-05",
+          "sentiment_score": 0.3818
+        },
         {
           "title": "More Blatant FAA Fraud",
           "source": "Hacker News",
@@ -963,17 +970,9 @@
           "url": "https://news.ycombinator.com/item?id=50661551",
           "date": "2026-11-27",
           "sentiment_score": 0.0
-        },
-        {
-          "title": "75% of Rockstar's workers have voted against a union deal",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50665173",
-          "date": "2026-11-27",
-          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
-        -0.13,
         -0.13,
         -0.09,
         -0.09,
@@ -1002,17 +1001,18 @@
         -0.22,
         -0.29,
         -0.29,
-        -0.29
+        -0.29,
+        -0.22
       ]
     },
     {
       "name": "Tesla",
       "sentiment": {
         "overall_score": -0.0,
-        "trend": "improving",
-        "previous_score": -0.06,
+        "trend": "stable",
+        "previous_score": -0.0,
         "confidence": "high",
-        "sample_size": 10,
+        "sample_size": 11,
         "source_scores": {
           "google_news": {
             "score": 0,
@@ -1020,7 +1020,7 @@
           },
           "hackernews": {
             "score": -0.0,
-            "count": 10
+            "count": 11
           },
           "reddit": {
             "score": 0,
@@ -1070,7 +1070,6 @@
         }
       ],
       "sparkline": [
-        0.04,
         0.07,
         0.05,
         0.01,
@@ -1099,6 +1098,7 @@
         -0.05,
         -0.05,
         -0.06,
+        -0.0,
         -0.0
       ]
     },
@@ -1167,8 +1167,8 @@
       "name": "Cisco",
       "sentiment": {
         "overall_score": -0.07,
-        "trend": "declining",
-        "previous_score": 0.1,
+        "trend": "stable",
+        "previous_score": -0.07,
         "confidence": "low",
         "sample_size": 4,
         "source_scores": {
@@ -1232,7 +1232,6 @@
         0.0,
         0.0,
         0.0,
-        0.0,
         -0.15,
         -0.15,
         -0.15,
@@ -1250,6 +1249,7 @@
         0.07,
         0.1,
         0.1,
+        -0.07,
         -0.07
       ]
     }
