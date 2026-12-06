@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-05T20:06:55.702445Z",
+  "last_updated": "2026-12-06T06:13:36.385767Z",
   "scraper_log": {
-    "duration_sec": 241.24,
-    "total_articles": 122,
+    "duration_sec": 235.39,
+    "total_articles": 124,
     "errors": []
   },
   "companies": [
@@ -71,7 +71,6 @@
         }
       ],
       "sparkline": [
-        0.17,
         -0.12,
         -0.12,
         -0.12,
@@ -84,6 +83,7 @@
         -0.11,
         -0.11,
         -0.12,
+        -0.1,
         -0.1,
         -0.1,
         -0.1,
@@ -106,7 +106,7 @@
     {
       "name": "Apple",
       "sentiment": {
-        "overall_score": -0.02,
+        "overall_score": 0.02,
         "trend": "stable",
         "previous_score": -0.02,
         "confidence": "high",
@@ -117,7 +117,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": -0.02,
+            "score": 0.02,
             "count": 15
           },
           "reddit": {
@@ -131,6 +131,13 @@
         }
       },
       "top_headlines": [
+        {
+          "title": "Apple can beat instinct and muse at the personal AI agents game",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50781419",
+          "date": "2026-12-06",
+          "sentiment_score": 0.0
+        },
         {
           "title": "Show HN: Tunefuse \u2013 snappy Apple music player for macOS",
           "source": "Hacker News",
@@ -158,17 +165,9 @@
           "url": "https://news.ycombinator.com/item?id=50713047",
           "date": "2026-12-01",
           "sentiment_score": 0.2023
-        },
-        {
-          "title": "Show HN: Tapy \u2013 1.2 MB zero-dep Rust sidecar agent (23 drivers, macOS HUD)",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50704470",
-          "date": "2026-11-30",
-          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
-        0.06,
         0.01,
         0.01,
         0.01,
@@ -197,7 +196,8 @@
         -0.02,
         -0.04,
         -0.02,
-        -0.02
+        -0.02,
+        0.02
       ]
     },
     {
@@ -266,7 +266,6 @@
       ],
       "sparkline": [
         0.03,
-        0.03,
         0.07,
         0.07,
         0.09,
@@ -294,6 +293,7 @@
         0.07,
         0.05,
         0.05,
+        0.05,
         0.05
       ]
     },
@@ -302,7 +302,7 @@
       "sentiment": {
         "overall_score": 0.09,
         "trend": "stable",
-        "previous_score": 0.07,
+        "previous_score": 0.09,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -362,7 +362,6 @@
         }
       ],
       "sparkline": [
-        -0.02,
         -0.0,
         0.02,
         0.02,
@@ -391,6 +390,7 @@
         0.03,
         -0.02,
         0.07,
+        0.09,
         0.09
       ]
     },
@@ -399,7 +399,7 @@
       "sentiment": {
         "overall_score": -0.12,
         "trend": "stable",
-        "previous_score": -0.13,
+        "previous_score": -0.12,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -459,7 +459,6 @@
         }
       ],
       "sparkline": [
-        0.04,
         -0.01,
         -0.01,
         -0.01,
@@ -488,6 +487,7 @@
         -0.13,
         -0.13,
         -0.13,
+        -0.12,
         -0.12
       ]
     },
@@ -521,13 +521,13 @@
       "top_headlines": [],
       "sparkline": [
         0,
-        0,
         0.0,
         0.0,
         0,
         0,
         0.0,
         0.0,
+        0,
         0,
         0,
         0,
@@ -642,7 +642,6 @@
       },
       "top_headlines": [],
       "sparkline": [
-        0,
         0.44,
         0.15,
         0.0,
@@ -663,6 +662,7 @@
         -0.29,
         -0.29,
         -0.29,
+        0,
         0,
         0,
         0,
@@ -719,7 +719,6 @@
       ],
       "sparkline": [
         0.17,
-        0.17,
         -0.02,
         -0.02,
         0.17,
@@ -746,6 +745,7 @@
         0.24,
         -0.03,
         0.0,
+        -0.11,
         -0.11,
         -0.11
       ]
@@ -815,7 +815,6 @@
         }
       ],
       "sparkline": [
-        0.0,
         0.02,
         0.0,
         0.0,
@@ -843,6 +842,7 @@
         -0.01,
         -0.04,
         -0.09,
+        -0.12,
         -0.12,
         -0.12
       ]
@@ -885,7 +885,6 @@
         0.0,
         0.0,
         0.0,
-        0.0,
         0,
         0,
         0,
@@ -905,6 +904,7 @@
         -0.1,
         0,
         0,
+        0,
         0
       ]
     },
@@ -912,8 +912,8 @@
       "name": "Dell",
       "sentiment": {
         "overall_score": -0.22,
-        "trend": "improving",
-        "previous_score": -0.29,
+        "trend": "stable",
+        "previous_score": -0.22,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -973,7 +973,6 @@
         }
       ],
       "sparkline": [
-        -0.13,
         -0.09,
         -0.09,
         -0.09,
@@ -1002,25 +1001,26 @@
         -0.29,
         -0.29,
         -0.29,
+        -0.22,
         -0.22
       ]
     },
     {
       "name": "Tesla",
       "sentiment": {
-        "overall_score": -0.0,
+        "overall_score": 0.02,
         "trend": "stable",
         "previous_score": -0.0,
         "confidence": "high",
-        "sample_size": 11,
+        "sample_size": 13,
         "source_scores": {
           "google_news": {
             "score": 0,
             "count": 0
           },
           "hackernews": {
-            "score": -0.0,
-            "count": 11
+            "score": 0.02,
+            "count": 13
           },
           "reddit": {
             "score": 0,
@@ -1033,6 +1033,20 @@
         }
       },
       "top_headlines": [
+        {
+          "title": "Musk Endorses Autonomous Airstream Concept Built on Tesla Robovan",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50778333",
+          "date": "2026-12-05",
+          "sentiment_score": 0.34
+        },
+        {
+          "title": "Tesla's Annual Meeting Proved It Needs a SpaceX Bailout",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50778772",
+          "date": "2026-12-05",
+          "sentiment_score": -0.1027
+        },
         {
           "title": "EU may vote on authorising Tesla assisted-driving system at Dec 15 meeting",
           "source": "Hacker News",
@@ -1053,24 +1067,9 @@
           "url": "https://news.ycombinator.com/item?id=50689742",
           "date": "2026-11-29",
           "sentiment_score": 0.0
-        },
-        {
-          "title": "Tesla launches FSD v15, targets its biggest weaknesses, from signs to potholes",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50594937",
-          "date": "2026-11-22",
-          "sentiment_score": -0.3612
-        },
-        {
-          "title": "The Tesla Roadster Won't Refill Its Air Tanks (Bet) [video]",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50514580",
-          "date": "2026-11-16",
-          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
-        0.07,
         0.05,
         0.01,
         0.01,
@@ -1099,7 +1098,8 @@
         -0.05,
         -0.06,
         -0.0,
-        -0.0
+        -0.0,
+        0.02
       ]
     },
     {
@@ -1231,7 +1231,6 @@
         0.0,
         0.0,
         0.0,
-        0.0,
         -0.15,
         -0.15,
         -0.15,
@@ -1249,6 +1248,7 @@
         0.07,
         0.1,
         0.1,
+        -0.07,
         -0.07,
         -0.07
       ]
