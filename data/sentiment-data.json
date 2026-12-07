@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-06T20:06:22.151435Z",
+  "last_updated": "2026-12-07T06:43:06.103137Z",
   "scraper_log": {
-    "duration_sec": 240.73,
-    "total_articles": 116,
+    "duration_sec": 241.53,
+    "total_articles": 119,
     "errors": []
   },
   "companies": [
@@ -76,12 +76,12 @@
         -0.12,
         -0.12,
         -0.12,
-        -0.12,
         -0.11,
         -0.11,
         -0.11,
         -0.11,
         -0.12,
+        -0.1,
         -0.1,
         -0.1,
         -0.1,
@@ -106,7 +106,7 @@
     {
       "name": "Apple",
       "sentiment": {
-        "overall_score": 0.02,
+        "overall_score": 0.04,
         "trend": "stable",
         "previous_score": 0.02,
         "confidence": "high",
@@ -117,7 +117,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": 0.02,
+            "score": 0.04,
             "count": 15
           },
           "reddit": {
@@ -132,16 +132,16 @@
       },
       "top_headlines": [
         {
+          "title": "Show HN: RouteTwelve \u2013 Share directions the way you would in person",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50789937",
+          "date": "2026-12-07",
+          "sentiment_score": 0.296
+        },
+        {
           "title": "Apple can beat instinct and muse at the personal AI agents game",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50781419",
-          "date": "2026-12-06",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "Show HN: ButterSim \u2013 RTL simulation accelerator built with Gemini",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50785717",
           "date": "2026-12-06",
           "sentiment_score": 0.0
         },
@@ -173,7 +173,6 @@
         0.01,
         0.01,
         0.01,
-        0.01,
         -0.03,
         -0.03,
         -0.03,
@@ -197,7 +196,8 @@
         -0.02,
         -0.02,
         0.02,
-        0.02
+        0.02,
+        0.04
       ]
     },
     {
@@ -205,7 +205,7 @@
       "sentiment": {
         "overall_score": 0.03,
         "trend": "stable",
-        "previous_score": 0.05,
+        "previous_score": 0.03,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -266,7 +266,6 @@
       ],
       "sparkline": [
         0.07,
-        0.07,
         0.09,
         0.06,
         0.06,
@@ -294,25 +293,26 @@
         0.05,
         0.05,
         0.05,
+        0.03,
         0.03
       ]
     },
     {
       "name": "Meta",
       "sentiment": {
-        "overall_score": 0.05,
+        "overall_score": 0.02,
         "trend": "stable",
-        "previous_score": 0.09,
+        "previous_score": 0.05,
         "confidence": "high",
-        "sample_size": 13,
+        "sample_size": 15,
         "source_scores": {
           "google_news": {
             "score": 0,
             "count": 0
           },
           "hackernews": {
-            "score": 0.05,
-            "count": 13
+            "score": 0.02,
+            "count": 15
           },
           "reddit": {
             "score": 0,
@@ -326,11 +326,18 @@
       },
       "top_headlines": [
         {
-          "title": "Show HN: Revere \u2013 early warnings from silent security fixes in NPM packages",
+          "title": "Meta Ordered to Protect Users from A.I. Scams on Instagram and Facebook",
           "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50786361",
-          "date": "2026-12-06",
-          "sentiment_score": 0.0516
+          "url": "https://news.ycombinator.com/item?id=50790782",
+          "date": "2026-12-07",
+          "sentiment_score": -0.296
+        },
+        {
+          "title": "The quest to understand a tick-borne allergy to red meat",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50791309",
+          "date": "2026-12-07",
+          "sentiment_score": 0.0
         },
         {
           "title": "Show HN: Meta \u2013 Multi-repo workspaces and parallel Git worktree sets in Rust",
@@ -340,29 +347,21 @@
           "sentiment_score": 0.0
         },
         {
+          "title": "Show HN: Tierwyn \u2013 A meta-harness for your coding agents",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50737612",
+          "date": "2026-12-02",
+          "sentiment_score": 0.0
+        },
+        {
           "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50714812",
           "date": "2026-12-01",
           "sentiment_score": -0.3182
-        },
-        {
-          "title": "Show HN: Tapy \u2013 1.2 MB zero-dep Rust sidecar agent (23 drivers, macOS HUD)",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50704470",
-          "date": "2026-11-30",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "Show HN: Fronset \u2013 The cheapest LLM that's good enough for a pipeline step",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50701847",
-          "date": "2026-11-30",
-          "sentiment_score": 0.4404
         }
       ],
       "sparkline": [
-        0.02,
         0.02,
         -0.01,
         -0.01,
@@ -391,7 +390,8 @@
         0.07,
         0.09,
         0.09,
-        0.05
+        0.05,
+        0.02
       ]
     },
     {
@@ -399,7 +399,7 @@
       "sentiment": {
         "overall_score": -0.14,
         "trend": "stable",
-        "previous_score": -0.12,
+        "previous_score": -0.14,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -460,7 +460,6 @@
       ],
       "sparkline": [
         -0.01,
-        -0.01,
         -0.06,
         -0.06,
         -0.06,
@@ -488,6 +487,7 @@
         -0.13,
         -0.12,
         -0.12,
+        -0.14,
         -0.14
       ]
     },
@@ -521,11 +521,11 @@
       "top_headlines": [],
       "sparkline": [
         0.0,
-        0.0,
         0,
         0,
         0.0,
         0.0,
+        0,
         0,
         0,
         0,
@@ -642,7 +642,6 @@
       },
       "top_headlines": [],
       "sparkline": [
-        0.15,
         0.0,
         0,
         0,
@@ -671,6 +670,7 @@
         0,
         0,
         0,
+        0,
         0
       ]
     },
@@ -678,8 +678,8 @@
       "name": "Salesforce",
       "sentiment": {
         "overall_score": 0.0,
-        "trend": "improving",
-        "previous_score": -0.11,
+        "trend": "stable",
+        "previous_score": 0.0,
         "confidence": "low",
         "sample_size": 1,
         "source_scores": {
@@ -712,7 +712,6 @@
       ],
       "sparkline": [
         -0.02,
-        -0.02,
         0.17,
         -0.05,
         -0.05,
@@ -740,6 +739,7 @@
         -0.11,
         -0.11,
         -0.11,
+        0.0,
         0.0
       ]
     },
@@ -748,7 +748,7 @@
       "sentiment": {
         "overall_score": -0.13,
         "trend": "stable",
-        "previous_score": -0.12,
+        "previous_score": -0.13,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -810,7 +810,6 @@
       "sparkline": [
         0.0,
         0.0,
-        0.0,
         -0.05,
         -0.05,
         -0.05,
@@ -837,6 +836,7 @@
         -0.12,
         -0.12,
         -0.12,
+        -0.13,
         -0.13
       ]
     },
@@ -876,7 +876,6 @@
         0.0,
         0.0,
         0.0,
-        0.0,
         0,
         0,
         0,
@@ -898,6 +897,7 @@
         0,
         0,
         0,
+        0,
         0
       ]
     },
@@ -906,7 +906,7 @@
       "sentiment": {
         "overall_score": -0.21,
         "trend": "stable",
-        "previous_score": -0.22,
+        "previous_score": -0.21,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -944,13 +944,6 @@
           "sentiment_score": 0.3818
         },
         {
-          "title": "Ask HN: How are crypto exchanges preparing for post-quantum cryptography?",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50747535",
-          "date": "2026-12-03",
-          "sentiment_score": 0.0
-        },
-        {
           "title": "More Blatant FAA Fraud",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50718066",
@@ -963,10 +956,16 @@
           "url": "https://news.ycombinator.com/item?id=50709607",
           "date": "2026-12-01",
           "sentiment_score": -0.5106
+        },
+        {
+          "title": "Show HN: Web app to practice piano from a MIDI file",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50699112",
+          "date": "2026-11-30",
+          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
-        -0.09,
         -0.09,
         -0.15,
         -0.13,
@@ -995,25 +994,26 @@
         -0.29,
         -0.22,
         -0.22,
+        -0.21,
         -0.21
       ]
     },
     {
       "name": "Tesla",
       "sentiment": {
-        "overall_score": -0.0,
-        "trend": "stable",
-        "previous_score": 0.02,
-        "confidence": "medium",
-        "sample_size": 9,
+        "overall_score": -0.07,
+        "trend": "declining",
+        "previous_score": -0.0,
+        "confidence": "high",
+        "sample_size": 10,
         "source_scores": {
           "google_news": {
             "score": 0,
             "count": 0
           },
           "hackernews": {
-            "score": -0.0,
-            "count": 9
+            "score": -0.07,
+            "count": 10
           },
           "reddit": {
             "score": 0,
@@ -1027,11 +1027,25 @@
       },
       "top_headlines": [
         {
+          "title": "Jensen Huang Just Gave Tesla Shareholders Reason to Worry About a SpaceX Merger",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50791228",
+          "date": "2026-12-07",
+          "sentiment_score": -0.4404
+        },
+        {
           "title": "Legacy GPU LLM Notes \u2013 Tesla V100 (Sm_70), Pascal GTX 1070, RTX 4070",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50784921",
           "date": "2026-12-06",
           "sentiment_score": 0.0
+        },
+        {
+          "title": "Musk's Bitcoin bet at Tesla and SpaceX is starting to look like a bad idea",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50787500",
+          "date": "2026-12-06",
+          "sentiment_score": -0.25
         },
         {
           "title": "Musk Endorses Autonomous Airstream Concept Built on Tesla Robovan",
@@ -1046,20 +1060,6 @@
           "url": "https://news.ycombinator.com/item?id=50755796",
           "date": "2026-12-04",
           "sentiment_score": 0.0
-        },
-        {
-          "title": "Tesla sued its ex-Optimus lead. He kept building robot hands [video]",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50689742",
-          "date": "2026-11-29",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "Tesla launches FSD v15, targets its biggest weaknesses, from signs to potholes",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50594937",
-          "date": "2026-11-22",
-          "sentiment_score": -0.3612
         }
       ],
       "sparkline": [
@@ -1068,7 +1068,6 @@
         0.01,
         0.01,
         0.01,
-        0.01,
         0.02,
         -0.06,
         -0.04,
@@ -1092,7 +1091,8 @@
         -0.0,
         -0.0,
         0.02,
-        -0.0
+        -0.0,
+        -0.07
       ]
     },
     {
@@ -1160,8 +1160,8 @@
       "name": "Cisco",
       "sentiment": {
         "overall_score": 0.07,
-        "trend": "improving",
-        "previous_score": -0.07,
+        "trend": "stable",
+        "previous_score": 0.07,
         "confidence": "low",
         "sample_size": 3,
         "source_scores": {
@@ -1215,7 +1215,6 @@
         0.0,
         0.0,
         0.0,
-        0.0,
         -0.15,
         -0.15,
         -0.15,
@@ -1236,6 +1235,7 @@
         -0.07,
         -0.07,
         -0.07,
+        0.07,
         0.07
       ]
     }
