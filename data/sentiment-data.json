@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-12-08T01:34:25.478272Z",
+  "last_updated": "2026-12-08T23:21:27.724422Z",
   "scraper_log": {
-    "duration_sec": 258.31,
-    "total_articles": 124,
+    "duration_sec": 234.82,
+    "total_articles": 120,
     "errors": []
   },
   "companies": [
     {
       "name": "Amazon",
       "sentiment": {
-        "overall_score": -0.1,
+        "overall_score": -0.07,
         "trend": "stable",
         "previous_score": -0.1,
         "confidence": "high",
@@ -20,7 +20,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": -0.1,
+            "score": -0.07,
             "count": 15
           },
           "reddit": {
@@ -34,6 +34,20 @@
         }
       },
       "top_headlines": [
+        {
+          "title": "Amazon Delivery Robots Deployed in Austin",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50811327",
+          "date": "2026-12-08",
+          "sentiment_score": 0.1779
+        },
+        {
+          "title": "Amazon's testing delivery robots that will carry packages to your door",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50813539",
+          "date": "2026-12-08",
+          "sentiment_score": 0.0
+        },
         {
           "title": "Amazon FAR announces new base robotics model, FAR-1",
           "source": "Hacker News",
@@ -54,27 +68,12 @@
           "url": "https://news.ycombinator.com/item?id=50637124",
           "date": "2026-11-25",
           "sentiment_score": 0.1779
-        },
-        {
-          "title": "Amazon drone crashes into house after delivering shampoo",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50622030",
-          "date": "2026-11-24",
-          "sentiment_score": 0.1779
-        },
-        {
-          "title": "Ask HN: Harness vs. Feature Factories",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50618223",
-          "date": "2026-11-23",
-          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
         -0.12,
         -0.12,
         -0.12,
-        -0.12,
         -0.11,
         -0.11,
         -0.11,
@@ -100,13 +99,14 @@
         -0.1,
         -0.1,
         -0.1,
-        -0.1
+        -0.1,
+        -0.07
       ]
     },
     {
       "name": "Apple",
       "sentiment": {
-        "overall_score": 0.04,
+        "overall_score": 0.05,
         "trend": "stable",
         "previous_score": 0.04,
         "confidence": "high",
@@ -117,7 +117,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": 0.04,
+            "score": 0.05,
             "count": 15
           },
           "reddit": {
@@ -132,18 +132,18 @@
       },
       "top_headlines": [
         {
+          "title": "Apple Pushes to Launch Robotic Version of HomeView",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50814097",
+          "date": "2026-12-08",
+          "sentiment_score": 0.0
+        },
+        {
           "title": "Show HN: RouteTwelve \u2013 Share directions the way you would in person",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50789937",
           "date": "2026-12-07",
           "sentiment_score": 0.296
-        },
-        {
-          "title": "Apple can beat instinct and muse at the personal AI agents game",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50781419",
-          "date": "2026-12-06",
-          "sentiment_score": 0.0
         },
         {
           "title": "Show HN: Tunefuse \u2013 snappy Apple music player for macOS",
@@ -160,15 +160,14 @@
           "sentiment_score": 0.2023
         },
         {
-          "title": "Apple's Rotten Source",
+          "title": "Show HN: Platen Reader, a free and OSS EPUB Reader for iOS and Mac",
           "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50709607",
-          "date": "2026-12-01",
-          "sentiment_score": -0.5106
+          "url": "https://news.ycombinator.com/item?id=50729254",
+          "date": "2026-12-02",
+          "sentiment_score": 0.5106
         }
       ],
       "sparkline": [
-        0.01,
         0.01,
         0.01,
         0.01,
@@ -197,7 +196,8 @@
         0.02,
         0.02,
         0.04,
-        0.04
+        0.04,
+        0.05
       ]
     },
     {
@@ -229,17 +229,24 @@
       },
       "top_headlines": [
         {
+          "title": "Show HN: Sheets to Calendar \u2013 Sync Google Sheets Rows to Google Calendar",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50808451",
+          "date": "2026-12-08",
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "Google to pull Gemini Argon from AI Studio, route its API reqs to Carbon, 15 Dec",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50813084",
+          "date": "2026-12-08",
+          "sentiment_score": 0.0
+        },
+        {
           "title": "Tell HN: Laravel Sheets",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50742575",
           "date": "2026-12-03",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "Show HN: I spent 10 years traveling and built a travel blog out of the data",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50655338",
-          "date": "2026-11-26",
           "sentiment_score": 0.0
         },
         {
@@ -250,13 +257,6 @@
           "sentiment_score": 0.34
         },
         {
-          "title": "Ask HN: Harness vs. Feature Factories",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50618223",
-          "date": "2026-11-23",
-          "sentiment_score": 0.0
-        },
-        {
           "title": "One Vulnearbility Hacks Google, WordPress, Roundcube, Debian 13, Zoom, Box, etc.",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50596281",
@@ -265,7 +265,6 @@
         }
       ],
       "sparkline": [
-        0.09,
         0.06,
         0.06,
         0.06,
@@ -292,6 +291,7 @@
         0.05,
         0.05,
         0.05,
+        0.03,
         0.03,
         0.03,
         0.03
@@ -302,7 +302,7 @@
       "sentiment": {
         "overall_score": 0.04,
         "trend": "stable",
-        "previous_score": 0.02,
+        "previous_score": 0.04,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -326,18 +326,25 @@
       },
       "top_headlines": [
         {
-          "title": "Meta Ordered to Protect Users from A.I. Scams on Instagram and Facebook",
+          "title": "Show HN: Widget Remote for Roku",
           "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50790782",
-          "date": "2026-12-07",
-          "sentiment_score": -0.296
+          "url": "https://news.ycombinator.com/item?id=50803236",
+          "date": "2026-12-08",
+          "sentiment_score": 0.0
         },
         {
-          "title": "Velox Donated to Linux Foundation",
+          "title": "Amazon blocked my AI agent from shopping. Walmart let it check out",
           "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50797766",
-          "date": "2026-12-07",
-          "sentiment_score": 0.0
+          "url": "https://news.ycombinator.com/item?id=50814817",
+          "date": "2026-12-08",
+          "sentiment_score": -0.1027
+        },
+        {
+          "title": "But Seriously. Re AI. We Want Our Primacy Back",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50814146",
+          "date": "2026-12-08",
+          "sentiment_score": -0.1531
         },
         {
           "title": "Show HN: Meta \u2013 Multi-repo workspaces and parallel Git worktree sets in Rust",
@@ -347,22 +354,14 @@
           "sentiment_score": 0.0
         },
         {
-          "title": "Show HN: Tierwyn \u2013 A meta-harness for your coding agents",
+          "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
           "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50737612",
-          "date": "2026-12-02",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "Show HN: Tapy \u2013 1.2 MB zero-dep Rust sidecar agent (23 drivers, macOS HUD)",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50704470",
-          "date": "2026-11-30",
-          "sentiment_score": 0.0
+          "url": "https://news.ycombinator.com/item?id=50714812",
+          "date": "2026-12-01",
+          "sentiment_score": -0.3182
         }
       ],
       "sparkline": [
-        -0.01,
         -0.01,
         -0.01,
         -0.01,
@@ -391,6 +390,7 @@
         0.09,
         0.05,
         0.02,
+        0.04,
         0.04
       ]
     },
@@ -437,6 +437,13 @@
           "sentiment_score": 0.5106
         },
         {
+          "title": "Ask HN: Any Update from Google and Microsoft on PQC?",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50754945",
+          "date": "2026-12-04",
+          "sentiment_score": 0.0
+        },
+        {
           "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50725441",
@@ -449,13 +456,6 @@
           "url": "https://news.ycombinator.com/item?id=50737275",
           "date": "2026-12-02",
           "sentiment_score": -0.3182
-        },
-        {
-          "title": "Microsoft Teams: Voice phishing detection with AI for external calls",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50642548",
-          "date": "2026-11-25",
-          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
@@ -464,7 +464,6 @@
         -0.06,
         -0.06,
         -0.06,
-        -0.06,
         -0.04,
         -0.04,
         -0.04,
@@ -486,6 +485,7 @@
         -0.13,
         -0.12,
         -0.12,
+        -0.14,
         -0.14,
         -0.14,
         -0.14
@@ -521,9 +521,9 @@
       "top_headlines": [],
       "sparkline": [
         0,
+        0.0,
+        0.0,
         0,
-        0.0,
-        0.0,
         0,
         0,
         0,
@@ -555,19 +555,19 @@
     {
       "name": "Goldman Sachs",
       "sentiment": {
-        "overall_score": 0,
+        "overall_score": 0.0,
         "trend": "stable",
         "previous_score": 0,
         "confidence": "low",
-        "sample_size": 0,
+        "sample_size": 1,
         "source_scores": {
           "google_news": {
             "score": 0,
             "count": 0
           },
           "hackernews": {
-            "score": 0,
-            "count": 0
+            "score": 0.0,
+            "count": 1
           },
           "reddit": {
             "score": 0,
@@ -579,7 +579,15 @@
           }
         }
       },
-      "top_headlines": [],
+      "top_headlines": [
+        {
+          "title": "Is the AI Investment Cycle Durable? [pdf]",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50813736",
+          "date": "2026-12-08",
+          "sentiment_score": 0.0
+        }
+      ],
       "sparkline": [
         0,
         0,
@@ -610,7 +618,7 @@
         0,
         0,
         0,
-        0
+        0.0
       ]
     },
     {
@@ -655,10 +663,10 @@
         0,
         0,
         0,
+        -0.29,
+        -0.29,
+        -0.29,
         0,
-        -0.29,
-        -0.29,
-        -0.29,
         0,
         0,
         0,
@@ -711,7 +719,6 @@
         }
       ],
       "sparkline": [
-        0.17,
         -0.05,
         -0.05,
         -0.05,
@@ -740,14 +747,15 @@
         -0.11,
         0.0,
         0.0,
+        0.0,
         0.0
       ]
     },
     {
       "name": "AT&T",
       "sentiment": {
-        "overall_score": -0.13,
-        "trend": "stable",
+        "overall_score": -0.08,
+        "trend": "improving",
         "previous_score": -0.13,
         "confidence": "high",
         "sample_size": 15,
@@ -757,7 +765,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": -0.13,
+            "score": -0.08,
             "count": 15
           },
           "reddit": {
@@ -771,6 +779,20 @@
         }
       },
       "top_headlines": [
+        {
+          "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50812001",
+          "date": "2026-12-08",
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50794739",
+          "date": "2026-12-07",
+          "sentiment_score": 0.0
+        },
         {
           "title": "Your Attention Costs $100k",
           "source": "Hacker News",
@@ -791,24 +813,9 @@
           "url": "https://news.ycombinator.com/item?id=50762585",
           "date": "2026-12-04",
           "sentiment_score": -0.4767
-        },
-        {
-          "title": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50759957",
-          "date": "2026-12-04",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "A fictional, and simplified, account of an AI-enabled attack",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50742477",
-          "date": "2026-12-03",
-          "sentiment_score": -0.4767
         }
       ],
       "sparkline": [
-        0.0,
         -0.05,
         -0.05,
         -0.05,
@@ -837,7 +844,8 @@
         -0.12,
         -0.13,
         -0.13,
-        -0.13
+        -0.13,
+        -0.08
       ]
     },
     {
@@ -874,7 +882,6 @@
         0.0,
         0.0,
         0.0,
-        0.0,
         0,
         0,
         0,
@@ -898,15 +905,16 @@
         0,
         0,
         0,
+        0,
         0
       ]
     },
     {
       "name": "Dell",
       "sentiment": {
-        "overall_score": -0.22,
+        "overall_score": -0.2,
         "trend": "stable",
-        "previous_score": -0.21,
+        "previous_score": -0.22,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -915,7 +923,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": -0.22,
+            "score": -0.2,
             "count": 15
           },
           "reddit": {
@@ -930,10 +938,17 @@
       },
       "top_headlines": [
         {
-          "title": "Show HN: RayClay \u2013 an open source C app framework for desktop, mobile, and web",
+          "title": "Tell HN: Ten years ago I asked HN for help",
           "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50791935",
-          "date": "2026-12-07",
+          "url": "https://news.ycombinator.com/item?id=50805617",
+          "date": "2026-12-08",
+          "sentiment_score": 0.4019
+        },
+        {
+          "title": "Show HN: Paxi: Compare Waymo, Uber, Tesla Robotaxi, and Lyft Prices in One App",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50812444",
+          "date": "2026-12-08",
           "sentiment_score": 0.0
         },
         {
@@ -956,17 +971,9 @@
           "url": "https://news.ycombinator.com/item?id=50709607",
           "date": "2026-12-01",
           "sentiment_score": -0.5106
-        },
-        {
-          "title": "Show HN: Web app to practice piano from a MIDI file",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50699112",
-          "date": "2026-11-30",
-          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
-        -0.15,
         -0.13,
         -0.11,
         -0.11,
@@ -995,25 +1002,26 @@
         -0.22,
         -0.21,
         -0.21,
-        -0.22
+        -0.22,
+        -0.2
       ]
     },
     {
       "name": "Tesla",
       "sentiment": {
-        "overall_score": -0.07,
+        "overall_score": -0.05,
         "trend": "stable",
         "previous_score": -0.07,
         "confidence": "high",
-        "sample_size": 15,
+        "sample_size": 10,
         "source_scores": {
           "google_news": {
             "score": 0,
             "count": 0
           },
           "hackernews": {
-            "score": -0.07,
-            "count": 15
+            "score": -0.05,
+            "count": 10
           },
           "reddit": {
             "score": 0,
@@ -1027,18 +1035,25 @@
       },
       "top_headlines": [
         {
-          "title": "Jensen Huang Just Gave Tesla Shareholders Reason to Worry About a SpaceX Merger",
+          "title": "Show HN: Paxi: Compare Waymo, Uber, Tesla Robotaxi, and Lyft Prices in One App",
           "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50791228",
-          "date": "2026-12-07",
-          "sentiment_score": -0.4404
+          "url": "https://news.ycombinator.com/item?id=50812444",
+          "date": "2026-12-08",
+          "sentiment_score": 0.0
         },
         {
-          "title": "Tesla and SpaceX End Merger Talks After Reaching Impasse",
+          "title": "A Valuation Hurdle Torpedoed the Tesla-SpaceX Merger at the 11th Hour",
           "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50794323",
-          "date": "2026-12-07",
-          "sentiment_score": 0.2023
+          "url": "https://news.ycombinator.com/item?id=50807811",
+          "date": "2026-12-08",
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "Nvidia and other AI stocks drag Wall Street lower as Tesla tumbles 10%",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50804048",
+          "date": "2026-12-08",
+          "sentiment_score": -0.4767
         },
         {
           "title": "Tesla and SpaceX end talks over merger",
@@ -1048,22 +1063,14 @@
           "sentiment_score": 0.0
         },
         {
-          "title": "Tesla, SpaceX Call Off Merger Talks",
+          "title": "Musk Endorses Autonomous Airstream Concept Built on Tesla Robovan",
           "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50794338",
-          "date": "2026-12-07",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "Tesla and SpaceX call off talks for history's biggest corporate merger",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50795348",
-          "date": "2026-12-07",
-          "sentiment_score": 0.0
+          "url": "https://news.ycombinator.com/item?id=50778333",
+          "date": "2026-12-05",
+          "sentiment_score": 0.34
         }
       ],
       "sparkline": [
-        0.01,
         0.01,
         0.01,
         0.01,
@@ -1092,7 +1099,8 @@
         0.02,
         -0.0,
         -0.07,
-        -0.07
+        -0.07,
+        -0.05
       ]
     },
     {
@@ -1213,7 +1221,6 @@
         0.0,
         0.0,
         0.0,
-        0.0,
         -0.15,
         -0.15,
         -0.15,
@@ -1234,6 +1241,7 @@
         -0.07,
         -0.07,
         -0.07,
+        0.07,
         0.07,
         0.07,
         0.07
