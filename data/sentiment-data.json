@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-08T23:21:27.724422Z",
+  "last_updated": "2026-12-09T10:07:56.691863Z",
   "scraper_log": {
-    "duration_sec": 234.82,
-    "total_articles": 120,
+    "duration_sec": 242.17,
+    "total_articles": 121,
     "errors": []
   },
   "companies": [
@@ -11,7 +11,7 @@
       "sentiment": {
         "overall_score": -0.07,
         "trend": "stable",
-        "previous_score": -0.1,
+        "previous_score": -0.07,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -73,7 +73,6 @@
       "sparkline": [
         -0.12,
         -0.12,
-        -0.12,
         -0.11,
         -0.11,
         -0.11,
@@ -100,6 +99,7 @@
         -0.1,
         -0.1,
         -0.1,
+        -0.07,
         -0.07
       ]
     },
@@ -108,7 +108,7 @@
       "sentiment": {
         "overall_score": 0.05,
         "trend": "stable",
-        "previous_score": 0.04,
+        "previous_score": 0.05,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -170,7 +170,6 @@
       "sparkline": [
         0.01,
         0.01,
-        0.01,
         -0.03,
         -0.03,
         -0.03,
@@ -197,6 +196,7 @@
         0.02,
         0.04,
         0.04,
+        0.05,
         0.05
       ]
     },
@@ -250,18 +250,18 @@
           "sentiment_score": 0.0
         },
         {
+          "title": "Show HN: I spent 10 years traveling and built a travel blog out of the data",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50655338",
+          "date": "2026-11-26",
+          "sentiment_score": 0.0
+        },
+        {
           "title": "The Railway security incident: what we rotated, why we moved to Google Cloud",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50628465",
           "date": "2026-11-24",
           "sentiment_score": 0.34
-        },
-        {
-          "title": "One Vulnearbility Hacks Google, WordPress, Roundcube, Debian 13, Zoom, Box, etc.",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50596281",
-          "date": "2026-11-22",
-          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
@@ -269,7 +269,6 @@
         0.06,
         0.06,
         0.06,
-        0.06,
         0.05,
         0.05,
         0.05,
@@ -291,6 +290,7 @@
         0.05,
         0.05,
         0.05,
+        0.03,
         0.03,
         0.03,
         0.03,
@@ -364,7 +364,6 @@
       "sparkline": [
         -0.01,
         -0.01,
-        -0.01,
         -0.07,
         -0.09,
         -0.0,
@@ -390,6 +389,7 @@
         0.09,
         0.05,
         0.02,
+        0.04,
         0.04,
         0.04
       ]
@@ -463,7 +463,6 @@
         -0.06,
         -0.06,
         -0.06,
-        -0.06,
         -0.04,
         -0.04,
         -0.04,
@@ -485,6 +484,7 @@
         -0.13,
         -0.12,
         -0.12,
+        -0.14,
         -0.14,
         -0.14,
         -0.14,
@@ -520,9 +520,9 @@
       },
       "top_headlines": [],
       "sparkline": [
+        0.0,
+        0.0,
         0,
-        0.0,
-        0.0,
         0,
         0,
         0,
@@ -557,7 +557,7 @@
       "sentiment": {
         "overall_score": 0.0,
         "trend": "stable",
-        "previous_score": 0,
+        "previous_score": 0.0,
         "confidence": "low",
         "sample_size": 1,
         "source_scores": {
@@ -617,7 +617,7 @@
         0,
         0,
         0,
-        0,
+        0.0,
         0.0
       ]
     },
@@ -662,10 +662,10 @@
         0,
         0,
         0,
+        -0.29,
+        -0.29,
+        -0.29,
         0,
-        -0.29,
-        -0.29,
-        -0.29,
         0,
         0,
         0,
@@ -721,7 +721,6 @@
       "sparkline": [
         -0.05,
         -0.05,
-        -0.05,
         0.17,
         0.17,
         0.0,
@@ -748,6 +747,7 @@
         0.0,
         0.0,
         0.0,
+        0.0,
         0.0
       ]
     },
@@ -755,8 +755,8 @@
       "name": "AT&T",
       "sentiment": {
         "overall_score": -0.08,
-        "trend": "improving",
-        "previous_score": -0.13,
+        "trend": "stable",
+        "previous_score": -0.08,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -819,7 +819,6 @@
         -0.05,
         -0.05,
         -0.05,
-        -0.05,
         -0.1,
         -0.1,
         -0.1,
@@ -845,6 +844,7 @@
         -0.13,
         -0.13,
         -0.13,
+        -0.08,
         -0.08
       ]
     },
@@ -881,7 +881,6 @@
         0.0,
         0.0,
         0.0,
-        0.0,
         0,
         0,
         0,
@@ -906,6 +905,7 @@
         0,
         0,
         0,
+        0,
         0
       ]
     },
@@ -914,7 +914,7 @@
       "sentiment": {
         "overall_score": -0.2,
         "trend": "stable",
-        "previous_score": -0.22,
+        "previous_score": -0.2,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -945,13 +945,6 @@
           "sentiment_score": 0.4019
         },
         {
-          "title": "Show HN: Paxi: Compare Waymo, Uber, Tesla Robotaxi, and Lyft Prices in One App",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50812444",
-          "date": "2026-12-08",
-          "sentiment_score": 0.0
-        },
-        {
           "title": "Mercedes reaches labour deal to secure German sites in cost row",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50775348",
@@ -971,10 +964,16 @@
           "url": "https://news.ycombinator.com/item?id=50709607",
           "date": "2026-12-01",
           "sentiment_score": -0.5106
+        },
+        {
+          "title": "Show HN: Web app to practice piano from a MIDI file",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50699112",
+          "date": "2026-11-30",
+          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
-        -0.13,
         -0.11,
         -0.11,
         -0.13,
@@ -1003,6 +1002,7 @@
         -0.21,
         -0.21,
         -0.22,
+        -0.2,
         -0.2
       ]
     },
@@ -1011,9 +1011,9 @@
       "sentiment": {
         "overall_score": -0.05,
         "trend": "stable",
-        "previous_score": -0.07,
+        "previous_score": -0.05,
         "confidence": "high",
-        "sample_size": 10,
+        "sample_size": 11,
         "source_scores": {
           "google_news": {
             "score": 0,
@@ -1021,7 +1021,7 @@
           },
           "hackernews": {
             "score": -0.05,
-            "count": 10
+            "count": 11
           },
           "reddit": {
             "score": 0,
@@ -1063,17 +1063,16 @@
           "sentiment_score": 0.0
         },
         {
-          "title": "Musk Endorses Autonomous Airstream Concept Built on Tesla Robovan",
+          "title": "Tesla, SpaceX Call Off Merger Talks",
           "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50778333",
-          "date": "2026-12-05",
-          "sentiment_score": 0.34
+          "url": "https://news.ycombinator.com/item?id=50794338",
+          "date": "2026-12-07",
+          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
         0.01,
         0.01,
-        0.01,
         0.02,
         -0.06,
         -0.04,
@@ -1100,6 +1099,7 @@
         -0.0,
         -0.07,
         -0.07,
+        -0.05,
         -0.05
       ]
     },
@@ -1220,7 +1220,6 @@
         0.0,
         0.0,
         0.0,
-        0.0,
         -0.15,
         -0.15,
         -0.15,
@@ -1241,6 +1240,7 @@
         -0.07,
         -0.07,
         -0.07,
+        0.07,
         0.07,
         0.07,
         0.07,
