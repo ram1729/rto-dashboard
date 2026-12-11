@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-12-09T10:07:56.691863Z",
+  "last_updated": "2026-12-11T05:34:35.271957Z",
   "scraper_log": {
-    "duration_sec": 242.17,
-    "total_articles": 121,
+    "duration_sec": 265.5,
+    "total_articles": 122,
     "errors": []
   },
   "companies": [
     {
       "name": "Amazon",
       "sentiment": {
-        "overall_score": -0.07,
-        "trend": "stable",
+        "overall_score": -0.13,
+        "trend": "declining",
         "previous_score": -0.07,
         "confidence": "high",
         "sample_size": 15,
@@ -20,7 +20,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": -0.07,
+            "score": -0.13,
             "count": 15
           },
           "reddit": {
@@ -34,6 +34,13 @@
         }
       },
       "top_headlines": [
+        {
+          "title": "Claude can't open Amazon, and Amazon's robots.txt disallows Claude agents",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50826493",
+          "date": "2026-12-09",
+          "sentiment_score": -0.1326
+        },
         {
           "title": "Amazon Delivery Robots Deployed in Austin",
           "source": "Hacker News",
@@ -61,17 +68,9 @@
           "url": "https://news.ycombinator.com/item?id=50746555",
           "date": "2026-12-03",
           "sentiment_score": 0.1779
-        },
-        {
-          "title": "Ariane 6 rocket launches 36 Amazon Leo satellites into orbit after",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50637124",
-          "date": "2026-11-25",
-          "sentiment_score": 0.1779
         }
       ],
       "sparkline": [
-        -0.12,
         -0.12,
         -0.11,
         -0.11,
@@ -100,7 +99,8 @@
         -0.1,
         -0.1,
         -0.07,
-        -0.07
+        -0.07,
+        -0.13
       ]
     },
     {
@@ -169,7 +169,6 @@
       ],
       "sparkline": [
         0.01,
-        0.01,
         -0.03,
         -0.03,
         -0.03,
@@ -196,6 +195,7 @@
         0.02,
         0.04,
         0.04,
+        0.05,
         0.05,
         0.05
       ]
@@ -243,6 +243,13 @@
           "sentiment_score": 0.0
         },
         {
+          "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50787943",
+          "date": "2026-12-06",
+          "sentiment_score": 0.0
+        },
+        {
           "title": "Tell HN: Laravel Sheets",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50742575",
@@ -255,20 +262,12 @@
           "url": "https://news.ycombinator.com/item?id=50655338",
           "date": "2026-11-26",
           "sentiment_score": 0.0
-        },
-        {
-          "title": "The Railway security incident: what we rotated, why we moved to Google Cloud",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50628465",
-          "date": "2026-11-24",
-          "sentiment_score": 0.34
         }
       ],
       "sparkline": [
         0.06,
         0.06,
         0.06,
-        0.06,
         0.05,
         0.05,
         0.05,
@@ -290,6 +289,7 @@
         0.05,
         0.05,
         0.05,
+        0.03,
         0.03,
         0.03,
         0.03,
@@ -326,6 +326,20 @@
       },
       "top_headlines": [
         {
+          "title": "Meta adds paid plan to Edits with more storage and higher AI limits",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50843641",
+          "date": "2026-12-10",
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "Ask HN: Will next-gen models need to RL on theory of mind of other models",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50843208",
+          "date": "2026-12-10",
+          "sentiment_score": 0.0
+        },
+        {
           "title": "Show HN: Widget Remote for Roku",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50803236",
@@ -340,29 +354,14 @@
           "sentiment_score": -0.1027
         },
         {
-          "title": "But Seriously. Re AI. We Want Our Primacy Back",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50814146",
-          "date": "2026-12-08",
-          "sentiment_score": -0.1531
-        },
-        {
           "title": "Show HN: Meta \u2013 Multi-repo workspaces and parallel Git worktree sets in Rust",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50746858",
           "date": "2026-12-03",
           "sentiment_score": 0.0
-        },
-        {
-          "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50714812",
-          "date": "2026-12-01",
-          "sentiment_score": -0.3182
         }
       ],
       "sparkline": [
-        -0.01,
         -0.01,
         -0.07,
         -0.09,
@@ -389,6 +388,7 @@
         0.09,
         0.05,
         0.02,
+        0.04,
         0.04,
         0.04,
         0.04
@@ -462,7 +462,6 @@
         -0.06,
         -0.06,
         -0.06,
-        -0.06,
         -0.04,
         -0.04,
         -0.04,
@@ -484,6 +483,7 @@
         -0.13,
         -0.12,
         -0.12,
+        -0.14,
         -0.14,
         -0.14,
         -0.14,
@@ -521,7 +521,7 @@
       "top_headlines": [],
       "sparkline": [
         0.0,
-        0.0,
+        0,
         0,
         0,
         0,
@@ -581,10 +581,10 @@
       },
       "top_headlines": [
         {
-          "title": "Is the AI Investment Cycle Durable? [pdf]",
+          "title": "Robotaxis Are Forecast to Become a $400B Market in 2035",
           "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50813736",
-          "date": "2026-12-08",
+          "url": "https://news.ycombinator.com/item?id=50847899",
+          "date": "2026-12-11",
           "sentiment_score": 0.0
         }
       ],
@@ -616,7 +616,7 @@
         0,
         0,
         0,
-        0,
+        0.0,
         0.0,
         0.0
       ]
@@ -661,10 +661,10 @@
         0,
         0,
         0,
+        -0.29,
+        -0.29,
+        -0.29,
         0,
-        -0.29,
-        -0.29,
-        -0.29,
         0,
         0,
         0,
@@ -720,7 +720,6 @@
       ],
       "sparkline": [
         -0.05,
-        -0.05,
         0.17,
         0.17,
         0.0,
@@ -748,13 +747,14 @@
         0.0,
         0.0,
         0.0,
+        0.0,
         0.0
       ]
     },
     {
       "name": "AT&T",
       "sentiment": {
-        "overall_score": -0.08,
+        "overall_score": -0.03,
         "trend": "stable",
         "previous_score": -0.08,
         "confidence": "high",
@@ -765,7 +765,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": -0.08,
+            "score": -0.03,
             "count": 15
           },
           "reddit": {
@@ -779,6 +779,13 @@
         }
       },
       "top_headlines": [
+        {
+          "title": "Attention really is all you need",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50843521",
+          "date": "2026-12-10",
+          "sentiment_score": 0.0
+        },
         {
           "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
           "source": "Hacker News",
@@ -806,17 +813,9 @@
           "url": "https://news.ycombinator.com/item?id=50776982",
           "date": "2026-12-05",
           "sentiment_score": 0.0
-        },
-        {
-          "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50762585",
-          "date": "2026-12-04",
-          "sentiment_score": -0.4767
         }
       ],
       "sparkline": [
-        -0.05,
         -0.05,
         -0.05,
         -0.1,
@@ -845,7 +844,8 @@
         -0.13,
         -0.13,
         -0.08,
-        -0.08
+        -0.08,
+        -0.03
       ]
     },
     {
@@ -880,7 +880,6 @@
         0.0,
         0.0,
         0.0,
-        0.0,
         0,
         0,
         0,
@@ -906,13 +905,14 @@
         0,
         0,
         0,
+        0,
         0
       ]
     },
     {
       "name": "Dell",
       "sentiment": {
-        "overall_score": -0.2,
+        "overall_score": -0.18,
         "trend": "stable",
         "previous_score": -0.2,
         "confidence": "high",
@@ -923,7 +923,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": -0.2,
+            "score": -0.18,
             "count": 15
           },
           "reddit": {
@@ -938,11 +938,18 @@
       },
       "top_headlines": [
         {
-          "title": "Tell HN: Ten years ago I asked HN for help",
+          "title": "Digital euro deal: innovation to secure sovereignty, privacy and stability",
           "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50805617",
-          "date": "2026-12-08",
-          "sentiment_score": 0.4019
+          "url": "https://news.ycombinator.com/item?id=50837715",
+          "date": "2026-12-10",
+          "sentiment_score": 0.6124
+        },
+        {
+          "title": "EU reaches deal on digital Euro",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50837314",
+          "date": "2026-12-10",
+          "sentiment_score": 0.0516
         },
         {
           "title": "Mercedes reaches labour deal to secure German sites in cost row",
@@ -964,17 +971,9 @@
           "url": "https://news.ycombinator.com/item?id=50709607",
           "date": "2026-12-01",
           "sentiment_score": -0.5106
-        },
-        {
-          "title": "Show HN: Web app to practice piano from a MIDI file",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50699112",
-          "date": "2026-11-30",
-          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
-        -0.11,
         -0.11,
         -0.13,
         -0.12,
@@ -1003,25 +1002,26 @@
         -0.21,
         -0.22,
         -0.2,
-        -0.2
+        -0.2,
+        -0.18
       ]
     },
     {
       "name": "Tesla",
       "sentiment": {
-        "overall_score": -0.05,
+        "overall_score": -0.0,
         "trend": "stable",
         "previous_score": -0.05,
-        "confidence": "high",
-        "sample_size": 11,
+        "confidence": "medium",
+        "sample_size": 9,
         "source_scores": {
           "google_news": {
             "score": 0,
             "count": 0
           },
           "hackernews": {
-            "score": -0.05,
-            "count": 11
+            "score": -0.0,
+            "count": 9
           },
           "reddit": {
             "score": 0,
@@ -1035,25 +1035,18 @@
       },
       "top_headlines": [
         {
+          "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis and AI data",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50839175",
+          "date": "2026-12-10",
+          "sentiment_score": 0.0
+        },
+        {
           "title": "Show HN: Paxi: Compare Waymo, Uber, Tesla Robotaxi, and Lyft Prices in One App",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50812444",
           "date": "2026-12-08",
           "sentiment_score": 0.0
-        },
-        {
-          "title": "A Valuation Hurdle Torpedoed the Tesla-SpaceX Merger at the 11th Hour",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50807811",
-          "date": "2026-12-08",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "Nvidia and other AI stocks drag Wall Street lower as Tesla tumbles 10%",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50804048",
-          "date": "2026-12-08",
-          "sentiment_score": -0.4767
         },
         {
           "title": "Tesla and SpaceX end talks over merger",
@@ -1063,16 +1056,22 @@
           "sentiment_score": 0.0
         },
         {
-          "title": "Tesla, SpaceX Call Off Merger Talks",
+          "title": "Musk Endorses Autonomous Airstream Concept Built on Tesla Robovan",
           "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50794338",
-          "date": "2026-12-07",
+          "url": "https://news.ycombinator.com/item?id=50778333",
+          "date": "2026-12-05",
+          "sentiment_score": 0.34
+        },
+        {
+          "title": "Tesla sued its ex-Optimus lead. He kept building robot hands [video]",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50689742",
+          "date": "2026-11-29",
           "sentiment_score": 0.0
         }
       ],
       "sparkline": [
         0.01,
-        0.01,
         0.02,
         -0.06,
         -0.04,
@@ -1100,7 +1099,8 @@
         -0.07,
         -0.07,
         -0.05,
-        -0.05
+        -0.05,
+        -0.0
       ]
     },
     {
@@ -1167,19 +1167,19 @@
     {
       "name": "Cisco",
       "sentiment": {
-        "overall_score": 0.07,
+        "overall_score": 0.03,
         "trend": "stable",
         "previous_score": 0.07,
-        "confidence": "low",
-        "sample_size": 3,
+        "confidence": "medium",
+        "sample_size": 6,
         "source_scores": {
           "google_news": {
             "score": 0,
             "count": 0
           },
           "hackernews": {
-            "score": 0.07,
-            "count": 3
+            "score": 0.03,
+            "count": 6
           },
           "reddit": {
             "score": 0,
@@ -1193,6 +1193,27 @@
       },
       "top_headlines": [
         {
+          "title": "Shell2Doom \u2013 AI Deployed Doom on Rooted Cisco IP Phones",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50836459",
+          "date": "2026-12-10",
+          "sentiment_score": -0.4019
+        },
+        {
+          "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50831338",
+          "date": "2026-12-10",
+          "sentiment_score": 0.6249
+        },
+        {
+          "title": "Hyundai's hydrogen EV drove 912 miles straight, beating Toyota's world record",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50843513",
+          "date": "2026-12-10",
+          "sentiment_score": -0.2732
+        },
+        {
           "title": "Ask HN: Hybrid or Pure PQC?",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50762488",
@@ -1205,17 +1226,9 @@
           "url": "https://news.ycombinator.com/item?id=50699113",
           "date": "2026-11-30",
           "sentiment_score": 0.2023
-        },
-        {
-          "title": "Humanity's oldest art is being erased by climate change",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50588262",
-          "date": "2026-11-21",
-          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
-        0.0,
         0.0,
         0.0,
         0.0,
@@ -1244,7 +1257,8 @@
         0.07,
         0.07,
         0.07,
-        0.07
+        0.07,
+        0.03
       ]
     }
   ]
