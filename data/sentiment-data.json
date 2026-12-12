@@ -1,17 +1,17 @@
 {
-  "last_updated": "2026-12-11T05:34:35.271957Z",
+  "last_updated": "2026-12-12T05:24:33.125556Z",
   "scraper_log": {
-    "duration_sec": 265.5,
-    "total_articles": 122,
+    "duration_sec": 225.25,
+    "total_articles": 125,
     "errors": []
   },
   "companies": [
     {
       "name": "Amazon",
       "sentiment": {
-        "overall_score": -0.13,
-        "trend": "declining",
-        "previous_score": -0.07,
+        "overall_score": -0.15,
+        "trend": "stable",
+        "previous_score": -0.13,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -20,7 +20,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": -0.13,
+            "score": -0.15,
             "count": 15
           },
           "reddit": {
@@ -71,7 +71,6 @@
         }
       ],
       "sparkline": [
-        -0.12,
         -0.11,
         -0.11,
         -0.11,
@@ -100,7 +99,8 @@
         -0.1,
         -0.07,
         -0.07,
-        -0.13
+        -0.13,
+        -0.15
       ]
     },
     {
@@ -168,7 +168,6 @@
         }
       ],
       "sparkline": [
-        0.01,
         -0.03,
         -0.03,
         -0.03,
@@ -195,6 +194,7 @@
         0.02,
         0.04,
         0.04,
+        0.05,
         0.05,
         0.05,
         0.05
@@ -229,6 +229,13 @@
       },
       "top_headlines": [
         {
+          "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50835309",
+          "date": "2026-12-10",
+          "sentiment_score": 0.0
+        },
+        {
           "title": "Show HN: Sheets to Calendar \u2013 Sync Google Sheets Rows to Google Calendar",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50808451",
@@ -255,19 +262,11 @@
           "url": "https://news.ycombinator.com/item?id=50742575",
           "date": "2026-12-03",
           "sentiment_score": 0.0
-        },
-        {
-          "title": "Show HN: I spent 10 years traveling and built a travel blog out of the data",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50655338",
-          "date": "2026-11-26",
-          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
         0.06,
         0.06,
-        0.06,
         0.05,
         0.05,
         0.05,
@@ -289,6 +288,7 @@
         0.05,
         0.05,
         0.05,
+        0.03,
         0.03,
         0.03,
         0.03,
@@ -300,7 +300,7 @@
     {
       "name": "Meta",
       "sentiment": {
-        "overall_score": 0.04,
+        "overall_score": 0.09,
         "trend": "stable",
         "previous_score": 0.04,
         "confidence": "high",
@@ -311,7 +311,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": 0.04,
+            "score": 0.09,
             "count": 15
           },
           "reddit": {
@@ -326,16 +326,23 @@
       },
       "top_headlines": [
         {
-          "title": "Meta adds paid plan to Edits with more storage and higher AI limits",
+          "title": "7 weeks of resale data: Labubu and Space Jams fell, UGGs and Ray-Ban Meta rose",
           "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50843641",
-          "date": "2026-12-10",
+          "url": "https://news.ycombinator.com/item?id=50859817",
+          "date": "2026-12-11",
           "sentiment_score": 0.0
         },
         {
-          "title": "Ask HN: Will next-gen models need to RL on theory of mind of other models",
+          "title": "Show HN: I built a better search for used mountain bikes on eBay UK",
           "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50843208",
+          "url": "https://news.ycombinator.com/item?id=50854467",
+          "date": "2026-12-11",
+          "sentiment_score": 0.4404
+        },
+        {
+          "title": "Meta adds paid plan to Edits with more storage and higher AI limits",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50843641",
           "date": "2026-12-10",
           "sentiment_score": 0.0
         },
@@ -352,17 +359,9 @@
           "url": "https://news.ycombinator.com/item?id=50814817",
           "date": "2026-12-08",
           "sentiment_score": -0.1027
-        },
-        {
-          "title": "Show HN: Meta \u2013 Multi-repo workspaces and parallel Git worktree sets in Rust",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50746858",
-          "date": "2026-12-03",
-          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
-        -0.01,
         -0.07,
         -0.09,
         -0.0,
@@ -391,7 +390,8 @@
         0.04,
         0.04,
         0.04,
-        0.04
+        0.04,
+        0.09
       ]
     },
     {
@@ -461,7 +461,6 @@
       "sparkline": [
         -0.06,
         -0.06,
-        -0.06,
         -0.04,
         -0.04,
         -0.04,
@@ -483,6 +482,7 @@
         -0.13,
         -0.12,
         -0.12,
+        -0.14,
         -0.14,
         -0.14,
         -0.14,
@@ -520,7 +520,7 @@
       },
       "top_headlines": [],
       "sparkline": [
-        0.0,
+        0,
         0,
         0,
         0,
@@ -615,7 +615,7 @@
         0,
         0,
         0,
-        0,
+        0.0,
         0.0,
         0.0,
         0.0
@@ -660,10 +660,10 @@
         0,
         0,
         0,
+        -0.29,
+        -0.29,
+        -0.29,
         0,
-        -0.29,
-        -0.29,
-        -0.29,
         0,
         0,
         0,
@@ -719,7 +719,6 @@
         }
       ],
       "sparkline": [
-        -0.05,
         0.17,
         0.17,
         0.0,
@@ -748,6 +747,7 @@
         0.0,
         0.0,
         0.0,
+        0.0,
         0.0
       ]
     },
@@ -756,7 +756,7 @@
       "sentiment": {
         "overall_score": -0.03,
         "trend": "stable",
-        "previous_score": -0.08,
+        "previous_score": -0.03,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -817,7 +817,6 @@
       ],
       "sparkline": [
         -0.05,
-        -0.05,
         -0.1,
         -0.1,
         -0.1,
@@ -845,6 +844,7 @@
         -0.13,
         -0.08,
         -0.08,
+        -0.03,
         -0.03
       ]
     },
@@ -879,7 +879,6 @@
       "sparkline": [
         0.0,
         0.0,
-        0.0,
         0,
         0,
         0,
@@ -906,15 +905,16 @@
         0,
         0,
         0,
+        0,
         0
       ]
     },
     {
       "name": "Dell",
       "sentiment": {
-        "overall_score": -0.18,
+        "overall_score": -0.15,
         "trend": "stable",
-        "previous_score": -0.2,
+        "previous_score": -0.18,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -923,7 +923,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": -0.18,
+            "score": -0.15,
             "count": 15
           },
           "reddit": {
@@ -937,6 +937,13 @@
         }
       },
       "top_headlines": [
+        {
+          "title": "Show HN: I built a better search for used mountain bikes on eBay UK",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50854467",
+          "date": "2026-12-11",
+          "sentiment_score": 0.4404
+        },
         {
           "title": "Digital euro deal: innovation to secure sovereignty, privacy and stability",
           "source": "Hacker News",
@@ -964,17 +971,9 @@
           "url": "https://news.ycombinator.com/item?id=50718066",
           "date": "2026-12-01",
           "sentiment_score": -0.6204
-        },
-        {
-          "title": "Apple's Rotten Source",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50709607",
-          "date": "2026-12-01",
-          "sentiment_score": -0.5106
         }
       ],
       "sparkline": [
-        -0.11,
         -0.13,
         -0.12,
         -0.2,
@@ -1003,25 +1002,26 @@
         -0.22,
         -0.2,
         -0.2,
-        -0.18
+        -0.18,
+        -0.15
       ]
     },
     {
       "name": "Tesla",
       "sentiment": {
-        "overall_score": -0.0,
+        "overall_score": -0.02,
         "trend": "stable",
-        "previous_score": -0.05,
-        "confidence": "medium",
-        "sample_size": 9,
+        "previous_score": -0.0,
+        "confidence": "high",
+        "sample_size": 12,
         "source_scores": {
           "google_news": {
             "score": 0,
             "count": 0
           },
           "hackernews": {
-            "score": -0.0,
-            "count": 9
+            "score": -0.02,
+            "count": 12
           },
           "reddit": {
             "score": 0,
@@ -1034,6 +1034,20 @@
         }
       },
       "top_headlines": [
+        {
+          "title": "She Took Tesla, Einstein and Hitler to the Future for One Hour [video]",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50861630",
+          "date": "2026-12-12",
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "Europeans split on Tesla's self-driving tech as EU vote nears",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50852264",
+          "date": "2026-12-11",
+          "sentiment_score": 0.0
+        },
         {
           "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis and AI data",
           "source": "Hacker News",
@@ -1054,24 +1068,9 @@
           "url": "https://news.ycombinator.com/item?id=50794287",
           "date": "2026-12-07",
           "sentiment_score": 0.0
-        },
-        {
-          "title": "Musk Endorses Autonomous Airstream Concept Built on Tesla Robovan",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50778333",
-          "date": "2026-12-05",
-          "sentiment_score": 0.34
-        },
-        {
-          "title": "Tesla sued its ex-Optimus lead. He kept building robot hands [video]",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50689742",
-          "date": "2026-11-29",
-          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
-        0.01,
         0.02,
         -0.06,
         -0.04,
@@ -1100,7 +1099,8 @@
         -0.07,
         -0.05,
         -0.05,
-        -0.0
+        -0.0,
+        -0.02
       ]
     },
     {
@@ -1169,7 +1169,7 @@
       "sentiment": {
         "overall_score": 0.03,
         "trend": "stable",
-        "previous_score": 0.07,
+        "previous_score": 0.03,
         "confidence": "medium",
         "sample_size": 6,
         "source_scores": {
@@ -1232,7 +1232,6 @@
         0.0,
         0.0,
         0.0,
-        0.0,
         -0.15,
         -0.15,
         -0.15,
@@ -1258,6 +1257,7 @@
         0.07,
         0.07,
         0.07,
+        0.03,
         0.03
       ]
     }
