@@ -1,17 +1,17 @@
 {
-  "last_updated": "2026-12-16T05:48:18.740077Z",
+  "last_updated": "2026-12-16T20:59:58.953886Z",
   "scraper_log": {
-    "duration_sec": 244.38,
-    "total_articles": 127,
+    "duration_sec": 219.17,
+    "total_articles": 121,
     "errors": []
   },
   "companies": [
     {
       "name": "Amazon",
       "sentiment": {
-        "overall_score": 0.07,
+        "overall_score": 0.18,
         "trend": "improving",
-        "previous_score": -0.16,
+        "previous_score": 0.07,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -20,7 +20,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": 0.07,
+            "score": 0.18,
             "count": 15
           },
           "reddit": {
@@ -38,13 +38,6 @@
           "title": "Brazilian Indigenous leader Raoni, Amazon rainforest defender, dies at 94",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50894949",
-          "date": "2026-12-14",
-          "sentiment_score": 0.2732
-        },
-        {
-          "title": "Raoni, Amazon rainforest defender and Indigenous chief, dies at 94",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50898100",
           "date": "2026-12-14",
           "sentiment_score": 0.2732
         },
@@ -68,10 +61,16 @@
           "url": "https://news.ycombinator.com/item?id=50826493",
           "date": "2026-12-09",
           "sentiment_score": -0.1326
+        },
+        {
+          "title": "Amazon Bee Eclipse Review: $100 AI Note-Taker with Lots of Room for Improvement",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50822849",
+          "date": "2026-12-09",
+          "sentiment_score": 0.5719
         }
       ],
       "sparkline": [
-        -0.11,
         -0.12,
         -0.1,
         -0.1,
@@ -100,7 +99,8 @@
         -0.15,
         -0.16,
         -0.16,
-        0.07
+        0.07,
+        0.18
       ]
     },
     {
@@ -168,7 +168,6 @@
         }
       ],
       "sparkline": [
-        -0.03,
         -0.01,
         -0.01,
         -0.01,
@@ -197,6 +196,7 @@
         0.05,
         0.05,
         0.05,
+        0.05,
         0.05
       ]
     },
@@ -204,8 +204,8 @@
       "name": "Google",
       "sentiment": {
         "overall_score": 0.09,
-        "trend": "improving",
-        "previous_score": 0.03,
+        "trend": "stable",
+        "previous_score": 0.09,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -267,7 +267,6 @@
       "sparkline": [
         0.05,
         0.05,
-        0.05,
         0.07,
         0.07,
         0.07,
@@ -294,6 +293,7 @@
         0.03,
         0.03,
         0.03,
+        0.09,
         0.09
       ]
     },
@@ -326,6 +326,13 @@
       },
       "top_headlines": [
         {
+          "title": "Meta's Big Data Center Push Is Off to a Rocky Start",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50920601",
+          "date": "2026-12-16",
+          "sentiment_score": 0.0
+        },
+        {
           "title": "I banned Meta's externalagent and you should consider it too",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50902975",
@@ -352,17 +359,9 @@
           "url": "https://news.ycombinator.com/item?id=50854467",
           "date": "2026-12-11",
           "sentiment_score": 0.4404
-        },
-        {
-          "title": "Show HN: Widget Remote for Roku",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50803236",
-          "date": "2026-12-08",
-          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
-        0.06,
         0.06,
         0.03,
         0.01,
@@ -391,14 +390,15 @@
         0.09,
         0.06,
         0.06,
+        0.06,
         0.06
       ]
     },
     {
       "name": "Microsoft",
       "sentiment": {
-        "overall_score": -0.18,
-        "trend": "stable",
+        "overall_score": -0.11,
+        "trend": "improving",
         "previous_score": -0.18,
         "confidence": "high",
         "sample_size": 15,
@@ -408,7 +408,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": -0.18,
+            "score": -0.11,
             "count": 15
           },
           "reddit": {
@@ -473,7 +473,6 @@
         -0.04,
         -0.04,
         -0.04,
-        -0.04,
         -0.13,
         -0.13,
         -0.13,
@@ -488,7 +487,8 @@
         -0.14,
         -0.18,
         -0.18,
-        -0.18
+        -0.18,
+        -0.11
       ]
     },
     {
@@ -556,8 +556,8 @@
       "name": "Goldman Sachs",
       "sentiment": {
         "overall_score": 0.0,
-        "trend": "improving",
-        "previous_score": -0.14,
+        "trend": "stable",
+        "previous_score": 0.0,
         "confidence": "low",
         "sample_size": 1,
         "source_scores": {
@@ -611,13 +611,13 @@
         0,
         0,
         0,
-        0,
         0.0,
         0.0,
         0.0,
         0.0,
         -0.14,
         -0.14,
+        0.0,
         0.0
       ]
     },
@@ -656,10 +656,10 @@
         0,
         0,
         0,
+        -0.29,
+        -0.29,
+        -0.29,
         0,
-        -0.29,
-        -0.29,
-        -0.29,
         0,
         0,
         0,
@@ -686,8 +686,8 @@
       "name": "Salesforce",
       "sentiment": {
         "overall_score": 0.0,
-        "trend": "improving",
-        "previous_score": -0.11,
+        "trend": "stable",
+        "previous_score": 0.0,
         "confidence": "low",
         "sample_size": 1,
         "source_scores": {
@@ -719,7 +719,6 @@
         }
       ],
       "sparkline": [
-        0.0,
         -0.16,
         -0.16,
         0.0,
@@ -748,15 +747,16 @@
         0.0,
         -0.11,
         -0.11,
+        0.0,
         0.0
       ]
     },
     {
       "name": "AT&T",
       "sentiment": {
-        "overall_score": -0.01,
+        "overall_score": -0.05,
         "trend": "stable",
-        "previous_score": -0.05,
+        "previous_score": -0.01,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -765,7 +765,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": -0.01,
+            "score": -0.05,
             "count": 15
           },
           "reddit": {
@@ -779,6 +779,13 @@
         }
       },
       "top_headlines": [
+        {
+          "title": "AI attack tools are making margin calls on tech debt",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50914441",
+          "date": "2026-12-16",
+          "sentiment_score": -0.6808
+        },
         {
           "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
           "source": "Hacker News",
@@ -806,17 +813,9 @@
           "url": "https://news.ycombinator.com/item?id=50843521",
           "date": "2026-12-10",
           "sentiment_score": 0.0
-        },
-        {
-          "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50812001",
-          "date": "2026-12-08",
-          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
-        -0.1,
         -0.1,
         -0.1,
         -0.11,
@@ -845,7 +844,8 @@
         -0.03,
         -0.05,
         -0.05,
-        -0.01
+        -0.01,
+        -0.05
       ]
     },
     {
@@ -896,7 +896,6 @@
         0,
         0,
         0,
-        0,
         0.16,
         0.16,
         -0.05,
@@ -914,15 +913,16 @@
         0,
         0,
         0.0,
+        0.0,
         0.0
       ]
     },
     {
       "name": "Dell",
       "sentiment": {
-        "overall_score": -0.2,
-        "trend": "declining",
-        "previous_score": -0.13,
+        "overall_score": -0.12,
+        "trend": "improving",
+        "previous_score": -0.2,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -931,7 +931,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": -0.2,
+            "score": -0.12,
             "count": 15
           },
           "reddit": {
@@ -945,13 +945,6 @@
         }
       },
       "top_headlines": [
-        {
-          "title": "Show HN: PowerConnectCli \u2013 CLI config tool for Dell PowerConnect 28xx switches",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50897252",
-          "date": "2026-12-14",
-          "sentiment_score": 0.0
-        },
         {
           "title": "GTA 6 Devs Explain Why They Voted Against Rockstar Union Deal",
           "source": "Hacker News",
@@ -967,22 +960,28 @@
           "sentiment_score": -0.1779
         },
         {
+          "title": "Show HN: Kado\u2013A free, ad-supported LLM API for consumer app developers",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50865741",
+          "date": "2026-12-12",
+          "sentiment_score": 0.5106
+        },
+        {
+          "title": "Show HN: I built a better search for used mountain bikes on eBay UK",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50854467",
+          "date": "2026-12-11",
+          "sentiment_score": 0.4404
+        },
+        {
           "title": "Digital euro deal: innovation to secure sovereignty, privacy and stability",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50837715",
           "date": "2026-12-10",
           "sentiment_score": 0.6124
-        },
-        {
-          "title": "Mercedes reaches labour deal to secure German sites in cost row",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50775348",
-          "date": "2026-12-05",
-          "sentiment_score": 0.3818
         }
       ],
       "sparkline": [
-        -0.15,
         -0.18,
         -0.18,
         -0.18,
@@ -1011,25 +1010,26 @@
         -0.15,
         -0.12,
         -0.13,
-        -0.2
+        -0.2,
+        -0.12
       ]
     },
     {
       "name": "Tesla",
       "sentiment": {
-        "overall_score": 0.07,
+        "overall_score": 0.04,
         "trend": "stable",
-        "previous_score": 0.04,
-        "confidence": "high",
-        "sample_size": 12,
+        "previous_score": 0.07,
+        "confidence": "medium",
+        "sample_size": 8,
         "source_scores": {
           "google_news": {
             "score": 0,
             "count": 0
           },
           "hackernews": {
-            "score": 0.07,
-            "count": 12
+            "score": 0.04,
+            "count": 8
           },
           "reddit": {
             "score": 0,
@@ -1043,11 +1043,18 @@
       },
       "top_headlines": [
         {
-          "title": "Tesla: Assisted driving system wins EU approval",
+          "title": "Tesla gets green light to sell assisted-driving software across the EU",
           "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50903579",
-          "date": "2026-12-15",
-          "sentiment_score": 0.7783
+          "url": "https://news.ycombinator.com/item?id=50919829",
+          "date": "2026-12-16",
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "Tesla: Self-driving system approved for whole of EU",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50920392",
+          "date": "2026-12-16",
+          "sentiment_score": 0.4215
         },
         {
           "title": "Show HN: Apogee, Star Wars inspired game in 2 hours using Astra 6.3",
@@ -1057,29 +1064,21 @@
           "sentiment_score": -0.1027
         },
         {
-          "title": "Europeans split on Tesla's self-driving tech as EU vote nears",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50895750",
-          "date": "2026-12-14",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "Show HN: PlexCast \u2013 Self-hosted Plex radio for Tesla and smart screens",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50882986",
-          "date": "2026-12-13",
-          "sentiment_score": 0.4019
-        },
-        {
           "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis and AI data",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50839175",
           "date": "2026-12-10",
           "sentiment_score": 0.0
+        },
+        {
+          "title": "Show HN: Paxi: Compare Waymo, Uber, Tesla Robotaxi, and Lyft Prices in One App",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50812444",
+          "date": "2026-12-08",
+          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
-        -0.04,
         -0.06,
         -0.06,
         -0.0,
@@ -1108,7 +1107,8 @@
         -0.02,
         -0.0,
         0.04,
-        0.07
+        0.07,
+        0.04
       ]
     },
     {
@@ -1175,19 +1175,19 @@
     {
       "name": "Cisco",
       "sentiment": {
-        "overall_score": 0.06,
+        "overall_score": 0.09,
         "trend": "stable",
-        "previous_score": 0.07,
+        "previous_score": 0.06,
         "confidence": "medium",
-        "sample_size": 7,
+        "sample_size": 5,
         "source_scores": {
           "google_news": {
             "score": 0,
             "count": 0
           },
           "hackernews": {
-            "score": 0.06,
-            "count": 7
+            "score": 0.09,
+            "count": 5
           },
           "reddit": {
             "score": 0,
@@ -1200,20 +1200,6 @@
         }
       },
       "top_headlines": [
-        {
-          "title": "BYD's 5-minute EV chargers are coming to the UK",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50901913",
-          "date": "2026-12-15",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "OpenDNS Service Unavailable to Users in Belgium",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50881179",
-          "date": "2026-12-13",
-          "sentiment_score": 0.0
-        },
         {
           "title": "Shell2Doom \u2013 AI Deployed Doom on Rooted Cisco IP Phones",
           "source": "Hacker News",
@@ -1234,10 +1220,23 @@
           "url": "https://news.ycombinator.com/item?id=50762488",
           "date": "2026-12-04",
           "sentiment_score": 0.0
+        },
+        {
+          "title": "Record-Setting Robot Can Solve a Rubik's Cube Faster Than You Can Blink (2025)",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50699113",
+          "date": "2026-11-30",
+          "sentiment_score": 0.2023
+        },
+        {
+          "title": "Humanity's oldest art is being erased by climate change",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50588262",
+          "date": "2026-11-21",
+          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
-        -0.15,
         -0.15,
         -0.15,
         -0.04,
@@ -1266,7 +1265,8 @@
         0.03,
         0.09,
         0.07,
-        0.06
+        0.06,
+        0.09
       ]
     }
   ]
