@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-17T05:01:28.186911Z",
+  "last_updated": "2026-12-17T17:52:51.589988Z",
   "scraper_log": {
-    "duration_sec": 264.97,
-    "total_articles": 122,
+    "duration_sec": 247.06,
+    "total_articles": 128,
     "errors": []
   },
   "companies": [
@@ -91,7 +91,6 @@
         -0.1,
         -0.1,
         -0.1,
-        -0.1,
         -0.07,
         -0.07,
         -0.13,
@@ -99,6 +98,7 @@
         -0.16,
         -0.16,
         0.07,
+        0.18,
         0.18,
         0.18
       ]
@@ -132,6 +132,13 @@
       },
       "top_headlines": [
         {
+          "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50936289",
+          "date": "2026-12-17",
+          "sentiment_score": 0.0
+        },
+        {
           "title": "AirPort Base Stations: Will Apple Ever Release Wi-Fi Routers Again?",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50863124",
@@ -158,17 +165,9 @@
           "url": "https://news.ycombinator.com/item?id=50767483",
           "date": "2026-12-04",
           "sentiment_score": 0.0
-        },
-        {
-          "title": "Show HN: Playing Ranked Rocket League on Apple Silicon (Obelisk)",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50728227",
-          "date": "2026-12-02",
-          "sentiment_score": 0.2023
         }
       ],
       "sparkline": [
-        -0.01,
         -0.01,
         -0.01,
         -0.01,
@@ -197,13 +196,14 @@
         0.05,
         0.05,
         0.05,
+        0.05,
         0.05
       ]
     },
     {
       "name": "Google",
       "sentiment": {
-        "overall_score": 0.09,
+        "overall_score": 0.06,
         "trend": "stable",
         "previous_score": 0.09,
         "confidence": "high",
@@ -214,7 +214,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": 0.09,
+            "score": 0.06,
             "count": 15
           },
           "reddit": {
@@ -236,6 +236,13 @@
           "sentiment_score": 0.4588
         },
         {
+          "title": "Stationary Waymos Do Not Supply Data To Google Maps Journey Times",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50866559",
+          "date": "2026-12-12",
+          "sentiment_score": 0.0
+        },
+        {
           "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50835309",
@@ -255,17 +262,9 @@
           "url": "https://news.ycombinator.com/item?id=50813084",
           "date": "2026-12-08",
           "sentiment_score": 0.0
-        },
-        {
-          "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50787943",
-          "date": "2026-12-06",
-          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
-        0.05,
         0.07,
         0.07,
         0.07,
@@ -294,7 +293,8 @@
         0.03,
         0.09,
         0.09,
-        0.09
+        0.09,
+        0.06
       ]
     },
     {
@@ -302,7 +302,7 @@
       "sentiment": {
         "overall_score": 0.09,
         "trend": "stable",
-        "previous_score": 0.06,
+        "previous_score": 0.09,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -362,7 +362,6 @@
         }
       ],
       "sparkline": [
-        0.03,
         0.01,
         0.03,
         -0.08,
@@ -391,6 +390,7 @@
         0.06,
         0.06,
         0.06,
+        0.09,
         0.09
       ]
     },
@@ -423,6 +423,13 @@
       },
       "top_headlines": [
         {
+          "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50936289",
+          "date": "2026-12-17",
+          "sentiment_score": 0.0
+        },
+        {
           "title": "Show HN: Lightweight glTF Exports of Microsoft's Rocketbox Avatars for Three.js",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50868786",
@@ -449,13 +456,6 @@
           "url": "https://news.ycombinator.com/item?id=50754945",
           "date": "2026-12-04",
           "sentiment_score": 0.0
-        },
-        {
-          "title": "Show HN: Locally \u2013 a local cloud emulator for Azure and Microsoft Entra",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50746036",
-          "date": "2026-12-03",
-          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
@@ -471,7 +471,6 @@
         -0.04,
         -0.04,
         -0.04,
-        -0.04,
         -0.13,
         -0.13,
         -0.13,
@@ -487,6 +486,7 @@
         -0.18,
         -0.18,
         -0.18,
+        -0.11,
         -0.11,
         -0.11
       ]
@@ -609,13 +609,13 @@
         0,
         0,
         0,
-        0,
         0.0,
         0.0,
         0.0,
         0.0,
         -0.14,
         -0.14,
+        0.0,
         0.0,
         0.0,
         0.0
@@ -624,70 +624,9 @@
     {
       "name": "Bank of America",
       "sentiment": {
-        "overall_score": 0,
-        "trend": "stable",
+        "overall_score": -0.1,
+        "trend": "declining",
         "previous_score": 0,
-        "confidence": "low",
-        "sample_size": 0,
-        "source_scores": {
-          "google_news": {
-            "score": 0,
-            "count": 0
-          },
-          "hackernews": {
-            "score": 0,
-            "count": 0
-          },
-          "reddit": {
-            "score": 0,
-            "count": 0
-          },
-          "gdelt": {
-            "score": 0,
-            "count": 0
-          }
-        }
-      },
-      "top_headlines": [],
-      "sparkline": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        -0.29,
-        -0.29,
-        -0.29,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ]
-    },
-    {
-      "name": "Salesforce",
-      "sentiment": {
-        "overall_score": 0.0,
-        "trend": "stable",
-        "previous_score": 0.0,
         "confidence": "low",
         "sample_size": 1,
         "source_scores": {
@@ -696,7 +635,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": 0.0,
+            "score": -0.1,
             "count": 1
           },
           "reddit": {
@@ -711,6 +650,89 @@
       },
       "top_headlines": [
         {
+          "title": "Show HN: ParfumTracker \u2013 Track fragrance prices across the US and pay less",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50934456",
+          "date": "2026-12-17",
+          "sentiment_score": -0.1027
+        }
+      ],
+      "sparkline": [
+        0,
+        0,
+        0,
+        0,
+        -0.29,
+        -0.29,
+        -0.29,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -0.1
+      ]
+    },
+    {
+      "name": "Salesforce",
+      "sentiment": {
+        "overall_score": 0.17,
+        "trend": "improving",
+        "previous_score": 0.0,
+        "confidence": "low",
+        "sample_size": 3,
+        "source_scores": {
+          "google_news": {
+            "score": 0,
+            "count": 0
+          },
+          "hackernews": {
+            "score": 0.17,
+            "count": 3
+          },
+          "reddit": {
+            "score": 0,
+            "count": 0
+          },
+          "gdelt": {
+            "score": 0,
+            "count": 0
+          }
+        }
+      },
+      "top_headlines": [
+        {
+          "title": "Show HN: GTFS.media \u2013 Open-source live displays, maps, and schedules, from GTFS",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50936750",
+          "date": "2026-12-17",
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "Salesforce's new decision model (Koa Decisions (Preview)) tops AA Decision Index",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50939265",
+          "date": "2026-12-17",
+          "sentiment_score": 0.5106
+        },
+        {
           "title": "Ask HN: Harness vs. Feature Factories",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50618223",
@@ -719,7 +741,6 @@
         }
       ],
       "sparkline": [
-        -0.16,
         0.0,
         -0.16,
         -0.16,
@@ -748,13 +769,14 @@
         -0.11,
         0.0,
         0.0,
-        0.0
+        0.0,
+        0.17
       ]
     },
     {
       "name": "AT&T",
       "sentiment": {
-        "overall_score": -0.05,
+        "overall_score": -0.08,
         "trend": "stable",
         "previous_score": -0.05,
         "confidence": "high",
@@ -765,7 +787,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": -0.05,
+            "score": -0.08,
             "count": 15
           },
           "reddit": {
@@ -779,6 +801,13 @@
         }
       },
       "top_headlines": [
+        {
+          "title": "Allstate has been attacked almost continuously by AI tools",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50921788",
+          "date": "2026-12-16",
+          "sentiment_score": -0.4588
+        },
         {
           "title": "AI attack tools are making margin calls on tech debt",
           "source": "Hacker News",
@@ -806,17 +835,9 @@
           "url": "https://news.ycombinator.com/item?id=50859326",
           "date": "2026-12-11",
           "sentiment_score": -0.296
-        },
-        {
-          "title": "Attention really is all you need",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50843521",
-          "date": "2026-12-10",
-          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
-        -0.1,
         -0.11,
         -0.11,
         -0.07,
@@ -845,7 +866,8 @@
         -0.05,
         -0.01,
         -0.05,
-        -0.05
+        -0.05,
+        -0.08
       ]
     },
     {
@@ -894,7 +916,6 @@
         0,
         0,
         0,
-        0,
         0.16,
         0.16,
         -0.05,
@@ -911,6 +932,7 @@
         0,
         0,
         0,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -986,7 +1008,6 @@
         -0.18,
         -0.18,
         -0.18,
-        -0.18,
         -0.24,
         -0.21,
         -0.21,
@@ -1011,6 +1032,7 @@
         -0.13,
         -0.2,
         -0.12,
+        -0.12,
         -0.12
       ]
     },
@@ -1020,8 +1042,8 @@
         "overall_score": 0.04,
         "trend": "stable",
         "previous_score": 0.04,
-        "confidence": "medium",
-        "sample_size": 8,
+        "confidence": "high",
+        "sample_size": 11,
         "source_scores": {
           "google_news": {
             "score": 0,
@@ -1029,7 +1051,7 @@
           },
           "hackernews": {
             "score": 0.04,
-            "count": 8
+            "count": 11
           },
           "reddit": {
             "score": 0,
@@ -1043,6 +1065,27 @@
       },
       "top_headlines": [
         {
+          "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50936217",
+          "date": "2026-12-17",
+          "sentiment_score": 0.1363
+        },
+        {
+          "title": "Tesla spent 2026 quitting the car business",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50934670",
+          "date": "2026-12-17",
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "Musk says unsupervised FSD will work worldwide by 2027",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50934972",
+          "date": "2026-12-17",
+          "sentiment_score": 0.0
+        },
+        {
           "title": "Tesla gets green light to sell assisted-driving software across the EU",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50919829",
@@ -1055,31 +1098,9 @@
           "url": "https://news.ycombinator.com/item?id=50920392",
           "date": "2026-12-16",
           "sentiment_score": 0.4215
-        },
-        {
-          "title": "Show HN: Apogee, Star Wars inspired game in 2 hours using Astra 6.3",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50887427",
-          "date": "2026-12-14",
-          "sentiment_score": -0.1027
-        },
-        {
-          "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis and AI data",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50839175",
-          "date": "2026-12-10",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "Show HN: Paxi: Compare Waymo, Uber, Tesla Robotaxi, and Lyft Prices in One App",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50812444",
-          "date": "2026-12-08",
-          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
-        -0.06,
         -0.0,
         -0.0,
         -0.0,
@@ -1107,6 +1128,7 @@
         -0.0,
         0.04,
         0.07,
+        0.04,
         0.04,
         0.04
       ]
@@ -1177,7 +1199,7 @@
       "sentiment": {
         "overall_score": 0.07,
         "trend": "stable",
-        "previous_score": 0.09,
+        "previous_score": 0.07,
         "confidence": "medium",
         "sample_size": 6,
         "source_scores": {
@@ -1237,7 +1259,6 @@
         }
       ],
       "sparkline": [
-        -0.15,
         -0.04,
         -0.04,
         -0.04,
@@ -1266,6 +1287,7 @@
         0.07,
         0.06,
         0.09,
+        0.07,
         0.07
       ]
     }
