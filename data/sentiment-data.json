@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-16T20:59:58.953886Z",
+  "last_updated": "2026-12-17T05:01:28.186911Z",
   "scraper_log": {
-    "duration_sec": 219.17,
-    "total_articles": 121,
+    "duration_sec": 264.97,
+    "total_articles": 122,
     "errors": []
   },
   "companies": [
@@ -10,8 +10,8 @@
       "name": "Amazon",
       "sentiment": {
         "overall_score": 0.18,
-        "trend": "improving",
-        "previous_score": 0.07,
+        "trend": "stable",
+        "previous_score": 0.18,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -71,7 +71,6 @@
         }
       ],
       "sparkline": [
-        -0.12,
         -0.1,
         -0.1,
         -0.1,
@@ -100,6 +99,7 @@
         -0.16,
         -0.16,
         0.07,
+        0.18,
         0.18
       ]
     },
@@ -176,7 +176,6 @@
         -0.01,
         -0.01,
         -0.01,
-        -0.01,
         -0.03,
         -0.03,
         -0.03,
@@ -190,6 +189,7 @@
         0.02,
         0.04,
         0.04,
+        0.05,
         0.05,
         0.05,
         0.05,
@@ -266,7 +266,6 @@
       ],
       "sparkline": [
         0.05,
-        0.05,
         0.07,
         0.07,
         0.07,
@@ -294,13 +293,14 @@
         0.03,
         0.03,
         0.09,
+        0.09,
         0.09
       ]
     },
     {
       "name": "Meta",
       "sentiment": {
-        "overall_score": 0.06,
+        "overall_score": 0.09,
         "trend": "stable",
         "previous_score": 0.06,
         "confidence": "high",
@@ -311,7 +311,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": 0.06,
+            "score": 0.09,
             "count": 15
           },
           "reddit": {
@@ -325,6 +325,13 @@
         }
       },
       "top_headlines": [
+        {
+          "title": "Muse is starting to roll out to Meta's smart glasses",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50930655",
+          "date": "2026-12-17",
+          "sentiment_score": 0.4019
+        },
         {
           "title": "Meta's Big Data Center Push Is Off to a Rocky Start",
           "source": "Hacker News",
@@ -352,17 +359,9 @@
           "url": "https://news.ycombinator.com/item?id=50859817",
           "date": "2026-12-11",
           "sentiment_score": 0.0
-        },
-        {
-          "title": "Show HN: I built a better search for used mountain bikes on eBay UK",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50854467",
-          "date": "2026-12-11",
-          "sentiment_score": 0.4404
         }
       ],
       "sparkline": [
-        0.06,
         0.03,
         0.01,
         0.03,
@@ -391,15 +390,16 @@
         0.06,
         0.06,
         0.06,
-        0.06
+        0.06,
+        0.09
       ]
     },
     {
       "name": "Microsoft",
       "sentiment": {
         "overall_score": -0.11,
-        "trend": "improving",
-        "previous_score": -0.18,
+        "trend": "stable",
+        "previous_score": -0.11,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -472,7 +472,6 @@
         -0.04,
         -0.04,
         -0.04,
-        -0.04,
         -0.13,
         -0.13,
         -0.13,
@@ -488,6 +487,7 @@
         -0.18,
         -0.18,
         -0.18,
+        -0.11,
         -0.11
       ]
     },
@@ -610,13 +610,13 @@
         0,
         0,
         0,
-        0,
         0.0,
         0.0,
         0.0,
         0.0,
         -0.14,
         -0.14,
+        0.0,
         0.0,
         0.0
       ]
@@ -655,10 +655,10 @@
         0,
         0,
         0,
+        -0.29,
+        -0.29,
+        -0.29,
         0,
-        -0.29,
-        -0.29,
-        -0.29,
         0,
         0,
         0,
@@ -720,7 +720,6 @@
       ],
       "sparkline": [
         -0.16,
-        -0.16,
         0.0,
         -0.16,
         -0.16,
@@ -748,6 +747,7 @@
         -0.11,
         -0.11,
         0.0,
+        0.0,
         0.0
       ]
     },
@@ -756,7 +756,7 @@
       "sentiment": {
         "overall_score": -0.05,
         "trend": "stable",
-        "previous_score": -0.01,
+        "previous_score": -0.05,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -817,7 +817,6 @@
       ],
       "sparkline": [
         -0.1,
-        -0.1,
         -0.11,
         -0.11,
         -0.07,
@@ -845,6 +844,7 @@
         -0.05,
         -0.05,
         -0.01,
+        -0.05,
         -0.05
       ]
     },
@@ -895,7 +895,6 @@
         0,
         0,
         0,
-        0,
         0.16,
         0.16,
         -0.05,
@@ -914,6 +913,7 @@
         0,
         0.0,
         0.0,
+        0.0,
         0.0
       ]
     },
@@ -921,8 +921,8 @@
       "name": "Dell",
       "sentiment": {
         "overall_score": -0.12,
-        "trend": "improving",
-        "previous_score": -0.2,
+        "trend": "stable",
+        "previous_score": -0.12,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -946,6 +946,13 @@
       },
       "top_headlines": [
         {
+          "title": "Show HN: A music game where you play gigs, make a record, earn gear",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50929056",
+          "date": "2026-12-17",
+          "sentiment_score": 0.34
+        },
+        {
           "title": "GTA 6 Devs Explain Why They Voted Against Rockstar Union Deal",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50888466",
@@ -967,13 +974,6 @@
           "sentiment_score": 0.5106
         },
         {
-          "title": "Show HN: I built a better search for used mountain bikes on eBay UK",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50854467",
-          "date": "2026-12-11",
-          "sentiment_score": 0.4404
-        },
-        {
           "title": "Digital euro deal: innovation to secure sovereignty, privacy and stability",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50837715",
@@ -982,7 +982,6 @@
         }
       ],
       "sparkline": [
-        -0.18,
         -0.18,
         -0.18,
         -0.18,
@@ -1011,6 +1010,7 @@
         -0.12,
         -0.13,
         -0.2,
+        -0.12,
         -0.12
       ]
     },
@@ -1019,7 +1019,7 @@
       "sentiment": {
         "overall_score": 0.04,
         "trend": "stable",
-        "previous_score": 0.07,
+        "previous_score": 0.04,
         "confidence": "medium",
         "sample_size": 8,
         "source_scores": {
@@ -1080,7 +1080,6 @@
       ],
       "sparkline": [
         -0.06,
-        -0.06,
         -0.0,
         -0.0,
         -0.0,
@@ -1108,6 +1107,7 @@
         -0.0,
         0.04,
         0.07,
+        0.04,
         0.04
       ]
     },
@@ -1175,19 +1175,19 @@
     {
       "name": "Cisco",
       "sentiment": {
-        "overall_score": 0.09,
+        "overall_score": 0.07,
         "trend": "stable",
-        "previous_score": 0.06,
+        "previous_score": 0.09,
         "confidence": "medium",
-        "sample_size": 5,
+        "sample_size": 6,
         "source_scores": {
           "google_news": {
             "score": 0,
             "count": 0
           },
           "hackernews": {
-            "score": 0.09,
-            "count": 5
+            "score": 0.07,
+            "count": 6
           },
           "reddit": {
             "score": 0,
@@ -1200,6 +1200,13 @@
         }
       },
       "top_headlines": [
+        {
+          "title": "OpenDNS Service Unavailable to Users in Belgium",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50881179",
+          "date": "2026-12-13",
+          "sentiment_score": 0.0
+        },
         {
           "title": "Shell2Doom \u2013 AI Deployed Doom on Rooted Cisco IP Phones",
           "source": "Hacker News",
@@ -1227,17 +1234,9 @@
           "url": "https://news.ycombinator.com/item?id=50699113",
           "date": "2026-11-30",
           "sentiment_score": 0.2023
-        },
-        {
-          "title": "Humanity's oldest art is being erased by climate change",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50588262",
-          "date": "2026-11-21",
-          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
-        -0.15,
         -0.15,
         -0.04,
         -0.04,
@@ -1266,7 +1265,8 @@
         0.09,
         0.07,
         0.06,
-        0.09
+        0.09,
+        0.07
       ]
     }
   ]
