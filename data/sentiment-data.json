@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-17T17:52:51.589988Z",
+  "last_updated": "2026-12-18T04:20:03.714492Z",
   "scraper_log": {
-    "duration_sec": 247.06,
-    "total_articles": 128,
+    "duration_sec": 243.44,
+    "total_articles": 129,
     "errors": []
   },
   "companies": [
@@ -90,7 +90,6 @@
         -0.1,
         -0.1,
         -0.1,
-        -0.1,
         -0.07,
         -0.07,
         -0.13,
@@ -98,6 +97,7 @@
         -0.16,
         -0.16,
         0.07,
+        0.18,
         0.18,
         0.18,
         0.18
@@ -174,7 +174,6 @@
         -0.01,
         -0.01,
         -0.01,
-        -0.01,
         -0.03,
         -0.03,
         -0.03,
@@ -197,6 +196,7 @@
         0.05,
         0.05,
         0.05,
+        0.05,
         0.05
       ]
     },
@@ -205,7 +205,7 @@
       "sentiment": {
         "overall_score": 0.06,
         "trend": "stable",
-        "previous_score": 0.09,
+        "previous_score": 0.06,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -229,18 +229,18 @@
       },
       "top_headlines": [
         {
+          "title": "Inside Google's Decision to Roll Out A.I. For Kids",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50941743",
+          "date": "2026-12-17",
+          "sentiment_score": 0.0
+        },
+        {
           "title": "Servo 0.9.0 (or November in Servo): popovers, smarter forms, and Google Docs",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50887132",
           "date": "2026-12-14",
           "sentiment_score": 0.4588
-        },
-        {
-          "title": "Stationary Waymos Do Not Supply Data To Google Maps Journey Times",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50866559",
-          "date": "2026-12-12",
-          "sentiment_score": 0.0
         },
         {
           "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
@@ -277,7 +277,6 @@
         0.07,
         0.07,
         0.07,
-        0.07,
         0.05,
         0.05,
         0.05,
@@ -294,6 +293,7 @@
         0.09,
         0.09,
         0.09,
+        0.06,
         0.06
       ]
     },
@@ -362,7 +362,6 @@
         }
       ],
       "sparkline": [
-        0.01,
         0.03,
         -0.08,
         -0.08,
@@ -390,6 +389,7 @@
         0.06,
         0.06,
         0.06,
+        0.09,
         0.09,
         0.09
       ]
@@ -470,7 +470,6 @@
         -0.04,
         -0.04,
         -0.04,
-        -0.04,
         -0.13,
         -0.13,
         -0.13,
@@ -486,6 +485,7 @@
         -0.18,
         -0.18,
         -0.18,
+        -0.11,
         -0.11,
         -0.11,
         -0.11
@@ -608,13 +608,13 @@
         0,
         0,
         0,
-        0,
         0.0,
         0.0,
         0.0,
         0.0,
         -0.14,
         -0.14,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -625,8 +625,8 @@
       "name": "Bank of America",
       "sentiment": {
         "overall_score": -0.1,
-        "trend": "declining",
-        "previous_score": 0,
+        "trend": "stable",
+        "previous_score": -0.1,
         "confidence": "low",
         "sample_size": 1,
         "source_scores": {
@@ -661,7 +661,6 @@
         0,
         0,
         0,
-        0,
         -0.29,
         -0.29,
         -0.29,
@@ -687,6 +686,7 @@
         0,
         0,
         0,
+        -0.1,
         -0.1
       ]
     },
@@ -694,8 +694,8 @@
       "name": "Salesforce",
       "sentiment": {
         "overall_score": 0.17,
-        "trend": "improving",
-        "previous_score": 0.0,
+        "trend": "stable",
+        "previous_score": 0.17,
         "confidence": "low",
         "sample_size": 3,
         "source_scores": {
@@ -741,7 +741,6 @@
         }
       ],
       "sparkline": [
-        0.0,
         -0.16,
         -0.16,
         -0.16,
@@ -770,6 +769,7 @@
         0.0,
         0.0,
         0.0,
+        0.17,
         0.17
       ]
     },
@@ -778,7 +778,7 @@
       "sentiment": {
         "overall_score": -0.08,
         "trend": "stable",
-        "previous_score": -0.05,
+        "previous_score": -0.08,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -839,7 +839,6 @@
       ],
       "sparkline": [
         -0.11,
-        -0.11,
         -0.07,
         -0.07,
         -0.03,
@@ -867,6 +866,7 @@
         -0.01,
         -0.05,
         -0.05,
+        -0.08,
         -0.08
       ]
     },
@@ -915,7 +915,6 @@
         0,
         0,
         0,
-        0,
         0.16,
         0.16,
         -0.05,
@@ -932,6 +931,7 @@
         0,
         0,
         0,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -1007,7 +1007,6 @@
         -0.18,
         -0.18,
         -0.18,
-        -0.18,
         -0.24,
         -0.21,
         -0.21,
@@ -1033,6 +1032,7 @@
         -0.2,
         -0.12,
         -0.12,
+        -0.12,
         -0.12
       ]
     },
@@ -1043,7 +1043,7 @@
         "trend": "stable",
         "previous_score": 0.04,
         "confidence": "high",
-        "sample_size": 11,
+        "sample_size": 12,
         "source_scores": {
           "google_news": {
             "score": 0,
@@ -1051,7 +1051,7 @@
           },
           "hackernews": {
             "score": 0.04,
-            "count": 11
+            "count": 12
           },
           "reddit": {
             "score": 0,
@@ -1104,7 +1104,6 @@
         -0.0,
         -0.0,
         -0.0,
-        -0.0,
         -0.03,
         -0.03,
         -0.03,
@@ -1128,6 +1127,7 @@
         -0.0,
         0.04,
         0.07,
+        0.04,
         0.04,
         0.04,
         0.04
@@ -1261,7 +1261,6 @@
       "sparkline": [
         -0.04,
         -0.04,
-        -0.04,
         -0.03,
         0.0,
         0.0,
@@ -1287,6 +1286,7 @@
         0.07,
         0.06,
         0.09,
+        0.07,
         0.07,
         0.07
       ]
