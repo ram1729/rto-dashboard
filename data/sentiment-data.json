@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-20T04:02:17.354757Z",
+  "last_updated": "2026-12-20T17:05:37.091210Z",
   "scraper_log": {
-    "duration_sec": 246.35,
-    "total_articles": 121,
+    "duration_sec": 267.77,
+    "total_articles": 124,
     "errors": []
   },
   "companies": [
@@ -86,7 +86,6 @@
         -0.1,
         -0.1,
         -0.1,
-        -0.1,
         -0.07,
         -0.07,
         -0.13,
@@ -100,6 +99,7 @@
         0.18,
         0.16,
         0.16,
+        0.16,
         0.16
       ]
     },
@@ -108,7 +108,7 @@
       "sentiment": {
         "overall_score": 0.04,
         "trend": "stable",
-        "previous_score": 0.01,
+        "previous_score": 0.04,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -170,7 +170,6 @@
       "sparkline": [
         -0.01,
         -0.01,
-        -0.01,
         -0.03,
         -0.03,
         -0.03,
@@ -197,6 +196,7 @@
         0.05,
         0.01,
         0.01,
+        0.04,
         0.04
       ]
     },
@@ -229,6 +229,13 @@
       },
       "top_headlines": [
         {
+          "title": "European Parliament ditches Google for French search firm over privacy concerns",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50974242",
+          "date": "2026-12-20",
+          "sentiment_score": 0.0
+        },
+        {
           "title": "Inside Google's Decision to Roll Out A.I. For Kids",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50941743",
@@ -255,17 +262,9 @@
           "url": "https://news.ycombinator.com/item?id=50866559",
           "date": "2026-12-12",
           "sentiment_score": 0.0
-        },
-        {
-          "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50835309",
-          "date": "2026-12-10",
-          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
-        0.07,
         0.07,
         0.07,
         0.07,
@@ -294,6 +293,7 @@
         0.06,
         -0.01,
         -0.0,
+        -0.0,
         -0.0
       ]
     },
@@ -302,7 +302,7 @@
       "sentiment": {
         "overall_score": 0.07,
         "trend": "stable",
-        "previous_score": 0.09,
+        "previous_score": 0.07,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -364,7 +364,6 @@
       "sparkline": [
         -0.04,
         -0.04,
-        -0.04,
         0.05,
         0.1,
         0.11,
@@ -391,6 +390,7 @@
         0.09,
         0.12,
         0.09,
+        0.07,
         0.07
       ]
     },
@@ -466,7 +466,6 @@
         -0.04,
         -0.04,
         -0.04,
-        -0.04,
         -0.13,
         -0.13,
         -0.13,
@@ -486,6 +485,7 @@
         -0.11,
         -0.11,
         -0.11,
+        -0.02,
         -0.02,
         -0.02,
         -0.02
@@ -559,7 +559,7 @@
         "trend": "stable",
         "previous_score": 0.0,
         "confidence": "low",
-        "sample_size": 2,
+        "sample_size": 1,
         "source_scores": {
           "google_news": {
             "score": 0,
@@ -567,7 +567,7 @@
           },
           "hackernews": {
             "score": 0.0,
-            "count": 2
+            "count": 1
           },
           "reddit": {
             "score": 0,
@@ -580,13 +580,6 @@
         }
       },
       "top_headlines": [
-        {
-          "title": "ClickHouse: $500M Series E led by Goldman Sachs",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50955863",
-          "date": "2026-12-18",
-          "sentiment_score": 0.0
-        },
         {
           "title": "Robotaxis Are Forecast to Become a $400B Market in 2035",
           "source": "Hacker News",
@@ -611,13 +604,13 @@
         0,
         0,
         0,
-        0,
         0.0,
         0.0,
         0.0,
         0.0,
         -0.14,
         -0.14,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -631,19 +624,19 @@
     {
       "name": "Bank of America",
       "sentiment": {
-        "overall_score": -0.3,
-        "trend": "declining",
-        "previous_score": 0,
+        "overall_score": 0,
+        "trend": "improving",
+        "previous_score": -0.3,
         "confidence": "low",
-        "sample_size": 1,
+        "sample_size": 0,
         "source_scores": {
           "google_news": {
             "score": 0,
             "count": 0
           },
           "hackernews": {
-            "score": -0.3,
-            "count": 1
+            "score": 0,
+            "count": 0
           },
           "reddit": {
             "score": 0,
@@ -655,19 +648,10 @@
           }
         }
       },
-      "top_headlines": [
-        {
-          "title": "Show HN: Pieria \u2013 Open-source museum art for any screen, no subscription",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50966836",
-          "date": "2026-12-19",
-          "sentiment_score": -0.296
-        }
-      ],
+      "top_headlines": [],
       "sparkline": [
         -0.29,
         -0.29,
-        -0.29,
         0,
         0,
         0,
@@ -694,7 +678,8 @@
         -0.1,
         0,
         0,
-        -0.3
+        -0.3,
+        0
       ]
     },
     {
@@ -747,7 +732,6 @@
         0.0,
         0.0,
         0.0,
-        0.0,
         0.24,
         -0.03,
         0.0,
@@ -768,6 +752,7 @@
         0.0,
         0.17,
         0.17,
+        0.0,
         0.0,
         0.0,
         0.0
@@ -842,7 +827,6 @@
         -0.03,
         -0.03,
         -0.03,
-        -0.03,
         -0.0,
         -0.0,
         -0.01,
@@ -863,6 +847,7 @@
         -0.01,
         -0.05,
         -0.05,
+        -0.08,
         -0.08,
         -0.08,
         -0.08,
@@ -911,7 +896,6 @@
         0,
         0,
         0,
-        0,
         0.16,
         0.16,
         -0.05,
@@ -936,6 +920,7 @@
         0.0,
         0.0,
         0.0,
+        0.0,
         0.0
       ]
     },
@@ -944,7 +929,7 @@
       "sentiment": {
         "overall_score": -0.15,
         "trend": "stable",
-        "previous_score": -0.12,
+        "previous_score": -0.15,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -1004,7 +989,6 @@
         }
       ],
       "sparkline": [
-        -0.24,
         -0.21,
         -0.21,
         -0.25,
@@ -1033,6 +1017,7 @@
         -0.12,
         -0.12,
         -0.12,
+        -0.15,
         -0.15
       ]
     },
@@ -1042,8 +1027,8 @@
         "overall_score": 0.0,
         "trend": "stable",
         "previous_score": 0.0,
-        "confidence": "high",
-        "sample_size": 10,
+        "confidence": "medium",
+        "sample_size": 9,
         "source_scores": {
           "google_news": {
             "score": 0,
@@ -1051,7 +1036,7 @@
           },
           "hackernews": {
             "score": 0.0,
-            "count": 10
+            "count": 9
           },
           "reddit": {
             "score": 0,
@@ -1065,6 +1050,13 @@
       },
       "top_headlines": [
         {
+          "title": "Show HN: Vespin \u2013 a Slack style workspace for coding agents",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50978303",
+          "date": "2026-12-20",
+          "sentiment_score": 0.0
+        },
+        {
           "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50936217",
@@ -1075,13 +1067,6 @@
           "title": "Tesla spent 2026 quitting the car business",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50934670",
-          "date": "2026-12-17",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "Musk says unsupervised FSD will work worldwide by 2027",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50934972",
           "date": "2026-12-17",
           "sentiment_score": 0.0
         },
@@ -1101,7 +1086,6 @@
         }
       ],
       "sparkline": [
-        -0.03,
         -0.03,
         -0.03,
         -0.0,
@@ -1128,6 +1112,7 @@
         0.04,
         0.04,
         0.04,
+        0.0,
         0.0,
         0.0,
         0.0
@@ -1197,19 +1182,19 @@
     {
       "name": "Cisco",
       "sentiment": {
-        "overall_score": 0,
-        "trend": "declining",
-        "previous_score": 0.07,
-        "confidence": "low",
-        "sample_size": 0,
+        "overall_score": 0.07,
+        "trend": "improving",
+        "previous_score": 0,
+        "confidence": "medium",
+        "sample_size": 6,
         "source_scores": {
           "google_news": {
             "score": 0,
             "count": 0
           },
           "hackernews": {
-            "score": 0,
-            "count": 0
+            "score": 0.07,
+            "count": 6
           },
           "reddit": {
             "score": 0,
@@ -1221,9 +1206,44 @@
           }
         }
       },
-      "top_headlines": [],
+      "top_headlines": [
+        {
+          "title": "For the first time ever, a Florida chimp got a lifesaving pacemaker",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50959249",
+          "date": "2026-12-18",
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "Shell2Doom \u2013 AI Deployed Doom on Rooted Cisco IP Phones",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50836459",
+          "date": "2026-12-10",
+          "sentiment_score": -0.4019
+        },
+        {
+          "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50831338",
+          "date": "2026-12-10",
+          "sentiment_score": 0.6249
+        },
+        {
+          "title": "Ask HN: Hybrid or Pure PQC?",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50762488",
+          "date": "2026-12-04",
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "Record-Setting Robot Can Solve a Rubik's Cube Faster Than You Can Blink (2025)",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50699113",
+          "date": "2026-11-30",
+          "sentiment_score": 0.2023
+        }
+      ],
       "sparkline": [
-        0.0,
         0.0,
         -0.05,
         0.09,
@@ -1252,7 +1272,8 @@
         0.07,
         0.09,
         0.07,
-        0
+        0,
+        0.07
       ]
     }
   ]
