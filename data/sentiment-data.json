@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-19T04:13:57.861013Z",
+  "last_updated": "2026-12-20T04:02:17.354757Z",
   "scraper_log": {
-    "duration_sec": 244.14,
-    "total_articles": 126,
+    "duration_sec": 246.35,
+    "total_articles": 121,
     "errors": []
   },
   "companies": [
@@ -87,7 +87,6 @@
         -0.1,
         -0.1,
         -0.1,
-        -0.1,
         -0.07,
         -0.07,
         -0.13,
@@ -100,13 +99,14 @@
         0.18,
         0.18,
         0.16,
+        0.16,
         0.16
       ]
     },
     {
       "name": "Apple",
       "sentiment": {
-        "overall_score": 0.01,
+        "overall_score": 0.04,
         "trend": "stable",
         "previous_score": 0.01,
         "confidence": "high",
@@ -117,7 +117,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": 0.01,
+            "score": 0.04,
             "count": 15
           },
           "reddit": {
@@ -131,6 +131,20 @@
         }
       },
       "top_headlines": [
+        {
+          "title": "Show HN: Guess What AI's Think \u2013 Party Game",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50968092",
+          "date": "2026-12-19",
+          "sentiment_score": 0.4019
+        },
+        {
+          "title": "Show HN: Rattle now self-hosts natively on Apple Silicon (no Docker/Rosetta)",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50971360",
+          "date": "2026-12-19",
+          "sentiment_score": 0.0
+        },
         {
           "title": "Show HN: Inscribe \u2013 A native macOS app for writing ISOs to USB drives",
           "source": "Hacker News",
@@ -151,24 +165,9 @@
           "url": "https://news.ycombinator.com/item?id=50936289",
           "date": "2026-12-17",
           "sentiment_score": 0.0
-        },
-        {
-          "title": "AirPort Base Stations: Will Apple Ever Release Wi-Fi Routers Again?",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50863124",
-          "date": "2026-12-12",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "Apple Pushes to Launch Robotic Version of HomeView",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50814097",
-          "date": "2026-12-08",
-          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
-        -0.01,
         -0.01,
         -0.01,
         -0.01,
@@ -197,7 +196,8 @@
         0.05,
         0.05,
         0.01,
-        0.01
+        0.01,
+        0.04
       ]
     },
     {
@@ -205,7 +205,7 @@
       "sentiment": {
         "overall_score": -0.0,
         "trend": "stable",
-        "previous_score": -0.01,
+        "previous_score": -0.0,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -274,7 +274,6 @@
         0.07,
         0.07,
         0.07,
-        0.07,
         0.05,
         0.05,
         0.05,
@@ -294,15 +293,16 @@
         0.06,
         0.06,
         -0.01,
+        -0.0,
         -0.0
       ]
     },
     {
       "name": "Meta",
       "sentiment": {
-        "overall_score": 0.09,
+        "overall_score": 0.07,
         "trend": "stable",
-        "previous_score": 0.12,
+        "previous_score": 0.09,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -311,7 +311,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": 0.09,
+            "score": 0.07,
             "count": 15
           },
           "reddit": {
@@ -326,6 +326,13 @@
       },
       "top_headlines": [
         {
+          "title": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50961785",
+          "date": "2026-12-19",
+          "sentiment_score": -0.296
+        },
+        {
           "title": "Muse is starting to roll out to Meta's smart glasses",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50930655",
@@ -336,13 +343,6 @@
           "title": "Meta's Big Data Center Push Is Off to a Rocky Start",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50920601",
-          "date": "2026-12-16",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "Show HN: Arden, open-source, local-first personal agent for Mac",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50927116",
           "date": "2026-12-16",
           "sentiment_score": 0.0
         },
@@ -362,7 +362,6 @@
         }
       ],
       "sparkline": [
-        -0.08,
         -0.04,
         -0.04,
         -0.04,
@@ -391,7 +390,8 @@
         0.09,
         0.09,
         0.12,
-        0.09
+        0.09,
+        0.07
       ]
     },
     {
@@ -467,7 +467,6 @@
         -0.04,
         -0.04,
         -0.04,
-        -0.04,
         -0.13,
         -0.13,
         -0.13,
@@ -487,6 +486,7 @@
         -0.11,
         -0.11,
         -0.11,
+        -0.02,
         -0.02,
         -0.02
       ]
@@ -612,13 +612,13 @@
         0,
         0,
         0,
-        0,
         0.0,
         0.0,
         0.0,
         0.0,
         -0.14,
         -0.14,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -631,19 +631,19 @@
     {
       "name": "Bank of America",
       "sentiment": {
-        "overall_score": 0,
-        "trend": "stable",
+        "overall_score": -0.3,
+        "trend": "declining",
         "previous_score": 0,
         "confidence": "low",
-        "sample_size": 0,
+        "sample_size": 1,
         "source_scores": {
           "google_news": {
             "score": 0,
             "count": 0
           },
           "hackernews": {
-            "score": 0,
-            "count": 0
+            "score": -0.3,
+            "count": 1
           },
           "reddit": {
             "score": 0,
@@ -655,9 +655,16 @@
           }
         }
       },
-      "top_headlines": [],
+      "top_headlines": [
+        {
+          "title": "Show HN: Pieria \u2013 Open-source museum art for any screen, no subscription",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50966836",
+          "date": "2026-12-19",
+          "sentiment_score": -0.296
+        }
+      ],
       "sparkline": [
-        0,
         -0.29,
         -0.29,
         -0.29,
@@ -686,7 +693,8 @@
         -0.1,
         -0.1,
         0,
-        0
+        0,
+        -0.3
       ]
     },
     {
@@ -733,7 +741,6 @@
         }
       ],
       "sparkline": [
-        -0.16,
         0.0,
         0.0,
         0.0,
@@ -761,6 +768,7 @@
         0.0,
         0.17,
         0.17,
+        0.0,
         0.0,
         0.0
       ]
@@ -794,6 +802,13 @@
       },
       "top_headlines": [
         {
+          "title": "GTA VI Now Playable at 30 FPS on Linux",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50957790",
+          "date": "2026-12-18",
+          "sentiment_score": 0.0
+        },
+        {
           "title": "Allstate has been attacked almost continuously by AI tools",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50921788",
@@ -820,17 +835,9 @@
           "url": "https://news.ycombinator.com/item?id=50895419",
           "date": "2026-12-14",
           "sentiment_score": 0.0
-        },
-        {
-          "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50859326",
-          "date": "2026-12-11",
-          "sentiment_score": -0.296
         }
       ],
       "sparkline": [
-        -0.07,
         -0.03,
         -0.03,
         -0.03,
@@ -856,6 +863,7 @@
         -0.01,
         -0.05,
         -0.05,
+        -0.08,
         -0.08,
         -0.08,
         -0.08,
@@ -904,7 +912,6 @@
         0,
         0,
         0,
-        0,
         0.16,
         0.16,
         -0.05,
@@ -928,13 +935,14 @@
         0.0,
         0.0,
         0.0,
+        0.0,
         0.0
       ]
     },
     {
       "name": "Dell",
       "sentiment": {
-        "overall_score": -0.12,
+        "overall_score": -0.15,
         "trend": "stable",
         "previous_score": -0.12,
         "confidence": "high",
@@ -945,7 +953,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": -0.12,
+            "score": -0.15,
             "count": 15
           },
           "reddit": {
@@ -960,11 +968,11 @@
       },
       "top_headlines": [
         {
-          "title": "Show HN: A music game where you play gigs, make a record, earn gear",
+          "title": "Tell HN: Opus 5.5 refuses to work on any \u201cbiology-adjacent\u201d code",
           "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50929056",
-          "date": "2026-12-17",
-          "sentiment_score": 0.34
+          "url": "https://news.ycombinator.com/item?id=50968353",
+          "date": "2026-12-19",
+          "sentiment_score": 0.0
         },
         {
           "title": "GTA 6 Devs Explain Why They Voted Against Rockstar Union Deal",
@@ -996,7 +1004,6 @@
         }
       ],
       "sparkline": [
-        -0.18,
         -0.24,
         -0.21,
         -0.21,
@@ -1025,7 +1032,8 @@
         -0.12,
         -0.12,
         -0.12,
-        -0.12
+        -0.12,
+        -0.15
       ]
     },
     {
@@ -1093,7 +1101,6 @@
         }
       ],
       "sparkline": [
-        -0.0,
         -0.03,
         -0.03,
         -0.03,
@@ -1121,6 +1128,7 @@
         0.04,
         0.04,
         0.04,
+        0.0,
         0.0,
         0.0
       ]
@@ -1189,19 +1197,19 @@
     {
       "name": "Cisco",
       "sentiment": {
-        "overall_score": 0.07,
-        "trend": "stable",
-        "previous_score": 0.09,
-        "confidence": "medium",
-        "sample_size": 6,
+        "overall_score": 0,
+        "trend": "declining",
+        "previous_score": 0.07,
+        "confidence": "low",
+        "sample_size": 0,
         "source_scores": {
           "google_news": {
             "score": 0,
             "count": 0
           },
           "hackernews": {
-            "score": 0.07,
-            "count": 6
+            "score": 0,
+            "count": 0
           },
           "reddit": {
             "score": 0,
@@ -1213,45 +1221,8 @@
           }
         }
       },
-      "top_headlines": [
-        {
-          "title": "For the first time ever, a Florida chimp got a lifesaving pacemaker",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50959249",
-          "date": "2026-12-18",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "Shell2Doom \u2013 AI Deployed Doom on Rooted Cisco IP Phones",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50836459",
-          "date": "2026-12-10",
-          "sentiment_score": -0.4019
-        },
-        {
-          "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50831338",
-          "date": "2026-12-10",
-          "sentiment_score": 0.6249
-        },
-        {
-          "title": "Ask HN: Hybrid or Pure PQC?",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50762488",
-          "date": "2026-12-04",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "Record-Setting Robot Can Solve a Rubik's Cube Faster Than You Can Blink (2025)",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50699113",
-          "date": "2026-11-30",
-          "sentiment_score": 0.2023
-        }
-      ],
+      "top_headlines": [],
       "sparkline": [
-        -0.03,
         0.0,
         0.0,
         -0.05,
@@ -1280,7 +1251,8 @@
         0.07,
         0.07,
         0.09,
-        0.07
+        0.07,
+        0
       ]
     }
   ]
