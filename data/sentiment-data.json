@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-12-20T17:05:37.091210Z",
+  "last_updated": "2026-12-21T21:02:09.913179Z",
   "scraper_log": {
-    "duration_sec": 267.77,
-    "total_articles": 124,
+    "duration_sec": 265.15,
+    "total_articles": 125,
     "errors": []
   },
   "companies": [
     {
       "name": "Amazon",
       "sentiment": {
-        "overall_score": 0.16,
+        "overall_score": 0.18,
         "trend": "stable",
         "previous_score": 0.16,
         "confidence": "high",
@@ -20,7 +20,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": 0.16,
+            "score": 0.18,
             "count": 15
           },
           "reddit": {
@@ -34,6 +34,13 @@
         }
       },
       "top_headlines": [
+        {
+          "title": "Raoni, Amazon rainforest defender and Indigenous chief, dies at 94",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50898100",
+          "date": "2026-12-14",
+          "sentiment_score": 0.2732
+        },
         {
           "title": "Today I saw an Amazon robot crawl out the back of its truck to deliver",
           "source": "Hacker News",
@@ -61,17 +68,9 @@
           "url": "https://news.ycombinator.com/item?id=50822849",
           "date": "2026-12-09",
           "sentiment_score": 0.5719
-        },
-        {
-          "title": "Amazon Delivery Robots Deployed in Austin",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50811327",
-          "date": "2026-12-08",
-          "sentiment_score": 0.1779
         }
       ],
       "sparkline": [
-        -0.1,
         -0.1,
         -0.1,
         -0.1,
@@ -100,7 +99,8 @@
         0.16,
         0.16,
         0.16,
-        0.16
+        0.16,
+        0.18
       ]
     },
     {
@@ -169,7 +169,6 @@
       ],
       "sparkline": [
         -0.01,
-        -0.01,
         -0.03,
         -0.03,
         -0.03,
@@ -197,13 +196,14 @@
         0.01,
         0.01,
         0.04,
+        0.04,
         0.04
       ]
     },
     {
       "name": "Google",
       "sentiment": {
-        "overall_score": -0.0,
+        "overall_score": 0.01,
         "trend": "stable",
         "previous_score": -0.0,
         "confidence": "high",
@@ -214,7 +214,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": -0.0,
+            "score": 0.01,
             "count": 15
           },
           "reddit": {
@@ -272,7 +272,6 @@
         0.07,
         0.07,
         0.07,
-        0.07,
         0.05,
         0.05,
         0.05,
@@ -294,13 +293,14 @@
         -0.01,
         -0.0,
         -0.0,
-        -0.0
+        -0.0,
+        0.01
       ]
     },
     {
       "name": "Meta",
       "sentiment": {
-        "overall_score": 0.07,
+        "overall_score": 0.04,
         "trend": "stable",
         "previous_score": 0.07,
         "confidence": "high",
@@ -311,7 +311,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": 0.07,
+            "score": 0.04,
             "count": 15
           },
           "reddit": {
@@ -325,6 +325,13 @@
         }
       },
       "top_headlines": [
+        {
+          "title": "Show HN: I built an HTML tool that decodes HN comment history",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50983680",
+          "date": "2026-12-21",
+          "sentiment_score": 0.0
+        },
         {
           "title": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)",
           "source": "Hacker News",
@@ -352,17 +359,9 @@
           "url": "https://news.ycombinator.com/item?id=50902975",
           "date": "2026-12-15",
           "sentiment_score": -0.4588
-        },
-        {
-          "title": "Ask HN: Is there something going on with Meta's Prove You're Human?",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50886730",
-          "date": "2026-12-14",
-          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
-        -0.04,
         -0.04,
         0.05,
         0.1,
@@ -391,13 +390,14 @@
         0.12,
         0.09,
         0.07,
-        0.07
+        0.07,
+        0.04
       ]
     },
     {
       "name": "Microsoft",
       "sentiment": {
-        "overall_score": -0.02,
+        "overall_score": 0.01,
         "trend": "stable",
         "previous_score": -0.02,
         "confidence": "high",
@@ -408,7 +408,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": -0.02,
+            "score": 0.01,
             "count": 15
           },
           "reddit": {
@@ -422,6 +422,13 @@
         }
       },
       "top_headlines": [
+        {
+          "title": "NexLink \u2013 Building a networking platform for startups and meaningful opportunity",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50989850",
+          "date": "2026-12-21",
+          "sentiment_score": 0.6249
+        },
         {
           "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
           "source": "Hacker News",
@@ -449,13 +456,6 @@
           "url": "https://news.ycombinator.com/item?id=50772492",
           "date": "2026-12-05",
           "sentiment_score": 0.5106
-        },
-        {
-          "title": "Ask HN: Any Update from Google and Microsoft on PQC?",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50754945",
-          "date": "2026-12-04",
-          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
@@ -465,7 +465,6 @@
         -0.04,
         -0.04,
         -0.04,
-        -0.04,
         -0.13,
         -0.13,
         -0.13,
@@ -488,7 +487,8 @@
         -0.02,
         -0.02,
         -0.02,
-        -0.02
+        -0.02,
+        0.01
       ]
     },
     {
@@ -603,13 +603,13 @@
         0,
         0,
         0,
-        0,
         0.0,
         0.0,
         0.0,
         0.0,
         -0.14,
         -0.14,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -625,8 +625,8 @@
       "name": "Bank of America",
       "sentiment": {
         "overall_score": 0,
-        "trend": "improving",
-        "previous_score": -0.3,
+        "trend": "stable",
+        "previous_score": 0,
         "confidence": "low",
         "sample_size": 0,
         "source_scores": {
@@ -650,7 +650,6 @@
       },
       "top_headlines": [],
       "sparkline": [
-        -0.29,
         -0.29,
         0,
         0,
@@ -679,6 +678,7 @@
         0,
         0,
         -0.3,
+        0,
         0
       ]
     },
@@ -731,7 +731,6 @@
         0.0,
         0.0,
         0.0,
-        0.0,
         0.24,
         -0.03,
         0.0,
@@ -752,6 +751,7 @@
         0.0,
         0.17,
         0.17,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -826,7 +826,6 @@
         -0.03,
         -0.03,
         -0.03,
-        -0.03,
         -0.0,
         -0.0,
         -0.01,
@@ -852,6 +851,7 @@
         -0.08,
         -0.08,
         -0.08,
+        -0.08,
         -0.08
       ]
     },
@@ -862,7 +862,7 @@
         "trend": "stable",
         "previous_score": 0.0,
         "confidence": "low",
-        "sample_size": 1,
+        "sample_size": 2,
         "source_scores": {
           "google_news": {
             "score": 0,
@@ -870,7 +870,7 @@
           },
           "hackernews": {
             "score": 0.0,
-            "count": 1
+            "count": 2
           },
           "reddit": {
             "score": 0,
@@ -884,6 +884,13 @@
       },
       "top_headlines": [
         {
+          "title": "Show HN: a plain text presentation/design/animation/simulation app",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50980501",
+          "date": "2026-12-20",
+          "sentiment_score": 0.0
+        },
+        {
           "title": "Ask HN: Should I switch Cursor plans?",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50881090",
@@ -892,7 +899,6 @@
         }
       ],
       "sparkline": [
-        0,
         0,
         0,
         0,
@@ -921,13 +927,14 @@
         0.0,
         0.0,
         0.0,
+        0.0,
         0.0
       ]
     },
     {
       "name": "Dell",
       "sentiment": {
-        "overall_score": -0.15,
+        "overall_score": -0.16,
         "trend": "stable",
         "previous_score": -0.15,
         "confidence": "high",
@@ -938,7 +945,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": -0.15,
+            "score": -0.16,
             "count": 15
           },
           "reddit": {
@@ -952,6 +959,13 @@
         }
       },
       "top_headlines": [
+        {
+          "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50983558",
+          "date": "2026-12-21",
+          "sentiment_score": 0.3612
+        },
         {
           "title": "Tell HN: Opus 5.5 refuses to work on any \u201cbiology-adjacent\u201d code",
           "source": "Hacker News",
@@ -974,13 +988,6 @@
           "sentiment_score": -0.1779
         },
         {
-          "title": "Show HN: Kado\u2013A free, ad-supported LLM API for consumer app developers",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50865741",
-          "date": "2026-12-12",
-          "sentiment_score": 0.5106
-        },
-        {
           "title": "Digital euro deal: innovation to secure sovereignty, privacy and stability",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50837715",
@@ -989,7 +996,6 @@
         }
       ],
       "sparkline": [
-        -0.21,
         -0.21,
         -0.25,
         -0.25,
@@ -1018,7 +1024,8 @@
         -0.12,
         -0.12,
         -0.15,
-        -0.15
+        -0.15,
+        -0.16
       ]
     },
     {
@@ -1027,8 +1034,8 @@
         "overall_score": 0.0,
         "trend": "stable",
         "previous_score": 0.0,
-        "confidence": "medium",
-        "sample_size": 9,
+        "confidence": "high",
+        "sample_size": 10,
         "source_scores": {
           "google_news": {
             "score": 0,
@@ -1036,7 +1043,7 @@
           },
           "hackernews": {
             "score": 0.0,
-            "count": 9
+            "count": 10
           },
           "reddit": {
             "score": 0,
@@ -1087,7 +1094,6 @@
       ],
       "sparkline": [
         -0.03,
-        -0.03,
         -0.0,
         -0.0,
         -0.03,
@@ -1112,6 +1118,7 @@
         0.04,
         0.04,
         0.04,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -1182,19 +1189,19 @@
     {
       "name": "Cisco",
       "sentiment": {
-        "overall_score": 0.07,
-        "trend": "improving",
-        "previous_score": 0,
+        "overall_score": 0.09,
+        "trend": "stable",
+        "previous_score": 0.07,
         "confidence": "medium",
-        "sample_size": 6,
+        "sample_size": 5,
         "source_scores": {
           "google_news": {
             "score": 0,
             "count": 0
           },
           "hackernews": {
-            "score": 0.07,
-            "count": 6
+            "score": 0.09,
+            "count": 5
           },
           "reddit": {
             "score": 0,
@@ -1244,7 +1251,6 @@
         }
       ],
       "sparkline": [
-        0.0,
         -0.05,
         0.09,
         0.09,
@@ -1273,7 +1279,8 @@
         0.09,
         0.07,
         0,
-        0.07
+        0.07,
+        0.09
       ]
     }
   ]
