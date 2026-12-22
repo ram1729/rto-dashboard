@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-21T21:02:09.913179Z",
+  "last_updated": "2026-12-22T05:54:54.127062Z",
   "scraper_log": {
-    "duration_sec": 265.15,
+    "duration_sec": 232.52,
     "total_articles": 125,
     "errors": []
   },
@@ -11,7 +11,7 @@
       "sentiment": {
         "overall_score": 0.18,
         "trend": "stable",
-        "previous_score": 0.16,
+        "previous_score": 0.18,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -84,7 +84,6 @@
         -0.1,
         -0.1,
         -0.1,
-        -0.1,
         -0.07,
         -0.07,
         -0.13,
@@ -100,6 +99,7 @@
         0.16,
         0.16,
         0.16,
+        0.18,
         0.18
       ]
     },
@@ -168,7 +168,6 @@
         }
       ],
       "sparkline": [
-        -0.01,
         -0.03,
         -0.03,
         -0.03,
@@ -197,6 +196,7 @@
         0.01,
         0.04,
         0.04,
+        0.04,
         0.04
       ]
     },
@@ -205,7 +205,7 @@
       "sentiment": {
         "overall_score": 0.01,
         "trend": "stable",
-        "previous_score": -0.0,
+        "previous_score": 0.01,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -271,7 +271,6 @@
         0.07,
         0.07,
         0.07,
-        0.07,
         0.05,
         0.05,
         0.05,
@@ -294,6 +293,7 @@
         -0.0,
         -0.0,
         -0.0,
+        0.01,
         0.01
       ]
     },
@@ -302,7 +302,7 @@
       "sentiment": {
         "overall_score": 0.04,
         "trend": "stable",
-        "previous_score": 0.07,
+        "previous_score": 0.04,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -362,7 +362,6 @@
         }
       ],
       "sparkline": [
-        -0.04,
         0.05,
         0.1,
         0.11,
@@ -391,6 +390,7 @@
         0.09,
         0.07,
         0.07,
+        0.04,
         0.04
       ]
     },
@@ -399,7 +399,7 @@
       "sentiment": {
         "overall_score": 0.01,
         "trend": "stable",
-        "previous_score": -0.02,
+        "previous_score": 0.01,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -464,7 +464,6 @@
         -0.04,
         -0.04,
         -0.04,
-        -0.04,
         -0.13,
         -0.13,
         -0.13,
@@ -488,6 +487,7 @@
         -0.02,
         -0.02,
         -0.02,
+        0.01,
         0.01
       ]
     },
@@ -602,13 +602,13 @@
         0,
         0,
         0,
-        0,
         0.0,
         0.0,
         0.0,
         0.0,
         -0.14,
         -0.14,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -650,7 +650,6 @@
       },
       "top_headlines": [],
       "sparkline": [
-        -0.29,
         0,
         0,
         0,
@@ -678,6 +677,7 @@
         0,
         0,
         -0.3,
+        0,
         0,
         0
       ]
@@ -730,7 +730,6 @@
         0.0,
         0.0,
         0.0,
-        0.0,
         0.24,
         -0.03,
         0.0,
@@ -751,6 +750,7 @@
         0.0,
         0.17,
         0.17,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -825,7 +825,6 @@
       "sparkline": [
         -0.03,
         -0.03,
-        -0.03,
         -0.0,
         -0.0,
         -0.01,
@@ -846,6 +845,7 @@
         -0.01,
         -0.05,
         -0.05,
+        -0.08,
         -0.08,
         -0.08,
         -0.08,
@@ -901,7 +901,6 @@
       "sparkline": [
         0,
         0,
-        0,
         0.16,
         0.16,
         -0.05,
@@ -928,6 +927,7 @@
         0.0,
         0.0,
         0.0,
+        0.0,
         0.0
       ]
     },
@@ -936,7 +936,7 @@
       "sentiment": {
         "overall_score": -0.16,
         "trend": "stable",
-        "previous_score": -0.15,
+        "previous_score": -0.16,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -996,7 +996,6 @@
         }
       ],
       "sparkline": [
-        -0.21,
         -0.25,
         -0.25,
         -0.25,
@@ -1025,14 +1024,15 @@
         -0.12,
         -0.15,
         -0.15,
+        -0.16,
         -0.16
       ]
     },
     {
       "name": "Tesla",
       "sentiment": {
-        "overall_score": 0.0,
-        "trend": "stable",
+        "overall_score": 0.05,
+        "trend": "improving",
         "previous_score": 0.0,
         "confidence": "high",
         "sample_size": 10,
@@ -1042,7 +1042,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": 0.0,
+            "score": 0.05,
             "count": 10
           },
           "reddit": {
@@ -1056,6 +1056,13 @@
         }
       },
       "top_headlines": [
+        {
+          "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51002157",
+          "date": "2026-12-22",
+          "sentiment_score": 0.1363
+        },
         {
           "title": "Show HN: Vespin \u2013 a Slack style workspace for coding agents",
           "source": "Hacker News",
@@ -1083,17 +1090,9 @@
           "url": "https://news.ycombinator.com/item?id=50887427",
           "date": "2026-12-14",
           "sentiment_score": -0.1027
-        },
-        {
-          "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis and AI data",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50839175",
-          "date": "2026-12-10",
-          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
-        -0.03,
         -0.0,
         -0.0,
         -0.03,
@@ -1122,7 +1121,8 @@
         0.0,
         0.0,
         0.0,
-        0.0
+        0.0,
+        0.05
       ]
     },
     {
@@ -1191,7 +1191,7 @@
       "sentiment": {
         "overall_score": 0.09,
         "trend": "stable",
-        "previous_score": 0.07,
+        "previous_score": 0.09,
         "confidence": "medium",
         "sample_size": 5,
         "source_scores": {
@@ -1251,7 +1251,6 @@
         }
       ],
       "sparkline": [
-        -0.05,
         0.09,
         0.09,
         0.03,
@@ -1280,6 +1279,7 @@
         0.07,
         0,
         0.07,
+        0.09,
         0.09
       ]
     }
