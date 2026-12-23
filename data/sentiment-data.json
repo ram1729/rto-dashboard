@@ -1,17 +1,17 @@
 {
-  "last_updated": "2026-12-22T18:59:43.814729Z",
+  "last_updated": "2026-12-23T18:54:14.041045Z",
   "scraper_log": {
-    "duration_sec": 237.7,
-    "total_articles": 123,
+    "duration_sec": 247.91,
+    "total_articles": 125,
     "errors": []
   },
   "companies": [
     {
       "name": "Amazon",
       "sentiment": {
-        "overall_score": 0.17,
+        "overall_score": 0.16,
         "trend": "stable",
-        "previous_score": 0.18,
+        "previous_score": 0.17,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -20,7 +20,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": 0.17,
+            "score": 0.16,
             "count": 15
           },
           "reddit": {
@@ -82,7 +82,6 @@
         -0.1,
         -0.1,
         -0.1,
-        -0.1,
         -0.07,
         -0.07,
         -0.13,
@@ -100,7 +99,8 @@
         0.16,
         0.18,
         0.18,
-        0.17
+        0.17,
+        0.16
       ]
     },
     {
@@ -171,7 +171,6 @@
         -0.03,
         -0.03,
         -0.03,
-        -0.03,
         -0.02,
         -0.04,
         -0.02,
@@ -193,6 +192,7 @@
         0.05,
         0.01,
         0.01,
+        0.04,
         0.04,
         0.04,
         0.04,
@@ -269,7 +269,6 @@
         0.07,
         0.07,
         0.07,
-        0.07,
         0.05,
         0.05,
         0.05,
@@ -294,6 +293,7 @@
         -0.0,
         0.01,
         0.01,
+        0.01,
         0.01
       ]
     },
@@ -301,8 +301,8 @@
       "name": "Meta",
       "sentiment": {
         "overall_score": -0.03,
-        "trend": "declining",
-        "previous_score": 0.04,
+        "trend": "stable",
+        "previous_score": -0.03,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -325,6 +325,13 @@
         }
       },
       "top_headlines": [
+        {
+          "title": "Ask HN: AI Labs, are there adults in the room?",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51017485",
+          "date": "2026-12-23",
+          "sentiment_score": 0.0
+        },
         {
           "title": "Lawsuit Accuses Meta of Pirating 82 TiB of Books from Anna's Archive",
           "source": "Hacker News",
@@ -352,17 +359,9 @@
           "url": "https://news.ycombinator.com/item?id=50930655",
           "date": "2026-12-17",
           "sentiment_score": 0.4019
-        },
-        {
-          "title": "Meta's Big Data Center Push Is Off to a Rocky Start",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50920601",
-          "date": "2026-12-16",
-          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
-        0.1,
         0.11,
         0.11,
         0.05,
@@ -391,6 +390,7 @@
         0.07,
         0.04,
         0.04,
+        -0.03,
         -0.03
       ]
     },
@@ -423,6 +423,13 @@
       },
       "top_headlines": [
         {
+          "title": "Show HN: Freehands \u2013 Minimal harness unleashes frontier models via code modes",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51017780",
+          "date": "2026-12-23",
+          "sentiment_score": 0.0
+        },
+        {
           "title": "NexLink \u2013 Building a networking platform for startups and meaningful opportunity",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50989850",
@@ -449,20 +456,12 @@
           "url": "https://news.ycombinator.com/item?id=50773852",
           "date": "2026-12-05",
           "sentiment_score": -0.3818
-        },
-        {
-          "title": "Microsoft to Remove Trust in Ecdsa P-256 Root Certificates",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50772492",
-          "date": "2026-12-05",
-          "sentiment_score": 0.5106
         }
       ],
       "sparkline": [
         -0.04,
         -0.04,
         -0.04,
-        -0.04,
         -0.13,
         -0.13,
         -0.13,
@@ -486,6 +485,7 @@
         -0.02,
         -0.02,
         -0.02,
+        0.01,
         0.01,
         0.01,
         0.01
@@ -600,13 +600,13 @@
         0,
         0,
         0,
-        0,
         0.0,
         0.0,
         0.0,
         0.0,
         -0.14,
         -0.14,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -670,12 +670,12 @@
         0,
         0,
         0,
-        0,
         -0.1,
         -0.1,
         0,
         0,
         -0.3,
+        0,
         0,
         0,
         0,
@@ -728,7 +728,6 @@
       "sparkline": [
         0.0,
         0.0,
-        0.0,
         0.24,
         -0.03,
         0.0,
@@ -755,13 +754,14 @@
         0.0,
         0.0,
         0.0,
+        0.0,
         0.0
       ]
     },
     {
       "name": "AT&T",
       "sentiment": {
-        "overall_score": -0.08,
+        "overall_score": -0.1,
         "trend": "stable",
         "previous_score": -0.08,
         "confidence": "high",
@@ -772,7 +772,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": -0.08,
+            "score": -0.1,
             "count": 15
           },
           "reddit": {
@@ -786,6 +786,13 @@
         }
       },
       "top_headlines": [
+        {
+          "title": "Ask HN: Are you going to stop using Claude at work?",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51010756",
+          "date": "2026-12-22",
+          "sentiment_score": -0.296
+        },
         {
           "title": "GTA VI Now Playable at 30 FPS on Linux",
           "source": "Hacker News",
@@ -813,17 +820,9 @@
           "url": "https://news.ycombinator.com/item?id=50899404",
           "date": "2026-12-15",
           "sentiment_score": 0.2732
-        },
-        {
-          "title": "Technical Review at Oxide",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50895419",
-          "date": "2026-12-14",
-          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
-        -0.03,
         -0.0,
         -0.0,
         -0.01,
@@ -852,7 +851,8 @@
         -0.08,
         -0.08,
         -0.08,
-        -0.08
+        -0.08,
+        -0.1
       ]
     },
     {
@@ -892,7 +892,6 @@
         }
       ],
       "sparkline": [
-        0,
         0.16,
         0.16,
         -0.05,
@@ -921,15 +920,16 @@
         0.0,
         0.0,
         0.0,
+        0.0,
         0.0
       ]
     },
     {
       "name": "Dell",
       "sentiment": {
-        "overall_score": -0.03,
-        "trend": "improving",
-        "previous_score": -0.16,
+        "overall_score": 0.02,
+        "trend": "stable",
+        "previous_score": -0.03,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -938,7 +938,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": -0.03,
+            "score": 0.02,
             "count": 15
           },
           "reddit": {
@@ -952,6 +952,13 @@
         }
       },
       "top_headlines": [
+        {
+          "title": "What is SoftBank's ABB Robotics deal worth without China?",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51023414",
+          "date": "2026-12-23",
+          "sentiment_score": 0.2263
+        },
         {
           "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
           "source": "Hacker News",
@@ -979,17 +986,9 @@
           "url": "https://news.ycombinator.com/item?id=50888466",
           "date": "2026-12-14",
           "sentiment_score": 0.0
-        },
-        {
-          "title": "Ask HN: AI Engineers, how do you deal with overwhelm?",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50879332",
-          "date": "2026-12-13",
-          "sentiment_score": -0.1779
         }
       ],
       "sparkline": [
-        -0.25,
         -0.25,
         -0.22,
         -0.22,
@@ -1018,25 +1017,26 @@
         -0.15,
         -0.16,
         -0.16,
-        -0.03
+        -0.03,
+        0.02
       ]
     },
     {
       "name": "Tesla",
       "sentiment": {
-        "overall_score": 0.06,
-        "trend": "stable",
-        "previous_score": 0.05,
-        "confidence": "medium",
-        "sample_size": 9,
+        "overall_score": -0.03,
+        "trend": "declining",
+        "previous_score": 0.06,
+        "confidence": "high",
+        "sample_size": 11,
         "source_scores": {
           "google_news": {
             "score": 0,
             "count": 0
           },
           "hackernews": {
-            "score": 0.06,
-            "count": 9
+            "score": -0.03,
+            "count": 11
           },
           "reddit": {
             "score": 0,
@@ -1064,29 +1064,28 @@
           "sentiment_score": 0.0
         },
         {
+          "title": "Another Fatal Tesla Crash Points to Autopilot Danger Around Semi Trucks",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51011868",
+          "date": "2026-12-22",
+          "sentiment_score": -0.8625
+        },
+        {
+          "title": "Show HN: Vespin \u2013 a Slack style workspace for coding agents",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50978303",
+          "date": "2026-12-20",
+          "sentiment_score": 0.0
+        },
+        {
           "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50936217",
           "date": "2026-12-17",
           "sentiment_score": 0.1363
-        },
-        {
-          "title": "Tesla spent 2026 quitting the car business",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50934670",
-          "date": "2026-12-17",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "Show HN: Apogee, Star Wars inspired game in 2 hours using Astra 6.3",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50887427",
-          "date": "2026-12-14",
-          "sentiment_score": -0.1027
         }
       ],
       "sparkline": [
-        -0.0,
         -0.03,
         -0.03,
         -0.05,
@@ -1115,7 +1114,8 @@
         0.0,
         0.0,
         0.05,
-        0.06
+        0.06,
+        -0.03
       ]
     },
     {
@@ -1244,7 +1244,6 @@
         }
       ],
       "sparkline": [
-        0.09,
         0.03,
         0.03,
         0.07,
@@ -1271,6 +1270,7 @@
         0.07,
         0,
         0.07,
+        0.09,
         0.09,
         0.09,
         0.09
