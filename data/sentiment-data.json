@@ -1,17 +1,17 @@
 {
-  "last_updated": "2026-12-24T05:14:21.790740Z",
+  "last_updated": "2026-12-24T18:33:04.269247Z",
   "scraper_log": {
-    "duration_sec": 251.48,
-    "total_articles": 125,
+    "duration_sec": 285.28,
+    "total_articles": 123,
     "errors": []
   },
   "companies": [
     {
       "name": "Amazon",
       "sentiment": {
-        "overall_score": 0.15,
+        "overall_score": 0.12,
         "trend": "stable",
-        "previous_score": 0.16,
+        "previous_score": 0.15,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -20,7 +20,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": 0.15,
+            "score": 0.12,
             "count": 15
           },
           "reddit": {
@@ -35,6 +35,13 @@
       },
       "top_headlines": [
         {
+          "title": "AI toy for kids divulges chemical weapons recipie",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51035819",
+          "date": "2026-12-24",
+          "sentiment_score": -0.4404
+        },
+        {
           "title": "Amazon enlists Zipline for drone delivery amid slow Prime Air rollout",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51009685",
@@ -46,13 +53,6 @@
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51011267",
           "date": "2026-12-22",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "New York City Passes Bill to Limit Amazon's Outsourcing of Deliveries",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50943642",
-          "date": "2026-12-17",
           "sentiment_score": 0.0
         },
         {
@@ -71,7 +71,6 @@
         }
       ],
       "sparkline": [
-        -0.1,
         -0.1,
         -0.1,
         -0.1,
@@ -100,7 +99,8 @@
         0.18,
         0.17,
         0.16,
-        0.15
+        0.15,
+        0.12
       ]
     },
     {
@@ -169,7 +169,6 @@
       ],
       "sparkline": [
         -0.03,
-        -0.03,
         -0.02,
         -0.04,
         -0.02,
@@ -197,13 +196,14 @@
         0.04,
         0.04,
         0.04,
+        0.04,
         0.04
       ]
     },
     {
       "name": "Google",
       "sentiment": {
-        "overall_score": 0.01,
+        "overall_score": 0.0,
         "trend": "stable",
         "previous_score": 0.01,
         "confidence": "high",
@@ -214,7 +214,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": 0.01,
+            "score": 0.0,
             "count": 15
           },
           "reddit": {
@@ -267,7 +267,6 @@
       "sparkline": [
         0.07,
         0.07,
-        0.07,
         0.05,
         0.05,
         0.05,
@@ -294,7 +293,8 @@
         0.01,
         0.01,
         0.01,
-        0.01
+        0.01,
+        0.0
       ]
     },
     {
@@ -362,7 +362,6 @@
         }
       ],
       "sparkline": [
-        0.11,
         0.05,
         0.03,
         -0.02,
@@ -389,6 +388,7 @@
         0.07,
         0.04,
         0.04,
+        -0.03,
         -0.03,
         -0.03,
         -0.03
@@ -460,7 +460,6 @@
       ],
       "sparkline": [
         -0.04,
-        -0.04,
         -0.13,
         -0.13,
         -0.13,
@@ -484,6 +483,7 @@
         -0.02,
         -0.02,
         -0.02,
+        0.01,
         0.01,
         0.01,
         0.01,
@@ -598,13 +598,13 @@
         0,
         0,
         0,
-        0,
         0.0,
         0.0,
         0.0,
         0.0,
         -0.14,
         -0.14,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -668,12 +668,12 @@
         0,
         0,
         0,
-        0,
         -0.1,
         -0.1,
         0,
         0,
         -0.3,
+        0,
         0,
         0,
         0,
@@ -685,19 +685,19 @@
     {
       "name": "Salesforce",
       "sentiment": {
-        "overall_score": 0.0,
-        "trend": "stable",
+        "overall_score": 0.22,
+        "trend": "improving",
         "previous_score": 0.0,
         "confidence": "low",
-        "sample_size": 1,
+        "sample_size": 2,
         "source_scores": {
           "google_news": {
             "score": 0,
             "count": 0
           },
           "hackernews": {
-            "score": 0.0,
-            "count": 1
+            "score": 0.22,
+            "count": 2
           },
           "reddit": {
             "score": 0,
@@ -711,6 +711,13 @@
       },
       "top_headlines": [
         {
+          "title": "Building a two-way Salesforce Postgres sync: copying the rows is the easy part",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51040129",
+          "date": "2026-12-24",
+          "sentiment_score": 0.4404
+        },
+        {
           "title": "Show HN: GTFS.media \u2013 Open-source live displays, maps, and schedules, from GTFS",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50936750",
@@ -719,7 +726,6 @@
         }
       ],
       "sparkline": [
-        0.0,
         0.24,
         -0.03,
         0.0,
@@ -748,7 +754,8 @@
         0.0,
         0.0,
         0.0,
-        0.0
+        0.0,
+        0.22
       ]
     },
     {
@@ -816,7 +823,6 @@
         }
       ],
       "sparkline": [
-        -0.0,
         -0.01,
         -0.04,
         -0.09,
@@ -844,6 +850,7 @@
         -0.08,
         -0.08,
         -0.08,
+        -0.1,
         -0.1,
         -0.1
       ]
@@ -885,7 +892,6 @@
         }
       ],
       "sparkline": [
-        0.16,
         -0.05,
         -0.1,
         0,
@@ -900,6 +906,7 @@
         0,
         0,
         0,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -953,13 +960,6 @@
           "sentiment_score": 0.2263
         },
         {
-          "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50983558",
-          "date": "2026-12-21",
-          "sentiment_score": 0.3612
-        },
-        {
           "title": "Tell HN: Opus 5.5 refuses to work on any \u201cbiology-adjacent\u201d code",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50968353",
@@ -979,10 +979,16 @@
           "url": "https://news.ycombinator.com/item?id=50888466",
           "date": "2026-12-14",
           "sentiment_score": 0.0
+        },
+        {
+          "title": "Ask HN: AI Engineers, how do you deal with overwhelm?",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50879332",
+          "date": "2026-12-13",
+          "sentiment_score": -0.1779
         }
       ],
       "sparkline": [
-        -0.22,
         -0.22,
         -0.29,
         -0.29,
@@ -1011,25 +1017,26 @@
         -0.16,
         -0.03,
         0.02,
+        0.02,
         0.02
       ]
     },
     {
       "name": "Tesla",
       "sentiment": {
-        "overall_score": -0.03,
-        "trend": "stable",
+        "overall_score": 0.06,
+        "trend": "improving",
         "previous_score": -0.03,
-        "confidence": "high",
-        "sample_size": 12,
+        "confidence": "medium",
+        "sample_size": 9,
         "source_scores": {
           "google_news": {
             "score": 0,
             "count": 0
           },
           "hackernews": {
-            "score": -0.03,
-            "count": 12
+            "score": 0.06,
+            "count": 9
           },
           "reddit": {
             "score": 0,
@@ -1042,13 +1049,6 @@
         }
       },
       "top_headlines": [
-        {
-          "title": "Tesla delivers its first Cybercab to a private customer",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51032629",
-          "date": "2026-12-24",
-          "sentiment_score": 0.0
-        },
         {
           "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
           "source": "Hacker News",
@@ -1064,22 +1064,28 @@
           "sentiment_score": 0.0
         },
         {
-          "title": "Another Fatal Tesla Crash Points to Autopilot Danger Around Semi Trucks",
+          "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
           "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51011868",
-          "date": "2026-12-22",
-          "sentiment_score": -0.8625
+          "url": "https://news.ycombinator.com/item?id=50936217",
+          "date": "2026-12-17",
+          "sentiment_score": 0.1363
         },
         {
-          "title": "Show HN: Vespin \u2013 a Slack style workspace for coding agents",
+          "title": "Tesla spent 2026 quitting the car business",
           "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50978303",
-          "date": "2026-12-20",
+          "url": "https://news.ycombinator.com/item?id=50934670",
+          "date": "2026-12-17",
           "sentiment_score": 0.0
+        },
+        {
+          "title": "Show HN: Apogee, Star Wars inspired game in 2 hours using Astra 6.3",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50887427",
+          "date": "2026-12-14",
+          "sentiment_score": -0.1027
         }
       ],
       "sparkline": [
-        -0.03,
         -0.05,
         -0.05,
         -0.06,
@@ -1108,7 +1114,8 @@
         0.05,
         0.06,
         -0.03,
-        -0.03
+        -0.03,
+        0.06
       ]
     },
     {
@@ -1237,7 +1244,6 @@
         }
       ],
       "sparkline": [
-        0.03,
         0.07,
         0.1,
         0.1,
@@ -1262,6 +1268,7 @@
         0.07,
         0,
         0.07,
+        0.09,
         0.09,
         0.09,
         0.09,
