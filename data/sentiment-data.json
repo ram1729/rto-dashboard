@@ -1,17 +1,17 @@
 {
-  "last_updated": "2026-12-24T18:33:04.269247Z",
+  "last_updated": "2026-12-25T05:02:50.075947Z",
   "scraper_log": {
-    "duration_sec": 285.28,
-    "total_articles": 123,
+    "duration_sec": 279.42,
+    "total_articles": 125,
     "errors": []
   },
   "companies": [
     {
       "name": "Amazon",
       "sentiment": {
-        "overall_score": 0.12,
+        "overall_score": 0.11,
         "trend": "stable",
-        "previous_score": 0.15,
+        "previous_score": 0.12,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -20,7 +20,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": 0.12,
+            "score": 0.11,
             "count": 15
           },
           "reddit": {
@@ -56,22 +56,21 @@
           "sentiment_score": 0.0
         },
         {
+          "title": "Show HN: A low-cost Frame.io replacement, pay-by-use (and the Future of SaaS)",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50983673",
+          "date": "2026-12-21",
+          "sentiment_score": 0.0
+        },
+        {
           "title": "Today I saw an Amazon robot crawl out the back of its truck to deliver",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50868811",
           "date": "2026-12-12",
           "sentiment_score": 0.1779
-        },
-        {
-          "title": "Amazon testing four-legged delivery robots in Austin",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50869788",
-          "date": "2026-12-12",
-          "sentiment_score": 0.1779
         }
       ],
       "sparkline": [
-        -0.1,
         -0.1,
         -0.1,
         -0.1,
@@ -100,7 +99,8 @@
         0.17,
         0.16,
         0.15,
-        0.12
+        0.12,
+        0.11
       ]
     },
     {
@@ -168,7 +168,6 @@
         }
       ],
       "sparkline": [
-        -0.03,
         -0.02,
         -0.04,
         -0.02,
@@ -197,6 +196,7 @@
         0.04,
         0.04,
         0.04,
+        0.04,
         0.04
       ]
     },
@@ -205,7 +205,7 @@
       "sentiment": {
         "overall_score": 0.0,
         "trend": "stable",
-        "previous_score": 0.01,
+        "previous_score": 0.0,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -266,7 +266,6 @@
       ],
       "sparkline": [
         0.07,
-        0.07,
         0.05,
         0.05,
         0.05,
@@ -294,6 +293,7 @@
         0.01,
         0.01,
         0.01,
+        0.0,
         0.0
       ]
     },
@@ -362,7 +362,6 @@
         }
       ],
       "sparkline": [
-        0.05,
         0.03,
         -0.02,
         0.07,
@@ -388,6 +387,7 @@
         0.07,
         0.04,
         0.04,
+        -0.03,
         -0.03,
         -0.03,
         -0.03,
@@ -459,7 +459,6 @@
         }
       ],
       "sparkline": [
-        -0.04,
         -0.13,
         -0.13,
         -0.13,
@@ -483,6 +482,7 @@
         -0.02,
         -0.02,
         -0.02,
+        0.01,
         0.01,
         0.01,
         0.01,
@@ -597,13 +597,13 @@
         0,
         0,
         0,
-        0,
         0.0,
         0.0,
         0.0,
         0.0,
         -0.14,
         -0.14,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -667,12 +667,12 @@
         0,
         0,
         0,
-        0,
         -0.1,
         -0.1,
         0,
         0,
         -0.3,
+        0,
         0,
         0,
         0,
@@ -686,8 +686,8 @@
       "name": "Salesforce",
       "sentiment": {
         "overall_score": 0.22,
-        "trend": "improving",
-        "previous_score": 0.0,
+        "trend": "stable",
+        "previous_score": 0.22,
         "confidence": "low",
         "sample_size": 2,
         "source_scores": {
@@ -726,7 +726,6 @@
         }
       ],
       "sparkline": [
-        0.24,
         -0.03,
         0.0,
         -0.11,
@@ -755,6 +754,7 @@
         0.0,
         0.0,
         0.0,
+        0.22,
         0.22
       ]
     },
@@ -823,7 +823,6 @@
         }
       ],
       "sparkline": [
-        -0.01,
         -0.04,
         -0.09,
         -0.12,
@@ -850,6 +849,7 @@
         -0.08,
         -0.08,
         -0.08,
+        -0.1,
         -0.1,
         -0.1,
         -0.1
@@ -892,7 +892,6 @@
         }
       ],
       "sparkline": [
-        -0.05,
         -0.1,
         0,
         0,
@@ -906,6 +905,7 @@
         0,
         0,
         0,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -989,7 +989,6 @@
         }
       ],
       "sparkline": [
-        -0.22,
         -0.29,
         -0.29,
         -0.29,
@@ -1018,25 +1017,26 @@
         -0.03,
         0.02,
         0.02,
+        0.02,
         0.02
       ]
     },
     {
       "name": "Tesla",
       "sentiment": {
-        "overall_score": 0.06,
-        "trend": "improving",
-        "previous_score": -0.03,
-        "confidence": "medium",
-        "sample_size": 9,
+        "overall_score": 0.05,
+        "trend": "stable",
+        "previous_score": 0.06,
+        "confidence": "high",
+        "sample_size": 11,
         "source_scores": {
           "google_news": {
             "score": 0,
             "count": 0
           },
           "hackernews": {
-            "score": 0.06,
-            "count": 9
+            "score": 0.05,
+            "count": 11
           },
           "reddit": {
             "score": 0,
@@ -1064,6 +1064,13 @@
           "sentiment_score": 0.0
         },
         {
+          "title": "Show HN: Vespin \u2013 a Slack style workspace for coding agents",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50978303",
+          "date": "2026-12-20",
+          "sentiment_score": 0.0
+        },
+        {
           "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50936217",
@@ -1076,17 +1083,9 @@
           "url": "https://news.ycombinator.com/item?id=50934670",
           "date": "2026-12-17",
           "sentiment_score": 0.0
-        },
-        {
-          "title": "Show HN: Apogee, Star Wars inspired game in 2 hours using Astra 6.3",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50887427",
-          "date": "2026-12-14",
-          "sentiment_score": -0.1027
         }
       ],
       "sparkline": [
-        -0.05,
         -0.05,
         -0.06,
         -0.0,
@@ -1115,7 +1114,8 @@
         0.06,
         -0.03,
         -0.03,
-        0.06
+        0.06,
+        0.05
       ]
     },
     {
@@ -1244,7 +1244,6 @@
         }
       ],
       "sparkline": [
-        0.07,
         0.1,
         0.1,
         -0.07,
@@ -1268,6 +1267,7 @@
         0.07,
         0,
         0.07,
+        0.09,
         0.09,
         0.09,
         0.09,
