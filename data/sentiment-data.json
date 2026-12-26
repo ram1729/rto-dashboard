@@ -1,27 +1,27 @@
 {
-  "last_updated": "2026-12-26T04:58:46.792038Z",
+  "last_updated": "2026-12-26T17:34:52.028344Z",
   "scraper_log": {
-    "duration_sec": 224.01,
-    "total_articles": 129,
+    "duration_sec": 256.39,
+    "total_articles": 123,
     "errors": []
   },
   "companies": [
     {
       "name": "Amazon",
       "sentiment": {
-        "overall_score": 0.14,
+        "overall_score": 0.16,
         "trend": "stable",
-        "previous_score": 0.11,
+        "previous_score": 0.14,
         "confidence": "high",
-        "sample_size": 15,
+        "sample_size": 13,
         "source_scores": {
           "google_news": {
             "score": 0,
             "count": 0
           },
           "hackernews": {
-            "score": 0.14,
-            "count": 15
+            "score": 0.16,
+            "count": 13
           },
           "reddit": {
             "score": 0,
@@ -34,20 +34,6 @@
         }
       },
       "top_headlines": [
-        {
-          "title": "Amazon opens door to AI shopping assistants despite ad revenue threat",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51050861",
-          "date": "2026-12-25",
-          "sentiment_score": 0.5386
-        },
-        {
-          "title": "AI toy for kids divulges chemical weapons recipie",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51035819",
-          "date": "2026-12-24",
-          "sentiment_score": -0.4404
-        },
         {
           "title": "Amazon enlists Zipline for drone delivery amid slow Prime Air rollout",
           "source": "Hacker News",
@@ -68,10 +54,23 @@
           "url": "https://news.ycombinator.com/item?id=50868811",
           "date": "2026-12-12",
           "sentiment_score": 0.1779
+        },
+        {
+          "title": "Amazon testing four-legged delivery robots in Austin",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50869788",
+          "date": "2026-12-12",
+          "sentiment_score": 0.1779
+        },
+        {
+          "title": "Claude can't open Amazon, and Amazon's robots.txt disallows Claude agents",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50826493",
+          "date": "2026-12-09",
+          "sentiment_score": -0.1326
         }
       ],
       "sparkline": [
-        -0.1,
         -0.1,
         -0.1,
         -0.1,
@@ -100,7 +99,8 @@
         0.15,
         0.12,
         0.11,
-        0.14
+        0.14,
+        0.16
       ]
     },
     {
@@ -132,6 +132,13 @@
       },
       "top_headlines": [
         {
+          "title": "Apple at 50: the roots of a tech revolution",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51062927",
+          "date": "2026-12-26",
+          "sentiment_score": 0.0
+        },
+        {
           "title": "Show HN: Guess What AI's Think \u2013 Party Game",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50968092",
@@ -158,17 +165,9 @@
           "url": "https://news.ycombinator.com/item?id=50948926",
           "date": "2026-12-18",
           "sentiment_score": -0.5574
-        },
-        {
-          "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50936289",
-          "date": "2026-12-17",
-          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
-        -0.04,
         -0.02,
         -0.02,
         0.02,
@@ -188,6 +187,7 @@
         0.05,
         0.01,
         0.01,
+        0.04,
         0.04,
         0.04,
         0.04,
@@ -203,9 +203,9 @@
     {
       "name": "Google",
       "sentiment": {
-        "overall_score": 0.01,
+        "overall_score": 0.02,
         "trend": "stable",
-        "previous_score": 0.0,
+        "previous_score": 0.01,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -214,7 +214,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": 0.01,
+            "score": 0.02,
             "count": 15
           },
           "reddit": {
@@ -268,7 +268,6 @@
         0.05,
         0.05,
         0.05,
-        0.05,
         0.03,
         0.03,
         0.03,
@@ -294,7 +293,8 @@
         0.01,
         0.0,
         0.0,
-        0.01
+        0.01,
+        0.02
       ]
     },
     {
@@ -362,7 +362,6 @@
         }
       ],
       "sparkline": [
-        -0.02,
         0.07,
         0.09,
         0.09,
@@ -391,6 +390,7 @@
         -0.03,
         -0.03,
         -0.03,
+        -0.03,
         -0.03
       ]
     },
@@ -399,7 +399,7 @@
       "sentiment": {
         "overall_score": 0.02,
         "trend": "stable",
-        "previous_score": 0.01,
+        "previous_score": 0.02,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -460,7 +460,6 @@
       ],
       "sparkline": [
         -0.13,
-        -0.13,
         -0.12,
         -0.12,
         -0.14,
@@ -488,6 +487,7 @@
         0.01,
         0.01,
         0.01,
+        0.02,
         0.02
       ]
     },
@@ -595,13 +595,13 @@
         0,
         0,
         0,
-        0,
         0.0,
         0.0,
         0.0,
         0.0,
         -0.14,
         -0.14,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -665,12 +665,12 @@
         0,
         0,
         0,
-        0,
         -0.1,
         -0.1,
         0,
         0,
         -0.3,
+        0,
         0,
         0,
         0,
@@ -726,7 +726,6 @@
         }
       ],
       "sparkline": [
-        0.0,
         -0.11,
         -0.11,
         -0.11,
@@ -753,6 +752,7 @@
         0.0,
         0.0,
         0.0,
+        0.22,
         0.22,
         0.22,
         0.22
@@ -823,7 +823,6 @@
         }
       ],
       "sparkline": [
-        -0.09,
         -0.12,
         -0.12,
         -0.12,
@@ -848,6 +847,7 @@
         -0.08,
         -0.08,
         -0.08,
+        -0.1,
         -0.1,
         -0.1,
         -0.1,
@@ -903,7 +903,7 @@
         0,
         0,
         0,
-        0,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -990,7 +990,6 @@
       ],
       "sparkline": [
         -0.29,
-        -0.29,
         -0.22,
         -0.22,
         -0.21,
@@ -1018,25 +1017,26 @@
         0.02,
         0.02,
         0.02,
+        0.02,
         0.02
       ]
     },
     {
       "name": "Tesla",
       "sentiment": {
-        "overall_score": 0.06,
+        "overall_score": 0.07,
         "trend": "stable",
-        "previous_score": 0.05,
+        "previous_score": 0.06,
         "confidence": "high",
-        "sample_size": 13,
+        "sample_size": 11,
         "source_scores": {
           "google_news": {
             "score": 0,
             "count": 0
           },
           "hackernews": {
-            "score": 0.06,
-            "count": 13
+            "score": 0.07,
+            "count": 11
           },
           "reddit": {
             "score": 0,
@@ -1078,15 +1078,14 @@
           "sentiment_score": 0.0
         },
         {
-          "title": "Show HN: Vespin \u2013 a Slack style workspace for coding agents",
+          "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
           "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50978303",
-          "date": "2026-12-20",
-          "sentiment_score": 0.0
+          "url": "https://news.ycombinator.com/item?id=50936217",
+          "date": "2026-12-17",
+          "sentiment_score": 0.1363
         }
       ],
       "sparkline": [
-        -0.06,
         -0.0,
         -0.0,
         0.02,
@@ -1115,7 +1114,8 @@
         -0.03,
         0.06,
         0.05,
-        0.06
+        0.06,
+        0.07
       ]
     },
     {
@@ -1182,19 +1182,19 @@
     {
       "name": "Cisco",
       "sentiment": {
-        "overall_score": 0.06,
+        "overall_score": 0.09,
         "trend": "stable",
-        "previous_score": 0.09,
+        "previous_score": 0.06,
         "confidence": "medium",
-        "sample_size": 7,
+        "sample_size": 5,
         "source_scores": {
           "google_news": {
             "score": 0,
             "count": 0
           },
           "hackernews": {
-            "score": 0.06,
-            "count": 7
+            "score": 0.09,
+            "count": 5
           },
           "reddit": {
             "score": 0,
@@ -1207,20 +1207,6 @@
         }
       },
       "top_headlines": [
-        {
-          "title": "Google Confirms: Far Fewer People Click Through to See the Source",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51056876",
-          "date": "2026-12-26",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "Former Acorn bigwig on taking the BBC Micro to market",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51055664",
-          "date": "2026-12-26",
-          "sentiment_score": 0.0
-        },
         {
           "title": "For the first time ever, a Florida chimp got a lifesaving pacemaker",
           "source": "Hacker News",
@@ -1241,10 +1227,23 @@
           "url": "https://news.ycombinator.com/item?id=50831338",
           "date": "2026-12-10",
           "sentiment_score": 0.6249
+        },
+        {
+          "title": "Ask HN: Hybrid or Pure PQC?",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50762488",
+          "date": "2026-12-04",
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "Record-Setting Robot Can Solve a Rubik's Cube Faster Than You Can Blink (2025)",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50699113",
+          "date": "2026-11-30",
+          "sentiment_score": 0.2023
         }
       ],
       "sparkline": [
-        0.1,
         -0.07,
         -0.07,
         -0.07,
@@ -1273,7 +1272,8 @@
         0.09,
         0.09,
         0.09,
-        0.06
+        0.06,
+        0.09
       ]
     }
   ]
