@@ -1,17 +1,17 @@
 {
-  "last_updated": "2026-12-25T05:02:50.075947Z",
+  "last_updated": "2026-12-26T04:58:46.792038Z",
   "scraper_log": {
-    "duration_sec": 279.42,
-    "total_articles": 125,
+    "duration_sec": 224.01,
+    "total_articles": 129,
     "errors": []
   },
   "companies": [
     {
       "name": "Amazon",
       "sentiment": {
-        "overall_score": 0.11,
+        "overall_score": 0.14,
         "trend": "stable",
-        "previous_score": 0.12,
+        "previous_score": 0.11,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -20,7 +20,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": 0.11,
+            "score": 0.14,
             "count": 15
           },
           "reddit": {
@@ -34,6 +34,13 @@
         }
       },
       "top_headlines": [
+        {
+          "title": "Amazon opens door to AI shopping assistants despite ad revenue threat",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51050861",
+          "date": "2026-12-25",
+          "sentiment_score": 0.5386
+        },
         {
           "title": "AI toy for kids divulges chemical weapons recipie",
           "source": "Hacker News",
@@ -56,13 +63,6 @@
           "sentiment_score": 0.0
         },
         {
-          "title": "Show HN: A low-cost Frame.io replacement, pay-by-use (and the Future of SaaS)",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50983673",
-          "date": "2026-12-21",
-          "sentiment_score": 0.0
-        },
-        {
           "title": "Today I saw an Amazon robot crawl out the back of its truck to deliver",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50868811",
@@ -71,7 +71,6 @@
         }
       ],
       "sparkline": [
-        -0.1,
         -0.1,
         -0.1,
         -0.1,
@@ -100,7 +99,8 @@
         0.16,
         0.15,
         0.12,
-        0.11
+        0.11,
+        0.14
       ]
     },
     {
@@ -168,7 +168,6 @@
         }
       ],
       "sparkline": [
-        -0.02,
         -0.04,
         -0.02,
         -0.02,
@@ -197,13 +196,14 @@
         0.04,
         0.04,
         0.04,
+        0.04,
         0.04
       ]
     },
     {
       "name": "Google",
       "sentiment": {
-        "overall_score": 0.0,
+        "overall_score": 0.01,
         "trend": "stable",
         "previous_score": 0.0,
         "confidence": "high",
@@ -214,7 +214,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": 0.0,
+            "score": 0.01,
             "count": 15
           },
           "reddit": {
@@ -265,7 +265,6 @@
         }
       ],
       "sparkline": [
-        0.07,
         0.05,
         0.05,
         0.05,
@@ -294,7 +293,8 @@
         0.01,
         0.01,
         0.0,
-        0.0
+        0.0,
+        0.01
       ]
     },
     {
@@ -326,6 +326,13 @@
       },
       "top_headlines": [
         {
+          "title": "Ruby (and RoR) Relevance and Discourse Future with Laravel Rust",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51054914",
+          "date": "2026-12-25",
+          "sentiment_score": 0.0
+        },
+        {
           "title": "Ask HN: AI Labs, are there adults in the room?",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51017485",
@@ -352,17 +359,9 @@
           "url": "https://news.ycombinator.com/item?id=50961785",
           "date": "2026-12-19",
           "sentiment_score": -0.296
-        },
-        {
-          "title": "Muse is starting to roll out to Meta's smart glasses",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50930655",
-          "date": "2026-12-17",
-          "sentiment_score": 0.4019
         }
       ],
       "sparkline": [
-        0.03,
         -0.02,
         0.07,
         0.09,
@@ -391,13 +390,14 @@
         -0.03,
         -0.03,
         -0.03,
+        -0.03,
         -0.03
       ]
     },
     {
       "name": "Microsoft",
       "sentiment": {
-        "overall_score": 0.01,
+        "overall_score": 0.02,
         "trend": "stable",
         "previous_score": 0.01,
         "confidence": "high",
@@ -408,7 +408,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": 0.01,
+            "score": 0.02,
             "count": 15
           },
           "reddit": {
@@ -461,7 +461,6 @@
       "sparkline": [
         -0.13,
         -0.13,
-        -0.13,
         -0.12,
         -0.12,
         -0.14,
@@ -488,7 +487,8 @@
         0.01,
         0.01,
         0.01,
-        0.01
+        0.01,
+        0.02
       ]
     },
     {
@@ -596,13 +596,13 @@
         0,
         0,
         0,
-        0,
         0.0,
         0.0,
         0.0,
         0.0,
         -0.14,
         -0.14,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -666,12 +666,12 @@
         0,
         0,
         0,
-        0,
         -0.1,
         -0.1,
         0,
         0,
         -0.3,
+        0,
         0,
         0,
         0,
@@ -726,7 +726,6 @@
         }
       ],
       "sparkline": [
-        -0.03,
         0.0,
         -0.11,
         -0.11,
@@ -754,6 +753,7 @@
         0.0,
         0.0,
         0.0,
+        0.22,
         0.22,
         0.22
       ]
@@ -823,7 +823,6 @@
         }
       ],
       "sparkline": [
-        -0.04,
         -0.09,
         -0.12,
         -0.12,
@@ -849,6 +848,7 @@
         -0.08,
         -0.08,
         -0.08,
+        -0.1,
         -0.1,
         -0.1,
         -0.1,
@@ -892,7 +892,6 @@
         }
       ],
       "sparkline": [
-        -0.1,
         0,
         0,
         0,
@@ -905,6 +904,7 @@
         0,
         0,
         0,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -991,7 +991,6 @@
       "sparkline": [
         -0.29,
         -0.29,
-        -0.29,
         -0.22,
         -0.22,
         -0.21,
@@ -1018,25 +1017,26 @@
         0.02,
         0.02,
         0.02,
+        0.02,
         0.02
       ]
     },
     {
       "name": "Tesla",
       "sentiment": {
-        "overall_score": 0.05,
+        "overall_score": 0.06,
         "trend": "stable",
-        "previous_score": 0.06,
+        "previous_score": 0.05,
         "confidence": "high",
-        "sample_size": 11,
+        "sample_size": 13,
         "source_scores": {
           "google_news": {
             "score": 0,
             "count": 0
           },
           "hackernews": {
-            "score": 0.05,
-            "count": 11
+            "score": 0.06,
+            "count": 13
           },
           "reddit": {
             "score": 0,
@@ -1049,6 +1049,20 @@
         }
       },
       "top_headlines": [
+        {
+          "title": "Tell HN: Tesla is installing Grok in Tesla cars. I don't want that shit",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51055881",
+          "date": "2026-12-26",
+          "sentiment_score": 0.4023
+        },
+        {
+          "title": "SoftBank pauses SB Energy IPO, casting doubt on $500B Ohio AI data center",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51050933",
+          "date": "2026-12-25",
+          "sentiment_score": -0.1027
+        },
         {
           "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
           "source": "Hacker News",
@@ -1069,24 +1083,9 @@
           "url": "https://news.ycombinator.com/item?id=50978303",
           "date": "2026-12-20",
           "sentiment_score": 0.0
-        },
-        {
-          "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50936217",
-          "date": "2026-12-17",
-          "sentiment_score": 0.1363
-        },
-        {
-          "title": "Tesla spent 2026 quitting the car business",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50934670",
-          "date": "2026-12-17",
-          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
-        -0.05,
         -0.06,
         -0.0,
         -0.0,
@@ -1115,7 +1114,8 @@
         -0.03,
         -0.03,
         0.06,
-        0.05
+        0.05,
+        0.06
       ]
     },
     {
@@ -1182,19 +1182,19 @@
     {
       "name": "Cisco",
       "sentiment": {
-        "overall_score": 0.09,
+        "overall_score": 0.06,
         "trend": "stable",
         "previous_score": 0.09,
         "confidence": "medium",
-        "sample_size": 5,
+        "sample_size": 7,
         "source_scores": {
           "google_news": {
             "score": 0,
             "count": 0
           },
           "hackernews": {
-            "score": 0.09,
-            "count": 5
+            "score": 0.06,
+            "count": 7
           },
           "reddit": {
             "score": 0,
@@ -1207,6 +1207,20 @@
         }
       },
       "top_headlines": [
+        {
+          "title": "Google Confirms: Far Fewer People Click Through to See the Source",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51056876",
+          "date": "2026-12-26",
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "Former Acorn bigwig on taking the BBC Micro to market",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51055664",
+          "date": "2026-12-26",
+          "sentiment_score": 0.0
+        },
         {
           "title": "For the first time ever, a Florida chimp got a lifesaving pacemaker",
           "source": "Hacker News",
@@ -1227,24 +1241,9 @@
           "url": "https://news.ycombinator.com/item?id=50831338",
           "date": "2026-12-10",
           "sentiment_score": 0.6249
-        },
-        {
-          "title": "Ask HN: Hybrid or Pure PQC?",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50762488",
-          "date": "2026-12-04",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "Record-Setting Robot Can Solve a Rubik's Cube Faster Than You Can Blink (2025)",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50699113",
-          "date": "2026-11-30",
-          "sentiment_score": 0.2023
         }
       ],
       "sparkline": [
-        0.1,
         0.1,
         -0.07,
         -0.07,
@@ -1273,7 +1272,8 @@
         0.09,
         0.09,
         0.09,
-        0.09
+        0.09,
+        0.06
       ]
     }
   ]
