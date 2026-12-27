@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-27T04:46:37.831494Z",
+  "last_updated": "2026-12-27T17:59:49.249294Z",
   "scraper_log": {
-    "duration_sec": 238.83,
-    "total_articles": 114,
+    "duration_sec": 215.1,
+    "total_articles": 125,
     "errors": []
   },
   "companies": [
@@ -11,7 +11,7 @@
       "sentiment": {
         "overall_score": 0.13,
         "trend": "stable",
-        "previous_score": 0.16,
+        "previous_score": 0.13,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -56,11 +56,11 @@
           "sentiment_score": 0.0
         },
         {
-          "title": "Show HN: A low-cost Frame.io replacement, pay-by-use (and the Future of SaaS)",
+          "title": "Amazon is using AI to rewrite software from Java to Rust as memory chip shortage",
           "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50983673",
-          "date": "2026-12-21",
-          "sentiment_score": 0.0
+          "url": "https://news.ycombinator.com/item?id=50876188",
+          "date": "2026-12-13",
+          "sentiment_score": -0.0772
         },
         {
           "title": "Today I saw an Amazon robot crawl out the back of its truck to deliver",
@@ -71,7 +71,6 @@
         }
       ],
       "sparkline": [
-        -0.1,
         -0.1,
         -0.1,
         -0.1,
@@ -100,6 +99,7 @@
         0.11,
         0.14,
         0.16,
+        0.13,
         0.13
       ]
     },
@@ -168,7 +168,6 @@
         }
       ],
       "sparkline": [
-        -0.02,
         0.02,
         0.02,
         0.04,
@@ -186,6 +185,7 @@
         0.05,
         0.01,
         0.01,
+        0.04,
         0.04,
         0.04,
         0.04,
@@ -266,7 +266,6 @@
       ],
       "sparkline": [
         0.05,
-        0.05,
         0.03,
         0.03,
         0.03,
@@ -293,6 +292,7 @@
         0.0,
         0.0,
         0.01,
+        0.02,
         0.02,
         0.02
       ]
@@ -363,7 +363,6 @@
       ],
       "sparkline": [
         0.09,
-        0.09,
         0.05,
         0.02,
         0.04,
@@ -384,6 +383,7 @@
         0.07,
         0.04,
         0.04,
+        -0.03,
         -0.03,
         -0.03,
         -0.03,
@@ -460,7 +460,6 @@
       ],
       "sparkline": [
         -0.12,
-        -0.12,
         -0.14,
         -0.14,
         -0.14,
@@ -486,6 +485,7 @@
         0.01,
         0.01,
         0.01,
+        0.02,
         0.02,
         0.02,
         0.02
@@ -593,13 +593,13 @@
         0,
         0,
         0,
-        0,
         0.0,
         0.0,
         0.0,
         0.0,
         -0.14,
         -0.14,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -663,12 +663,12 @@
         0,
         0,
         0,
-        0,
         -0.1,
         -0.1,
         0,
         0,
         -0.3,
+        0,
         0,
         0,
         0,
@@ -727,7 +727,6 @@
       ],
       "sparkline": [
         -0.11,
-        -0.11,
         0.0,
         0.0,
         0.0,
@@ -751,6 +750,7 @@
         0.0,
         0.0,
         0.0,
+        0.22,
         0.22,
         0.22,
         0.22,
@@ -763,7 +763,7 @@
       "sentiment": {
         "overall_score": -0.14,
         "trend": "stable",
-        "previous_score": -0.1,
+        "previous_score": -0.14,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -824,7 +824,6 @@
       ],
       "sparkline": [
         -0.12,
-        -0.12,
         -0.13,
         -0.13,
         -0.13,
@@ -852,6 +851,7 @@
         -0.1,
         -0.1,
         -0.1,
+        -0.14,
         -0.14
       ]
     },
@@ -901,7 +901,7 @@
         0,
         0,
         0,
-        0,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -927,9 +927,9 @@
     {
       "name": "Dell",
       "sentiment": {
-        "overall_score": 0.14,
-        "trend": "improving",
-        "previous_score": 0.02,
+        "overall_score": 0.13,
+        "trend": "stable",
+        "previous_score": 0.14,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -938,7 +938,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": 0.14,
+            "score": 0.13,
             "count": 15
           },
           "reddit": {
@@ -990,7 +990,6 @@
       ],
       "sparkline": [
         -0.22,
-        -0.22,
         -0.21,
         -0.21,
         -0.22,
@@ -1018,25 +1017,26 @@
         0.02,
         0.02,
         0.02,
-        0.14
+        0.14,
+        0.13
       ]
     },
     {
       "name": "Tesla",
       "sentiment": {
-        "overall_score": 0,
-        "trend": "declining",
-        "previous_score": 0.07,
-        "confidence": "low",
-        "sample_size": 0,
+        "overall_score": 0.07,
+        "trend": "improving",
+        "previous_score": 0,
+        "confidence": "high",
+        "sample_size": 11,
         "source_scores": {
           "google_news": {
             "score": 0,
             "count": 0
           },
           "hackernews": {
-            "score": 0,
-            "count": 0
+            "score": 0.07,
+            "count": 11
           },
           "reddit": {
             "score": 0,
@@ -1048,9 +1048,44 @@
           }
         }
       },
-      "top_headlines": [],
+      "top_headlines": [
+        {
+          "title": "Tell HN: Tesla is installing Grok in Tesla cars. I don't want that shit",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51055881",
+          "date": "2026-12-26",
+          "sentiment_score": 0.4023
+        },
+        {
+          "title": "SoftBank pauses SB Energy IPO, casting doubt on $500B Ohio AI data center",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51050933",
+          "date": "2026-12-25",
+          "sentiment_score": -0.1027
+        },
+        {
+          "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51002157",
+          "date": "2026-12-22",
+          "sentiment_score": 0.1363
+        },
+        {
+          "title": "Tesla spent 2026 quitting the car business",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51008388",
+          "date": "2026-12-22",
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50936217",
+          "date": "2026-12-17",
+          "sentiment_score": 0.1363
+        }
+      ],
       "sparkline": [
-        -0.0,
         0.02,
         -0.0,
         -0.07,
@@ -1079,7 +1114,8 @@
         0.05,
         0.06,
         0.07,
-        0
+        0,
+        0.07
       ]
     },
     {
@@ -1209,7 +1245,6 @@
       ],
       "sparkline": [
         -0.07,
-        -0.07,
         0.07,
         0.07,
         0.07,
@@ -1236,6 +1271,7 @@
         0.09,
         0.09,
         0.06,
+        0.09,
         0.09,
         0.09
       ]
