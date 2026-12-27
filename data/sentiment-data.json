@@ -1,27 +1,27 @@
 {
-  "last_updated": "2026-12-26T17:34:52.028344Z",
+  "last_updated": "2026-12-27T04:46:37.831494Z",
   "scraper_log": {
-    "duration_sec": 256.39,
-    "total_articles": 123,
+    "duration_sec": 238.83,
+    "total_articles": 114,
     "errors": []
   },
   "companies": [
     {
       "name": "Amazon",
       "sentiment": {
-        "overall_score": 0.16,
+        "overall_score": 0.13,
         "trend": "stable",
-        "previous_score": 0.14,
+        "previous_score": 0.16,
         "confidence": "high",
-        "sample_size": 13,
+        "sample_size": 15,
         "source_scores": {
           "google_news": {
             "score": 0,
             "count": 0
           },
           "hackernews": {
-            "score": 0.16,
-            "count": 13
+            "score": 0.13,
+            "count": 15
           },
           "reddit": {
             "score": 0,
@@ -34,6 +34,13 @@
         }
       },
       "top_headlines": [
+        {
+          "title": "Field Notes on Amazon's Writing Culture, Six-Month Update",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51068879",
+          "date": "2026-12-27",
+          "sentiment_score": 0.0
+        },
         {
           "title": "Amazon enlists Zipline for drone delivery amid slow Prime Air rollout",
           "source": "Hacker News",
@@ -49,29 +56,21 @@
           "sentiment_score": 0.0
         },
         {
+          "title": "Show HN: A low-cost Frame.io replacement, pay-by-use (and the Future of SaaS)",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50983673",
+          "date": "2026-12-21",
+          "sentiment_score": 0.0
+        },
+        {
           "title": "Today I saw an Amazon robot crawl out the back of its truck to deliver",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50868811",
           "date": "2026-12-12",
           "sentiment_score": 0.1779
-        },
-        {
-          "title": "Amazon testing four-legged delivery robots in Austin",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50869788",
-          "date": "2026-12-12",
-          "sentiment_score": 0.1779
-        },
-        {
-          "title": "Claude can't open Amazon, and Amazon's robots.txt disallows Claude agents",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50826493",
-          "date": "2026-12-09",
-          "sentiment_score": -0.1326
         }
       ],
       "sparkline": [
-        -0.1,
         -0.1,
         -0.1,
         -0.1,
@@ -100,7 +99,8 @@
         0.12,
         0.11,
         0.14,
-        0.16
+        0.16,
+        0.13
       ]
     },
     {
@@ -169,7 +169,6 @@
       ],
       "sparkline": [
         -0.02,
-        -0.02,
         0.02,
         0.02,
         0.04,
@@ -187,6 +186,7 @@
         0.05,
         0.01,
         0.01,
+        0.04,
         0.04,
         0.04,
         0.04,
@@ -205,7 +205,7 @@
       "sentiment": {
         "overall_score": 0.02,
         "trend": "stable",
-        "previous_score": 0.01,
+        "previous_score": 0.02,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -267,7 +267,6 @@
       "sparkline": [
         0.05,
         0.05,
-        0.05,
         0.03,
         0.03,
         0.03,
@@ -294,6 +293,7 @@
         0.0,
         0.0,
         0.01,
+        0.02,
         0.02
       ]
     },
@@ -362,7 +362,6 @@
         }
       ],
       "sparkline": [
-        0.07,
         0.09,
         0.09,
         0.05,
@@ -385,6 +384,7 @@
         0.07,
         0.04,
         0.04,
+        -0.03,
         -0.03,
         -0.03,
         -0.03,
@@ -459,7 +459,6 @@
         }
       ],
       "sparkline": [
-        -0.13,
         -0.12,
         -0.12,
         -0.14,
@@ -487,6 +486,7 @@
         0.01,
         0.01,
         0.01,
+        0.02,
         0.02,
         0.02
       ]
@@ -594,13 +594,13 @@
         0,
         0,
         0,
-        0,
         0.0,
         0.0,
         0.0,
         0.0,
         -0.14,
         -0.14,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -664,12 +664,12 @@
         0,
         0,
         0,
-        0,
         -0.1,
         -0.1,
         0,
         0,
         -0.3,
+        0,
         0,
         0,
         0,
@@ -728,7 +728,6 @@
       "sparkline": [
         -0.11,
         -0.11,
-        -0.11,
         0.0,
         0.0,
         0.0,
@@ -752,6 +751,7 @@
         0.0,
         0.0,
         0.0,
+        0.22,
         0.22,
         0.22,
         0.22,
@@ -761,7 +761,7 @@
     {
       "name": "AT&T",
       "sentiment": {
-        "overall_score": -0.1,
+        "overall_score": -0.14,
         "trend": "stable",
         "previous_score": -0.1,
         "confidence": "high",
@@ -772,7 +772,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": -0.1,
+            "score": -0.14,
             "count": 15
           },
           "reddit": {
@@ -825,7 +825,6 @@
       "sparkline": [
         -0.12,
         -0.12,
-        -0.12,
         -0.13,
         -0.13,
         -0.13,
@@ -852,7 +851,8 @@
         -0.1,
         -0.1,
         -0.1,
-        -0.1
+        -0.1,
+        -0.14
       ]
     },
     {
@@ -902,7 +902,7 @@
         0,
         0,
         0,
-        0,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -927,8 +927,8 @@
     {
       "name": "Dell",
       "sentiment": {
-        "overall_score": 0.02,
-        "trend": "stable",
+        "overall_score": 0.14,
+        "trend": "improving",
         "previous_score": 0.02,
         "confidence": "high",
         "sample_size": 15,
@@ -938,7 +938,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": 0.02,
+            "score": 0.14,
             "count": 15
           },
           "reddit": {
@@ -952,6 +952,13 @@
         }
       },
       "top_headlines": [
+        {
+          "title": "Tell HN: Merry Christmas",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51039205",
+          "date": "2026-12-24",
+          "sentiment_score": 0.5423
+        },
         {
           "title": "What is SoftBank's ABB Robotics deal worth without China?",
           "source": "Hacker News",
@@ -974,22 +981,14 @@
           "sentiment_score": 0.34
         },
         {
-          "title": "GTA 6 Devs Explain Why They Voted Against Rockstar Union Deal",
+          "title": "Show HN: I built a tool to help Shopify stores sell slow-moving inventory",
           "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50888466",
-          "date": "2026-12-14",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "Ask HN: AI Engineers, how do you deal with overwhelm?",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50879332",
-          "date": "2026-12-13",
-          "sentiment_score": -0.1779
+          "url": "https://news.ycombinator.com/item?id=50937514",
+          "date": "2026-12-17",
+          "sentiment_score": 0.4019
         }
       ],
       "sparkline": [
-        -0.29,
         -0.22,
         -0.22,
         -0.21,
@@ -1018,25 +1017,26 @@
         0.02,
         0.02,
         0.02,
-        0.02
+        0.02,
+        0.14
       ]
     },
     {
       "name": "Tesla",
       "sentiment": {
-        "overall_score": 0.07,
-        "trend": "stable",
-        "previous_score": 0.06,
-        "confidence": "high",
-        "sample_size": 11,
+        "overall_score": 0,
+        "trend": "declining",
+        "previous_score": 0.07,
+        "confidence": "low",
+        "sample_size": 0,
         "source_scores": {
           "google_news": {
             "score": 0,
             "count": 0
           },
           "hackernews": {
-            "score": 0.07,
-            "count": 11
+            "score": 0,
+            "count": 0
           },
           "reddit": {
             "score": 0,
@@ -1048,45 +1048,8 @@
           }
         }
       },
-      "top_headlines": [
-        {
-          "title": "Tell HN: Tesla is installing Grok in Tesla cars. I don't want that shit",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51055881",
-          "date": "2026-12-26",
-          "sentiment_score": 0.4023
-        },
-        {
-          "title": "SoftBank pauses SB Energy IPO, casting doubt on $500B Ohio AI data center",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51050933",
-          "date": "2026-12-25",
-          "sentiment_score": -0.1027
-        },
-        {
-          "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51002157",
-          "date": "2026-12-22",
-          "sentiment_score": 0.1363
-        },
-        {
-          "title": "Tesla spent 2026 quitting the car business",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51008388",
-          "date": "2026-12-22",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50936217",
-          "date": "2026-12-17",
-          "sentiment_score": 0.1363
-        }
-      ],
+      "top_headlines": [],
       "sparkline": [
-        -0.0,
         -0.0,
         0.02,
         -0.0,
@@ -1115,7 +1078,8 @@
         0.06,
         0.05,
         0.06,
-        0.07
+        0.07,
+        0
       ]
     },
     {
@@ -1184,7 +1148,7 @@
       "sentiment": {
         "overall_score": 0.09,
         "trend": "stable",
-        "previous_score": 0.06,
+        "previous_score": 0.09,
         "confidence": "medium",
         "sample_size": 5,
         "source_scores": {
@@ -1246,7 +1210,6 @@
       "sparkline": [
         -0.07,
         -0.07,
-        -0.07,
         0.07,
         0.07,
         0.07,
@@ -1273,6 +1236,7 @@
         0.09,
         0.09,
         0.06,
+        0.09,
         0.09
       ]
     }
