@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-27T17:59:49.249294Z",
+  "last_updated": "2026-12-28T05:09:48.014112Z",
   "scraper_log": {
-    "duration_sec": 215.1,
+    "duration_sec": 248.65,
     "total_articles": 125,
     "errors": []
   },
@@ -35,6 +35,13 @@
       },
       "top_headlines": [
         {
+          "title": "Show HN: Obscreen, self-hosted digital signage in a single rust binary",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51080730",
+          "date": "2026-12-28",
+          "sentiment_score": 0.0
+        },
+        {
           "title": "Field Notes on Amazon's Writing Culture, Six-Month Update",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51068879",
@@ -56,13 +63,6 @@
           "sentiment_score": 0.0
         },
         {
-          "title": "Amazon is using AI to rewrite software from Java to Rust as memory chip shortage",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50876188",
-          "date": "2026-12-13",
-          "sentiment_score": -0.0772
-        },
-        {
           "title": "Today I saw an Amazon robot crawl out the back of its truck to deliver",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50868811",
@@ -71,7 +71,6 @@
         }
       ],
       "sparkline": [
-        -0.1,
         -0.1,
         -0.1,
         -0.1,
@@ -99,6 +98,7 @@
         0.11,
         0.14,
         0.16,
+        0.13,
         0.13,
         0.13
       ]
@@ -169,7 +169,6 @@
       ],
       "sparkline": [
         0.02,
-        0.02,
         0.04,
         0.04,
         0.05,
@@ -185,6 +184,7 @@
         0.05,
         0.01,
         0.01,
+        0.04,
         0.04,
         0.04,
         0.04,
@@ -265,7 +265,6 @@
         }
       ],
       "sparkline": [
-        0.05,
         0.03,
         0.03,
         0.03,
@@ -292,6 +291,7 @@
         0.0,
         0.0,
         0.01,
+        0.02,
         0.02,
         0.02,
         0.02
@@ -362,7 +362,6 @@
         }
       ],
       "sparkline": [
-        0.09,
         0.05,
         0.02,
         0.04,
@@ -383,6 +382,7 @@
         0.07,
         0.04,
         0.04,
+        -0.03,
         -0.03,
         -0.03,
         -0.03,
@@ -459,7 +459,6 @@
         }
       ],
       "sparkline": [
-        -0.12,
         -0.14,
         -0.14,
         -0.14,
@@ -485,6 +484,7 @@
         0.01,
         0.01,
         0.01,
+        0.02,
         0.02,
         0.02,
         0.02,
@@ -592,13 +592,13 @@
         0,
         0,
         0,
-        0,
         0.0,
         0.0,
         0.0,
         0.0,
         -0.14,
         -0.14,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -662,12 +662,12 @@
         0,
         0,
         0,
-        0,
         -0.1,
         -0.1,
         0,
         0,
         -0.3,
+        0,
         0,
         0,
         0,
@@ -726,7 +726,6 @@
         }
       ],
       "sparkline": [
-        -0.11,
         0.0,
         0.0,
         0.0,
@@ -750,6 +749,7 @@
         0.0,
         0.0,
         0.0,
+        0.22,
         0.22,
         0.22,
         0.22,
@@ -761,7 +761,7 @@
     {
       "name": "AT&T",
       "sentiment": {
-        "overall_score": -0.14,
+        "overall_score": -0.18,
         "trend": "stable",
         "previous_score": -0.14,
         "confidence": "high",
@@ -772,7 +772,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": -0.14,
+            "score": -0.18,
             "count": 15
           },
           "reddit": {
@@ -786,6 +786,13 @@
         }
       },
       "top_headlines": [
+        {
+          "title": "New Collision Attacks on SHA-512",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51072633",
+          "date": "2026-12-27",
+          "sentiment_score": -0.6597
+        },
         {
           "title": "Ask HN: Are you going to stop using Claude at work?",
           "source": "Hacker News",
@@ -813,17 +820,9 @@
           "url": "https://news.ycombinator.com/item?id=50914441",
           "date": "2026-12-16",
           "sentiment_score": -0.6808
-        },
-        {
-          "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50899404",
-          "date": "2026-12-15",
-          "sentiment_score": 0.2732
         }
       ],
       "sparkline": [
-        -0.12,
         -0.13,
         -0.13,
         -0.13,
@@ -852,7 +851,8 @@
         -0.1,
         -0.1,
         -0.14,
-        -0.14
+        -0.14,
+        -0.18
       ]
     },
     {
@@ -900,7 +900,7 @@
         0,
         0,
         0,
-        0,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -927,9 +927,9 @@
     {
       "name": "Dell",
       "sentiment": {
-        "overall_score": 0.13,
+        "overall_score": 0.11,
         "trend": "stable",
-        "previous_score": 0.14,
+        "previous_score": 0.13,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -938,7 +938,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": 0.13,
+            "score": 0.11,
             "count": 15
           },
           "reddit": {
@@ -953,11 +953,11 @@
       },
       "top_headlines": [
         {
-          "title": "Tell HN: Merry Christmas",
+          "title": "Hey DigitalOcean, Vultr etc., we need to talk",
           "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51039205",
-          "date": "2026-12-24",
-          "sentiment_score": 0.5423
+          "url": "https://news.ycombinator.com/item?id=51052787",
+          "date": "2026-12-25",
+          "sentiment_score": 0.0
         },
         {
           "title": "What is SoftBank's ABB Robotics deal worth without China?",
@@ -965,6 +965,13 @@
           "url": "https://news.ycombinator.com/item?id=51023414",
           "date": "2026-12-23",
           "sentiment_score": 0.2263
+        },
+        {
+          "title": "Show HN: Truediff \u2013 give your AI agent the full diff of a dependency update",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51014124",
+          "date": "2026-12-22",
+          "sentiment_score": 0.0
         },
         {
           "title": "Tell HN: Opus 5.5 refuses to work on any \u201cbiology-adjacent\u201d code",
@@ -979,17 +986,9 @@
           "url": "https://news.ycombinator.com/item?id=50929056",
           "date": "2026-12-17",
           "sentiment_score": 0.34
-        },
-        {
-          "title": "Show HN: I built a tool to help Shopify stores sell slow-moving inventory",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50937514",
-          "date": "2026-12-17",
-          "sentiment_score": 0.4019
         }
       ],
       "sparkline": [
-        -0.22,
         -0.21,
         -0.21,
         -0.22,
@@ -1018,15 +1017,16 @@
         0.02,
         0.02,
         0.14,
-        0.13
+        0.13,
+        0.11
       ]
     },
     {
       "name": "Tesla",
       "sentiment": {
         "overall_score": 0.07,
-        "trend": "improving",
-        "previous_score": 0,
+        "trend": "stable",
+        "previous_score": 0.07,
         "confidence": "high",
         "sample_size": 11,
         "source_scores": {
@@ -1086,7 +1086,6 @@
         }
       ],
       "sparkline": [
-        0.02,
         -0.0,
         -0.07,
         -0.07,
@@ -1115,6 +1114,7 @@
         0.06,
         0.07,
         0,
+        0.07,
         0.07
       ]
     },
@@ -1244,7 +1244,6 @@
         }
       ],
       "sparkline": [
-        -0.07,
         0.07,
         0.07,
         0.07,
@@ -1271,6 +1270,7 @@
         0.09,
         0.09,
         0.06,
+        0.09,
         0.09,
         0.09,
         0.09
