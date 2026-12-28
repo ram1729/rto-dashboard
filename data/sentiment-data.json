@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-28T05:09:48.014112Z",
+  "last_updated": "2026-12-28T22:12:12.527588Z",
   "scraper_log": {
-    "duration_sec": 248.65,
-    "total_articles": 125,
+    "duration_sec": 270.68,
+    "total_articles": 124,
     "errors": []
   },
   "companies": [
@@ -73,7 +73,6 @@
       "sparkline": [
         -0.1,
         -0.1,
-        -0.1,
         -0.07,
         -0.07,
         -0.13,
@@ -98,6 +97,7 @@
         0.11,
         0.14,
         0.16,
+        0.13,
         0.13,
         0.13,
         0.13
@@ -168,7 +168,6 @@
         }
       ],
       "sparkline": [
-        0.02,
         0.04,
         0.04,
         0.05,
@@ -184,6 +183,7 @@
         0.05,
         0.01,
         0.01,
+        0.04,
         0.04,
         0.04,
         0.04,
@@ -203,7 +203,7 @@
     {
       "name": "Google",
       "sentiment": {
-        "overall_score": 0.02,
+        "overall_score": 0.01,
         "trend": "stable",
         "previous_score": 0.02,
         "confidence": "high",
@@ -214,7 +214,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": 0.02,
+            "score": 0.01,
             "count": 15
           },
           "reddit": {
@@ -228,6 +228,20 @@
         }
       },
       "top_headlines": [
+        {
+          "title": "Google finds year-old root backdoor in Debian's Anacron packages",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51094320",
+          "date": "2026-12-28",
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "Show HN: Google Docs for chord charts, over Bluetooth",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51089376",
+          "date": "2026-12-28",
+          "sentiment_score": 0.0
+        },
         {
           "title": "European Parliament ditches Google for French search firm over privacy concerns",
           "source": "Hacker News",
@@ -248,24 +262,9 @@
           "url": "https://news.ycombinator.com/item?id=50941756",
           "date": "2026-12-17",
           "sentiment_score": -0.5719
-        },
-        {
-          "title": "Servo 0.9.0 (or November in Servo): popovers, smarter forms, and Google Docs",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50887132",
-          "date": "2026-12-14",
-          "sentiment_score": 0.4588
-        },
-        {
-          "title": "Stationary Waymos Do Not Supply Data To Google Maps Journey Times",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50866559",
-          "date": "2026-12-12",
-          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
-        0.03,
         0.03,
         0.03,
         0.03,
@@ -294,7 +293,8 @@
         0.02,
         0.02,
         0.02,
-        0.02
+        0.02,
+        0.01
       ]
     },
     {
@@ -326,6 +326,13 @@
       },
       "top_headlines": [
         {
+          "title": "Crashes on a Louisiana road grown by 3k% since Meta data center construction",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51084368",
+          "date": "2026-12-28",
+          "sentiment_score": 0.0
+        },
+        {
           "title": "Ruby (and RoR) Relevance and Discourse Future with Laravel Rust",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51054914",
@@ -352,17 +359,9 @@
           "url": "https://news.ycombinator.com/item?id=50983680",
           "date": "2026-12-21",
           "sentiment_score": 0.0
-        },
-        {
-          "title": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50961785",
-          "date": "2026-12-19",
-          "sentiment_score": -0.296
         }
       ],
       "sparkline": [
-        0.05,
         0.02,
         0.04,
         0.04,
@@ -391,13 +390,14 @@
         -0.03,
         -0.03,
         -0.03,
+        -0.03,
         -0.03
       ]
     },
     {
       "name": "Microsoft",
       "sentiment": {
-        "overall_score": 0.02,
+        "overall_score": 0.03,
         "trend": "stable",
         "previous_score": 0.02,
         "confidence": "high",
@@ -408,7 +408,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": 0.02,
+            "score": 0.03,
             "count": 15
           },
           "reddit": {
@@ -465,7 +465,6 @@
         -0.14,
         -0.14,
         -0.14,
-        -0.14,
         -0.18,
         -0.18,
         -0.18,
@@ -488,7 +487,8 @@
         0.02,
         0.02,
         0.02,
-        0.02
+        0.02,
+        0.03
       ]
     },
     {
@@ -591,13 +591,13 @@
       "sparkline": [
         0,
         0,
-        0,
         0.0,
         0.0,
         0.0,
         0.0,
         -0.14,
         -0.14,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -661,12 +661,12 @@
         0,
         0,
         0,
-        0,
         -0.1,
         -0.1,
         0,
         0,
         -0.3,
+        0,
         0,
         0,
         0,
@@ -732,7 +732,6 @@
         0.0,
         0.0,
         0.0,
-        0.0,
         -0.11,
         -0.11,
         0.0,
@@ -749,6 +748,7 @@
         0.0,
         0.0,
         0.0,
+        0.22,
         0.22,
         0.22,
         0.22,
@@ -763,7 +763,7 @@
       "sentiment": {
         "overall_score": -0.18,
         "trend": "stable",
-        "previous_score": -0.14,
+        "previous_score": -0.18,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -825,7 +825,6 @@
       "sparkline": [
         -0.13,
         -0.13,
-        -0.13,
         -0.08,
         -0.08,
         -0.03,
@@ -852,6 +851,7 @@
         -0.1,
         -0.14,
         -0.14,
+        -0.18,
         -0.18
       ]
     },
@@ -899,7 +899,7 @@
         0,
         0,
         0,
-        0,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -927,9 +927,9 @@
     {
       "name": "Dell",
       "sentiment": {
-        "overall_score": 0.11,
+        "overall_score": 0.08,
         "trend": "stable",
-        "previous_score": 0.13,
+        "previous_score": 0.11,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -938,7 +938,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": 0.11,
+            "score": 0.08,
             "count": 15
           },
           "reddit": {
@@ -953,10 +953,17 @@
       },
       "top_headlines": [
         {
-          "title": "Hey DigitalOcean, Vultr etc., we need to talk",
+          "title": "Rant HN: The company that's coming for your car",
           "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51052787",
-          "date": "2026-12-25",
+          "url": "https://news.ycombinator.com/item?id=51089830",
+          "date": "2026-12-28",
+          "sentiment_score": -0.34
+        },
+        {
+          "title": "Ask HN: How are you keeping your own apps up to date?",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51084403",
+          "date": "2026-12-28",
           "sentiment_score": 0.0
         },
         {
@@ -967,11 +974,11 @@
           "sentiment_score": 0.2263
         },
         {
-          "title": "Show HN: Truediff \u2013 give your AI agent the full diff of a dependency update",
+          "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
           "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51014124",
-          "date": "2026-12-22",
-          "sentiment_score": 0.0
+          "url": "https://news.ycombinator.com/item?id=50983558",
+          "date": "2026-12-21",
+          "sentiment_score": 0.3612
         },
         {
           "title": "Tell HN: Opus 5.5 refuses to work on any \u201cbiology-adjacent\u201d code",
@@ -979,17 +986,9 @@
           "url": "https://news.ycombinator.com/item?id=50968353",
           "date": "2026-12-19",
           "sentiment_score": 0.0
-        },
-        {
-          "title": "Show HN: A music game where you play gigs, make a record, earn gear",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50929056",
-          "date": "2026-12-17",
-          "sentiment_score": 0.34
         }
       ],
       "sparkline": [
-        -0.21,
         -0.21,
         -0.22,
         -0.2,
@@ -1018,25 +1017,26 @@
         0.02,
         0.14,
         0.13,
-        0.11
+        0.11,
+        0.08
       ]
     },
     {
       "name": "Tesla",
       "sentiment": {
-        "overall_score": 0.07,
+        "overall_score": 0.04,
         "trend": "stable",
         "previous_score": 0.07,
         "confidence": "high",
-        "sample_size": 11,
+        "sample_size": 10,
         "source_scores": {
           "google_news": {
             "score": 0,
             "count": 0
           },
           "hackernews": {
-            "score": 0.07,
-            "count": 11
+            "score": 0.04,
+            "count": 10
           },
           "reddit": {
             "score": 0,
@@ -1049,13 +1049,6 @@
         }
       },
       "top_headlines": [
-        {
-          "title": "Tell HN: Tesla is installing Grok in Tesla cars. I don't want that shit",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51055881",
-          "date": "2026-12-26",
-          "sentiment_score": 0.4023
-        },
         {
           "title": "SoftBank pauses SB Energy IPO, casting doubt on $500B Ohio AI data center",
           "source": "Hacker News",
@@ -1083,10 +1076,16 @@
           "url": "https://news.ycombinator.com/item?id=50936217",
           "date": "2026-12-17",
           "sentiment_score": 0.1363
+        },
+        {
+          "title": "Tesla spent 2026 quitting the car business",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50934670",
+          "date": "2026-12-17",
+          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
-        -0.0,
         -0.07,
         -0.07,
         -0.05,
@@ -1115,7 +1114,8 @@
         0.07,
         0,
         0.07,
-        0.07
+        0.07,
+        0.04
       ]
     },
     {
@@ -1248,7 +1248,6 @@
         0.07,
         0.07,
         0.07,
-        0.07,
         0.03,
         0.03,
         0.09,
@@ -1270,6 +1269,7 @@
         0.09,
         0.09,
         0.06,
+        0.09,
         0.09,
         0.09,
         0.09,
