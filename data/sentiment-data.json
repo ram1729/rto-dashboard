@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-29T19:50:47.422246Z",
+  "last_updated": "2026-12-30T05:21:39.874677Z",
   "scraper_log": {
-    "duration_sec": 252.63,
-    "total_articles": 126,
+    "duration_sec": 251.33,
+    "total_articles": 127,
     "errors": []
   },
   "companies": [
@@ -72,7 +72,6 @@
       ],
       "sparkline": [
         -0.07,
-        -0.07,
         -0.13,
         -0.15,
         -0.16,
@@ -100,6 +99,7 @@
         0.13,
         0.13,
         0.11,
+        0.11,
         0.11
       ]
     },
@@ -108,7 +108,7 @@
       "sentiment": {
         "overall_score": 0.05,
         "trend": "stable",
-        "previous_score": 0.02,
+        "previous_score": 0.05,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -178,7 +178,6 @@
         0.05,
         0.05,
         0.05,
-        0.05,
         0.01,
         0.01,
         0.04,
@@ -197,6 +196,7 @@
         0.04,
         0.04,
         0.02,
+        0.05,
         0.05
       ]
     },
@@ -270,7 +270,6 @@
         0.03,
         0.03,
         0.03,
-        0.03,
         0.09,
         0.09,
         0.09,
@@ -294,6 +293,7 @@
         0.02,
         0.01,
         0.01,
+        0.01,
         0.01
       ]
     },
@@ -302,7 +302,7 @@
       "sentiment": {
         "overall_score": -0.05,
         "trend": "stable",
-        "previous_score": -0.03,
+        "previous_score": -0.05,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -364,7 +364,6 @@
       "sparkline": [
         0.04,
         0.04,
-        0.04,
         0.09,
         0.06,
         0.06,
@@ -391,6 +390,7 @@
         -0.03,
         -0.03,
         -0.03,
+        -0.05,
         -0.05
       ]
     },
@@ -399,7 +399,7 @@
       "sentiment": {
         "overall_score": 0.05,
         "trend": "stable",
-        "previous_score": 0.03,
+        "previous_score": 0.05,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -462,7 +462,6 @@
         -0.14,
         -0.14,
         -0.14,
-        -0.14,
         -0.18,
         -0.18,
         -0.18,
@@ -488,6 +487,7 @@
         0.02,
         0.03,
         0.03,
+        0.05,
         0.05
       ]
     },
@@ -599,7 +599,6 @@
         0.0,
         0.0,
         0.0,
-        0.0,
         -0.14,
         -0.14,
         0.0,
@@ -624,6 +623,7 @@
         0.0,
         0.0,
         0.0,
+        -0.33,
         -0.33,
         -0.33
       ]
@@ -665,12 +665,12 @@
         0,
         0,
         0,
-        0,
         -0.1,
         -0.1,
         0,
         0,
         -0.3,
+        0,
         0,
         0,
         0,
@@ -736,7 +736,6 @@
         0.0,
         0.0,
         0.0,
-        0.0,
         -0.11,
         -0.11,
         0.0,
@@ -753,6 +752,7 @@
         0.0,
         0.0,
         0.0,
+        0.22,
         0.22,
         0.22,
         0.22,
@@ -831,7 +831,6 @@
       ],
       "sparkline": [
         -0.08,
-        -0.08,
         -0.03,
         -0.03,
         -0.05,
@@ -858,6 +857,7 @@
         -0.14,
         -0.18,
         -0.18,
+        -0.2,
         -0.2,
         -0.2
       ]
@@ -903,7 +903,7 @@
         0,
         0,
         0,
-        0,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -936,7 +936,7 @@
       "sentiment": {
         "overall_score": 0.05,
         "trend": "stable",
-        "previous_score": 0.08,
+        "previous_score": 0.05,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -997,7 +997,6 @@
       ],
       "sparkline": [
         -0.2,
-        -0.2,
         -0.18,
         -0.15,
         -0.12,
@@ -1025,25 +1024,26 @@
         0.11,
         0.08,
         0.08,
+        0.05,
         0.05
       ]
     },
     {
       "name": "Tesla",
       "sentiment": {
-        "overall_score": 0.04,
+        "overall_score": 0.08,
         "trend": "stable",
-        "previous_score": 0.07,
+        "previous_score": 0.04,
         "confidence": "high",
-        "sample_size": 11,
+        "sample_size": 12,
         "source_scores": {
           "google_news": {
             "score": 0,
             "count": 0
           },
           "hackernews": {
-            "score": 0.04,
-            "count": 11
+            "score": 0.08,
+            "count": 12
           },
           "reddit": {
             "score": 0,
@@ -1056,6 +1056,13 @@
         }
       },
       "top_headlines": [
+        {
+          "title": "BYD brings free Tesla FSD-style tech to 3M cars, including its $10K EV",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51112742",
+          "date": "2026-12-30",
+          "sentiment_score": 0.5106
+        },
         {
           "title": "Ask HN: Did Anthropic succeed in their quest to become the most hated company?",
           "source": "Hacker News",
@@ -1083,17 +1090,9 @@
           "url": "https://news.ycombinator.com/item?id=51002157",
           "date": "2026-12-22",
           "sentiment_score": 0.1363
-        },
-        {
-          "title": "Tesla spent 2026 quitting the car business",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51008388",
-          "date": "2026-12-22",
-          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
-        -0.05,
         -0.05,
         -0.0,
         -0.02,
@@ -1122,7 +1121,8 @@
         0.07,
         0.04,
         0.07,
-        0.04
+        0.04,
+        0.08
       ]
     },
     {
@@ -1252,7 +1252,6 @@
       ],
       "sparkline": [
         0.07,
-        0.07,
         0.03,
         0.03,
         0.09,
@@ -1274,6 +1273,7 @@
         0.09,
         0.09,
         0.06,
+        0.09,
         0.09,
         0.09,
         0.09,
