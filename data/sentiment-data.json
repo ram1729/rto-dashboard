@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-31T05:25:02.016494Z",
+  "last_updated": "2026-12-31T19:44:46.216794Z",
   "scraper_log": {
-    "duration_sec": 246.15,
-    "total_articles": 126,
+    "duration_sec": 248.36,
+    "total_articles": 129,
     "errors": []
   },
   "companies": [
@@ -71,7 +71,6 @@
         }
       ],
       "sparkline": [
-        -0.15,
         -0.16,
         -0.16,
         0.07,
@@ -100,15 +99,16 @@
         0.11,
         0.11,
         0.11,
+        0.11,
         0.11
       ]
     },
     {
       "name": "Apple",
       "sentiment": {
-        "overall_score": 0.11,
-        "trend": "stable",
-        "previous_score": 0.07,
+        "overall_score": 0.06,
+        "trend": "declining",
+        "previous_score": 0.11,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -117,7 +117,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": 0.11,
+            "score": 0.06,
             "count": 15
           },
           "reddit": {
@@ -175,7 +175,6 @@
         0.05,
         0.05,
         0.05,
-        0.05,
         0.01,
         0.01,
         0.04,
@@ -197,7 +196,8 @@
         0.05,
         0.05,
         0.07,
-        0.11
+        0.11,
+        0.06
       ]
     },
     {
@@ -267,7 +267,6 @@
       "sparkline": [
         0.03,
         0.03,
-        0.03,
         0.09,
         0.09,
         0.09,
@@ -294,6 +293,7 @@
         0.01,
         0.01,
         0.01,
+        0.01,
         0.01
       ]
     },
@@ -302,7 +302,7 @@
       "sentiment": {
         "overall_score": -0.07,
         "trend": "stable",
-        "previous_score": -0.05,
+        "previous_score": -0.07,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -362,7 +362,6 @@
         }
       ],
       "sparkline": [
-        0.09,
         0.06,
         0.06,
         0.06,
@@ -391,15 +390,16 @@
         -0.05,
         -0.05,
         -0.05,
+        -0.07,
         -0.07
       ]
     },
     {
       "name": "Microsoft",
       "sentiment": {
-        "overall_score": -0.02,
+        "overall_score": -0.03,
         "trend": "stable",
-        "previous_score": -0.03,
+        "previous_score": -0.02,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -408,7 +408,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": -0.02,
+            "score": -0.03,
             "count": 15
           },
           "reddit": {
@@ -422,6 +422,13 @@
         }
       },
       "top_headlines": [
+        {
+          "title": "Microsoft's AI Chief: 15 predictions for 2027",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51135083",
+          "date": "2026-12-31",
+          "sentiment_score": 0.0
+        },
         {
           "title": "Microsoft is trying to crack my platform?",
           "source": "Hacker News",
@@ -449,17 +456,9 @@
           "url": "https://news.ycombinator.com/item?id=50989850",
           "date": "2026-12-21",
           "sentiment_score": 0.6249
-        },
-        {
-          "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50936289",
-          "date": "2026-12-17",
-          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
-        -0.14,
         -0.18,
         -0.18,
         -0.18,
@@ -488,7 +487,8 @@
         0.05,
         0.05,
         -0.03,
-        -0.02
+        -0.02,
+        -0.03
       ]
     },
     {
@@ -589,7 +589,6 @@
         }
       ],
       "sparkline": [
-        0.0,
         -0.14,
         -0.14,
         0.0,
@@ -617,6 +616,7 @@
         -0.33,
         -0.33,
         -0.33,
+        0.0,
         0.0,
         0.0
       ]
@@ -655,12 +655,12 @@
         0,
         0,
         0,
-        0,
         -0.1,
         -0.1,
         0,
         0,
         -0.3,
+        0,
         0,
         0,
         0,
@@ -733,7 +733,6 @@
         }
       ],
       "sparkline": [
-        0.0,
         -0.11,
         -0.11,
         0.0,
@@ -761,6 +760,7 @@
         0.22,
         0.22,
         0.22,
+        0.15,
         0.15,
         0.15
       ]
@@ -830,7 +830,6 @@
         }
       ],
       "sparkline": [
-        -0.03,
         -0.05,
         -0.05,
         -0.01,
@@ -858,6 +857,7 @@
         -0.2,
         -0.2,
         -0.2,
+        -0.24,
         -0.24,
         -0.24
       ]
@@ -900,7 +900,7 @@
       ],
       "sparkline": [
         0,
-        0,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -934,9 +934,9 @@
     {
       "name": "Dell",
       "sentiment": {
-        "overall_score": 0.01,
-        "trend": "declining",
-        "previous_score": 0.1,
+        "overall_score": 0.07,
+        "trend": "improving",
+        "previous_score": 0.01,
         "confidence": "high",
         "sample_size": 15,
         "source_scores": {
@@ -945,7 +945,7 @@
             "count": 0
           },
           "hackernews": {
-            "score": 0.01,
+            "score": 0.07,
             "count": 15
           },
           "reddit": {
@@ -967,6 +967,13 @@
           "sentiment_score": -0.6908
         },
         {
+          "title": "What's AI going to annihilate next? Your Christmas break",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51112642",
+          "date": "2026-12-30",
+          "sentiment_score": 0.0
+        },
+        {
           "title": "Show HN: The Galway 2664; or, can a computer program make a grown man cry?",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51105467",
@@ -986,17 +993,9 @@
           "url": "https://news.ycombinator.com/item?id=51089830",
           "date": "2026-12-28",
           "sentiment_score": -0.34
-        },
-        {
-          "title": "Ask HN: How are you keeping your own apps up to date?",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51084403",
-          "date": "2026-12-28",
-          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
-        -0.15,
         -0.12,
         -0.13,
         -0.2,
@@ -1025,25 +1024,26 @@
         0.05,
         0.05,
         0.1,
-        0.01
+        0.01,
+        0.07
       ]
     },
     {
       "name": "Tesla",
       "sentiment": {
-        "overall_score": 0.01,
-        "trend": "stable",
+        "overall_score": 0.07,
+        "trend": "improving",
         "previous_score": 0.01,
         "confidence": "high",
-        "sample_size": 12,
+        "sample_size": 14,
         "source_scores": {
           "google_news": {
             "score": 0,
             "count": 0
           },
           "hackernews": {
-            "score": 0.01,
-            "count": 12
+            "score": 0.07,
+            "count": 14
           },
           "reddit": {
             "score": 0,
@@ -1056,6 +1056,13 @@
         }
       },
       "top_headlines": [
+        {
+          "title": "Free, client-side Tesla VIN-to-hardware decoder and ownership lab",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51128991",
+          "date": "2026-12-31",
+          "sentiment_score": 0.5106
+        },
         {
           "title": "Tesla Cybercab won't drive on highways or below 28\u00b0F, MKBHD says",
           "source": "Hacker News",
@@ -1071,29 +1078,21 @@
           "sentiment_score": -0.3167
         },
         {
+          "title": "Tell HN: Tesla is installing Grok in Tesla cars. I don't want that shit",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51055881",
+          "date": "2026-12-26",
+          "sentiment_score": 0.4023
+        },
+        {
           "title": "SoftBank pauses SB Energy IPO, casting doubt on $500B Ohio AI data center",
           "source": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51050933",
           "date": "2026-12-25",
           "sentiment_score": -0.1027
-        },
-        {
-          "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51002157",
-          "date": "2026-12-22",
-          "sentiment_score": 0.1363
-        },
-        {
-          "title": "Tesla spent 2026 quitting the car business",
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51008388",
-          "date": "2026-12-22",
-          "sentiment_score": 0.0
         }
       ],
       "sparkline": [
-        -0.02,
         -0.0,
         0.04,
         0.07,
@@ -1122,7 +1121,8 @@
         0.04,
         0.08,
         0.01,
-        0.01
+        0.01,
+        0.07
       ]
     },
     {
@@ -1189,19 +1189,19 @@
     {
       "name": "Cisco",
       "sentiment": {
-        "overall_score": 0.06,
+        "overall_score": 0.04,
         "trend": "stable",
         "previous_score": 0.06,
-        "confidence": "low",
-        "sample_size": 4,
+        "confidence": "medium",
+        "sample_size": 5,
         "source_scores": {
           "google_news": {
             "score": 0,
             "count": 0
           },
           "hackernews": {
-            "score": 0.06,
-            "count": 4
+            "score": 0.04,
+            "count": 5
           },
           "reddit": {
             "score": 0,
@@ -1214,6 +1214,13 @@
         }
       },
       "top_headlines": [
+        {
+          "title": "BYD to put 300 of its 5 minute EV flash chargers across Spain by 2028",
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51132307",
+          "date": "2026-12-31",
+          "sentiment_score": 0.0
+        },
         {
           "title": "For the first time ever, a Florida chimp got a lifesaving pacemaker",
           "source": "Hacker News",
@@ -1244,7 +1251,6 @@
         }
       ],
       "sparkline": [
-        0.03,
         0.09,
         0.07,
         0.06,
@@ -1273,7 +1279,8 @@
         0.09,
         0.09,
         0.06,
-        0.06
+        0.06,
+        0.04
       ]
     }
   ]
